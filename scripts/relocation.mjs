@@ -33,26 +33,47 @@ const time = date => `<time datetime="${date}">${dateLabel.format(new Date(date)
 
 export function relocationPage(jobs, companyMark) {
   const countries = [...new Set(jobs.map(job => job.country))].sort((a, b) => countryNames.of(a).localeCompare(countryNames.of(b)));
-  const cards = jobs.map((job, index) => `<article class="relocation-row" data-country="${job.country}" data-window-end="${windowEnd(job.posted_date)}" data-expiry="${job.expiry_date || ''}">
+  const cards = jobs.map((job, index) => {
+    const country = countryNames.of(job.country);
+    const place = job.city === country ? country : `${job.city}, ${country}`;
+    return `<article class="relocation-row" data-country="${job.country}" data-window-end="${windowEnd(job.posted_date)}" data-expiry="${job.expiry_date || ''}">
     <div class="relocation-role">
-      <div class="relocation-identity">${companyMark(job, index)}<div><p class="relocation-company">${e(job.company)}</p>
-        <p class="relocation-place"><span aria-hidden="true">${flag(job.country)}</span> ${e(job.city)}, ${e(countryNames.of(job.country))}</p></div></div>
-      <h2>${e(job.title)}</h2><p class="relocation-description">${e(job.description)}</p>
+      <div class="relocation-card-top"><div class="relocation-identity">${companyMark(job, index)}<div><p class="relocation-company">${e(job.company)}</p>
+        <p class="relocation-place"><span aria-hidden="true">${flag(job.country)}</span> ${e(place)}</p></div></div>
+        <a class="row-link" href="${e(job.source_url)}" aria-label="View ${e(job.title)} at ${e(job.company)} on the employer’s site"><span>View<span class="opening-suffix"> opening</span></span> <span aria-hidden="true">↗</span></a></div>
+      <h3>${e(job.title)}</h3><p class="relocation-description">${e(job.description)}</p>
     </div>
     <dl class="moving-support"><div><dt><span aria-hidden="true">📦</span> Moving assistance</dt><dd>${e(job.relocation_support)}</dd></div>
       <div><dt><span aria-hidden="true">🛂</span> Visa support</dt><dd>${e(job.visa_support)}</dd></div></dl>
-    <div class="relocation-action"><p class="relocation-dates"><span>Posted ${time(job.posted_date)}</span><span>Checked ${time(job.verified_date)}</span></p>
-      <a class="row-link" href="${e(job.source_url)}" aria-label="View ${e(job.title)} at ${e(job.company)} on the employer’s site">View opening <span aria-hidden="true">↗</span></a></div>
-  </article>`).join('');
+    <p class="relocation-dates"><span>Posted ${time(job.posted_date)}</span><span>Checked ${time(job.verified_date)}</span></p>
+  </article>`;
+  }).join('');
   return `<main id="main" class="container collection-page relocation-page">
     <header class="relocation-hero"><div class="relocation-intro">
-      <a class="back-link" href="../#opportunities"><span aria-hidden="true">←</span> Jobs in India</a>
       <h1>Jobs abroad <em>with relocation</em></h1>
-      <p>Explore engineering jobs outside India. Compare moving assistance and visa terms for each role.</p>
+      <p>Find engineering jobs overseas and see what each employer offers for your move and visa.</p>
+      <form class="relocation-search" id="relocation-search" role="search" hidden>
+        <label class="sr-only" for="abroad-query">Search roles, companies or cities</label>
+        <svg class="ui-icon" aria-hidden="true" width="19" height="19"><use href="../assets/navigation.svg#search"></use></svg>
+        <input id="abroad-query" name="q" type="search" placeholder="Role, company or city" autocomplete="off">
+        <button class="button" type="submit">Search</button>
+      </form>
     </div><div class="relocation-photo"><img src="../assets/relocation-flight.webp" alt="" width="1152" height="740" fetchpriority="high"></div></header>
-    <div class="relocation-toolbar"><div class="relocation-results"><h2>Open roles</h2><p id="relocation-count" role="status">${jobs.length} ${jobs.length === 1 ? 'opening' : 'openings'}</p></div>
-      <div id="destination-field" class="filter-field" hidden><label for="destination">Destination</label><select id="destination"><option value="">All countries</option>${countries.map(code => `<option value="${code}">${e(countryNames.of(code))}</option>`).join('')}</select></div></div>
-    <div class="relocation-list">${cards}</div>
-    <div id="relocation-empty" class="empty-state"${jobs.length ? ' hidden' : ''}><h2>No current relocation openings</h2><p>Check back for newly verified roles or explore jobs in India.</p><a class="button secondary" href="../#opportunities">Browse jobs in India</a></div>
+    <div class="relocation-directory">
+      <aside class="destination-panel" id="destination-field" aria-label="Filter by destination" hidden>
+        <h2 class="destination-heading">Destinations</h2>
+        <div class="destination-choices" role="group" aria-label="Destinations">
+          <button type="button" data-destination="" aria-pressed="true"><svg class="ui-icon" aria-hidden="true" width="18" height="18"><use href="../assets/navigation.svg#globe"></use></svg>All countries <span class="destination-total"></span></button>
+          ${countries.map(code => `<button type="button" data-destination="${code}" aria-pressed="false"><span aria-hidden="true">${flag(code)}</span>${e(countryNames.of(code))}<span class="destination-total"></span></button>`).join('')}
+        </div>
+        <div class="destination-select filter-field"><label for="destination">Destination</label><select id="destination"><option value="" data-label="All countries">All countries</option>${countries.map(code => `<option value="${code}" data-label="${e(countryNames.of(code))}">${e(countryNames.of(code))}</option>`).join('')}</select></div>
+      </aside>
+      <section class="relocation-results" aria-labelledby="abroad-results-title"><div class="relocation-toolbar">
+        <div class="relocation-heading"><h2 id="abroad-results-title" tabindex="-1">Open roles</h2><button id="abroad-clear-query" type="button" aria-label="Clear keyword search" hidden><span></span><b aria-hidden="true">×</b></button></div><p id="relocation-count" role="status">${jobs.length} ${jobs.length === 1 ? 'opening' : 'openings'}</p>
+      </div><div class="relocation-list">${cards}</div>
+      <div id="relocation-no-matches" class="empty-state" hidden><h3>No matching roles</h3><p>Try another role, company or destination.</p><button id="abroad-reset" type="button" class="button secondary">Clear filters</button></div>
+      <div id="relocation-empty" class="empty-state"${jobs.length ? ' hidden' : ''}><h3>No current relocation openings</h3><p>Check back for newly verified roles or explore jobs in India.</p><a class="button secondary" href="../#opportunities">Browse jobs in India</a></div>
+      </section>
+    </div>
   </main>`;
 }

@@ -99,33 +99,91 @@
     if (detail) setInterval(checkDetail, 60000);
     const destination = byId('destination');
     if (destination) {
-      const rows = [...document.querySelectorAll('.relocation-row')];
+      const query = byId('abroad-query');
+      const form = byId('relocation-search');
+      const heading = byId('abroad-results-title');
+      const clearQuery = byId('abroad-clear-query');
+      const choices = [...document.querySelectorAll('[data-destination]')];
+      const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+      const listings = [...document.querySelectorAll('.relocation-row')].map(row => {
+        const terms = ['h3', '.relocation-company', '.relocation-place', '.relocation-description'].map(selector => row.querySelector(selector).textContent);
+        const code = row.dataset.country;
+        return {row, code, search: normalize([...terms, code, {GB:'UK', US:'USA'}[code] || ''].join(' '))};
+      });
       function refreshRelocation() {
         const date = today();
-        const current = rows.filter(row => activeOn(row, date));
-        const countries = new Set(current.map(row => row.dataset.country));
         const url = new URL(location.href);
-        const requested = url.searchParams.get('country');
+        const requested = url.searchParams.get('country') || '';
+        const text = url.searchParams.get('q') || '';
+        if (query.value !== text) query.value = text;
+        const words = normalize(text).split(/\s+/).filter(Boolean);
+        const current = listings.filter(({row}) => activeOn(row, date));
+        const countries = new Set(current.map(({code}) => code));
         destination.value = countries.has(requested) ? requested : '';
-        const visible = current.filter(row => !destination.value || row.dataset.country === destination.value);
-        const matching = new Set(visible);
-        for (const row of rows) row.hidden = !matching.has(row);
-        for (const option of destination.options) option.disabled = !!option.value && !countries.has(option.value);
-        byId('destination-field').hidden = countries.size < 2 && !destination.value;
-        byId('relocation-count').textContent = `${visible.length} ${visible.length === 1 ? 'opening' : 'openings'}`;
-        byId('relocation-empty').hidden = current.length > 0;
-        if (!current.length) markClosedPage();
         if (requested && !destination.value) {
           url.searchParams.delete('country');
           history.replaceState(null, '', url);
         }
+        const counts = new Map();
+        const matches = current.filter(({search, code}) => {
+          if (!words.every(word => search.includes(word))) return false;
+          counts.set(code, (counts.get(code) || 0) + 1);
+          return true;
+        });
+        const visible = new Set(matches.filter(({code}) => !destination.value || code === destination.value));
+        for (const listing of listings) listing.row.hidden = !visible.has(listing);
+        for (const choice of choices) {
+          const code = choice.dataset.destination;
+          choice.hidden = !!code && !countries.has(code);
+          choice.setAttribute('aria-pressed', String(code === destination.value));
+          choice.querySelector('.destination-total').textContent = code ? counts.get(code) || 0 : matches.length;
+        }
+        for (const option of destination.options) {
+          option.disabled = !!option.value && !countries.has(option.value);
+          const total = option.value ? counts.get(option.value) || 0 : matches.length;
+          option.textContent = option.dataset.label + ' (' + total + ')';
+        }
+        byId('destination-field').hidden = countries.size < 2 && !destination.value;
+        form.hidden = !current.length;
+        const selected = destination.selectedOptions[0];
+        heading.textContent = destination.value ? 'Roles in ' + selected.dataset.label : 'Open roles';
+        clearQuery.hidden = !words.length || !current.length;
+        clearQuery.querySelector('span').textContent = text.trim();
+        clearQuery.setAttribute('aria-label', 'Clear keyword search: ' + text.trim());
+        const summary = visible.size + (visible.size === 1 ? ' opening' : ' openings');
+        const count = byId('relocation-count');
+        if (count.textContent !== summary) count.textContent = summary;
+        byId('relocation-empty').hidden = current.length > 0;
+        byId('relocation-no-matches').hidden = !current.length || visible.size > 0;
+        if (!current.length) markClosedPage();
       }
-      destination.addEventListener('change', () => {
+      function setFilters(country, text) {
         const url = new URL(location.href);
-        if (destination.value) url.searchParams.set('country', destination.value);
+        if (country) url.searchParams.set('country', country);
         else url.searchParams.delete('country');
-        history.replaceState(null, '', url);
+        if (text) url.searchParams.set('q', text);
+        else url.searchParams.delete('q');
+        if (url.href !== location.href) history.replaceState(null, '', url);
         refreshRelocation();
+      }
+      query.addEventListener('input', () => setFilters(destination.value, query.value));
+      clearQuery.addEventListener('click', () => {
+        setFilters(destination.value, '');
+        heading.focus();
+      });
+      destination.addEventListener('change', () => setFilters(destination.value, query.value));
+      for (const choice of choices) choice.addEventListener('click', () => {
+        setFilters(choice.dataset.destination, query.value);
+        if (heading.getBoundingClientRect().bottom < 0) heading.scrollIntoView({block:'start'});
+      });
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        heading.focus();
+        heading.scrollIntoView({block:'start'});
+      });
+      byId('abroad-reset').addEventListener('click', () => {
+        setFilters('', '');
+        query.focus();
       });
       refreshRelocation();
       window.addEventListener('popstate', refreshRelocation);

@@ -28,6 +28,9 @@ try {
   await page.keyboard.press('Enter');
   await page.waitForURL('**/relocation/');
   assert.ok(await page.getByRole('heading', {level:1, name:'Jobs abroad with relocation'}).isVisible());
+  const nav = page.getByRole('navigation', {name:'Main navigation'});
+  assert.equal(await nav.locator('[aria-current]').count(), 1);
+  assert.equal(await nav.getByRole('link', {name:'Jobs abroad with relocation'}).getAttribute('aria-current'), 'page');
   const links = page.locator('.relocation-row:visible a');
   const sources = () => links.evaluateAll(nodes => nodes.map(node => node.href));
   assert.deepEqual(await sources(), jobs.map(job => job.source_url));
@@ -41,7 +44,8 @@ try {
     await Promise.all(nodes.map(img => img.decode()));
   });
   const destination = page.getByLabel('Destination', {exact:true});
-  if (new Set(jobs.map(job => job.country)).size > 1) {
+  const multipleCountries = new Set(jobs.map(job => job.country)).size > 1;
+  if (multipleCountries) {
     const country = jobs.at(-1).country;
     await destination.selectOption(country);
     const expected = jobs.filter(job => job.country === country).map(job => job.source_url);
@@ -52,6 +56,42 @@ try {
     assert.deepEqual(await sources(), expected);
     await page.goto(new URL('?country=INVALID', page.url()).href);
     assert.deepEqual(await sources(), jobs.map(job => job.source_url));
+  }
+  if (jobs.length) {
+    await page.setViewportSize({width:1280, height:900});
+    const job = jobs[0];
+    const query = page.getByRole('searchbox', {name:'Search roles, companies or cities'});
+    const text = job.company.toUpperCase();
+    const heading = page.locator('#abroad-results-title');
+    await query.fill(text);
+    await query.press('Enter');
+    assert.ok(await heading.evaluate(el => el === document.activeElement));
+    assert.ok((await sources()).includes(job.source_url));
+    assert.equal(new URL(page.url()).searchParams.get('q'), text);
+    if (multipleCountries) {
+      const choice = page.locator('[data-destination="' + job.country + '"]');
+      await choice.click();
+      assert.equal(await choice.getAttribute('aria-pressed'), 'true');
+      assert.deepEqual(await page.locator('.relocation-row:visible').evaluateAll(rows => [...new Set(rows.map(row => row.dataset.country))]), [job.country]);
+    }
+    const filtered = await sources();
+    assert.ok(filtered.includes(job.source_url));
+    await page.setViewportSize({width:390, height:844});
+    await page.reload();
+    assert.deepEqual(await sources(), filtered);
+    assert.equal(await query.inputValue(), text);
+    if (multipleCountries) assert.equal(await destination.inputValue(), job.country);
+    await page.getByRole('button', {name:'Clear keyword search: ' + text}).click();
+    assert.equal(await query.inputValue(), '');
+    assert.deepEqual(await sources(), jobs.filter(row => !multipleCountries || row.country === job.country).map(row => row.source_url));
+    await query.fill('no-matching-job-7f5066');
+    assert.equal(await links.count(), 0);
+    assert.ok(await page.getByRole('heading', {name:'No matching roles'}).isVisible());
+    assert.ok(await page.locator('#relocation-empty').isHidden());
+    await page.getByRole('button', {name:'Clear filters'}).click();
+    assert.ok(await query.evaluate(el => el === document.activeElement));
+    assert.deepEqual(await sources(), jobs.map(row => row.source_url));
+    assert.equal(new URL(page.url()).search, '');
   }
   for (const width of [1440,1024,768,481,390,361,320]) {
     await page.setViewportSize({width,height:850});
@@ -80,5 +120,5 @@ try {
     assert.equal(await links.count(), 0);
     assert.ok(await page.locator('#relocation-empty').isVisible());
   }
-  console.log(engine + ': verified ' + jobs.length + ' relocation postings, destination links, navigation, mobile layout and expiry.');
+  console.log(engine + ': verified ' + jobs.length + ' relocation postings, shared keyword and country filters, navigation, mobile layout and expiry.');
 } finally { await browser.close(); }
