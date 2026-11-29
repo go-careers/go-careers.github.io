@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { relocationListings } from '../scripts/relocation.mjs';
+import { relocationListings, relocationPage } from '../scripts/relocation.mjs';
 import { columns } from '../scripts/jobs.mjs';
 import { build } from '../scripts/build.mjs';
 
@@ -17,12 +17,19 @@ const sample = {
 
 test('relocation requires an overseas destination, source and explicit support', () => {
   for (const change of [{country:'IN'}, {country:'ZZ'}, {country:'Tokyo'}, {relocation_support:' '},
-    {visa_support:''}, {source_url:'javascript:void(0)'}, {source_url:'https://a:b@example.com'},
+    {visa_support:''}, {experience:' '}, {experience:5}, {source_url:'javascript:void(0)'}, {source_url:'https://a:b@example.com'},
     {posted_date:'2026-02-30'}, {ingested_at:''}, {verified_date:'2025-01-01'}]) {
     assert.throws(() => relocationListings([{...sample, ...change}], day));
   }
   assert.throws(() => relocationListings([sample, sample], day), /duplicate/);
   assert.throws(() => relocationListings([sample, {...sample, id:'other'}], day), /duplicate/);
+});
+
+test('years of experience preserve employer qualifications and support older listings', () => {
+  const render = job => relocationPage(relocationListings([job], day), () => '');
+  assert.match(render(sample), /<dt>Years of experience<\/dt><dd>Not specified<\/dd>/);
+  const qualified = {...sample, experience:'Around 5 years in R&D preferred'};
+  assert.match(render(qualified), /<dt>Years of experience<\/dt><dd>Around 5 years in R&amp;D preferred<\/dd>/);
 });
 
 test('relocation uses the inclusive publication window, employer closing dates and first import order', () => {

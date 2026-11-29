@@ -260,6 +260,9 @@ button:disabled { opacity: .45; cursor: default; }
 .relocation-place { margin: 1px 0 0; font-size: 13px; }
 .relocation-place span { margin-right: 3px; }
 .relocation-role h3 { margin: 12px 0 5px; font-size: clamp(21px, 2vw, 27px); line-height: 1.18; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.relocation-experience { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 7px 0; font-size: 14px; }
+.relocation-experience dt { color: var(--muted); }
+.relocation-experience dd { margin: 0; font-weight: 600; }
 .relocation-description { max-width: 82ch; margin: 0; font-size: 15px; }
 .moving-support { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 13px 16px; border-radius: 8px; background: #f0f5ee; }
 .moving-support > div + div { padding-left: 16px; border-left: 1px solid #cddcca; }

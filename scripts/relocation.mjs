@@ -15,6 +15,7 @@ export function relocationListings(rows, today) {
     for (const key of ['title', 'company', 'city', 'description', 'relocation_support', 'visa_support']) {
       if (typeof row[key] !== 'string' || !row[key].trim()) fail('missing ' + key);
     }
+    if (row.experience !== undefined && (typeof row.experience !== 'string' || !row.experience.trim())) fail('experience must be non-empty text');
     if (!/^[A-Z]{2}$/.test(row.country) || ['IN', 'ZZ'].includes(row.country) || !countryNames.of(row.country)) fail('expected a destination country outside India');
     const source = new URL(row.source_url);
     if (source.protocol !== 'https:' || source.username || source.password || links.has(source.href)) fail('invalid or duplicate employer link');
@@ -41,7 +42,9 @@ export function relocationPage(jobs, companyMark) {
       <div class="relocation-card-top"><div class="relocation-identity">${companyMark(job, index)}<div><p class="relocation-company">${e(job.company)}</p>
         <p class="relocation-place"><span aria-hidden="true">${flag(job.country)}</span> ${e(place)}</p></div></div>
         <a class="row-link" href="${e(job.source_url)}" aria-label="View ${e(job.title)} at ${e(job.company)} on the employer’s site"><span>View<span class="opening-suffix"> opening</span></span> <span aria-hidden="true">↗</span></a></div>
-      <h3>${e(job.title)}</h3><p class="relocation-description">${e(job.description)}</p>
+      <h3>${e(job.title)}</h3>
+      <dl class="relocation-experience"><dt>Years of experience</dt><dd>${e(job.experience ?? 'Not specified')}</dd></dl>
+      <p class="relocation-description">${e(job.description)}</p>
     </div>
     <dl class="moving-support"><div><dt><span aria-hidden="true">📦</span> Moving assistance</dt><dd>${e(job.relocation_support)}</dd></div>
       <div><dt><span aria-hidden="true">🛂</span> Visa support</dt><dd>${e(job.visa_support)}</dd></div></dl>

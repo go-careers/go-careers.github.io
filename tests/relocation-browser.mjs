@@ -34,6 +34,8 @@ try {
   const links = page.locator('.relocation-row:visible a');
   const sources = () => links.evaluateAll(nodes => nodes.map(node => node.href));
   assert.deepEqual(await sources(), jobs.map(job => job.source_url));
+  assert.deepEqual(await page.locator('.relocation-row:visible .relocation-experience dd').allInnerTexts(),
+    jobs.map(job => job.experience ?? 'Not specified'));
   const logos = new Map(JSON.parse(await readFile(new URL('../data/company-logos.json', import.meta.url))).logos.map(({company, file}) => [company, file]));
   const images = page.locator('.relocation-row img');
   assert.deepEqual(await images.evaluateAll(nodes => nodes.map(img => img.src.split('/').pop())),
