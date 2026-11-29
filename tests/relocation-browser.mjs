@@ -95,13 +95,19 @@ try {
     assert.deepEqual(await sources(), jobs.map(row => row.source_url));
     assert.equal(new URL(page.url()).search, '');
   }
-  for (const width of [1440,1024,768,481,390,361,320]) {
+  for (const width of [1440,1024,768,721,720,650,621,481,390,361,320]) {
     await page.setViewportSize({width,height:850});
     assert.ok(await page.evaluate(() => {
       const header = document.querySelector('.brand').getBoundingClientRect();
       const nav = document.querySelector('.nav nav').getBoundingClientRect();
       return document.documentElement.scrollWidth <= innerWidth && header.right <= nav.left && nav.right <= innerWidth;
     }), 'Navigation or cards overflow at ' + width);
+    if (jobs.length) assert.ok(await page.locator('#abroad-query').evaluate(input => {
+      const ctx = document.createElement('canvas').getContext('2d');
+      const style = getComputedStyle(input);
+      ctx.font = style.fontSize + ' ' + style.fontFamily;
+      return ctx.measureText(input.placeholder).width <= input.clientWidth;
+    }), 'Relocation search prompt fits at ' + width);
   }
   if (process.env.AXE_MODULE && engine === 'chromium') {
     const axe = await import(pathToFileURL(process.env.AXE_MODULE).href);

@@ -110,6 +110,7 @@ try {
   assert.equal(new URL(page.url()).searchParams.get('saved'), '1');
   await page.reload();
   assert.equal(await count(), 1, 'Saved roles survive reload');
+  await page.locator('.job-card:visible h3 a').focus();
   assert.equal(await page.locator('.job-card:visible').getAttribute('data-id'), savedId);
   const savedDetail = await context.newPage();
   await savedDetail.goto(`${base}/jobs/${savedId}/`);
@@ -117,6 +118,7 @@ try {
   await savedDetail.locator('[data-save-id]').click();
   await page.waitForFunction(() => document.querySelector('#saved-count').textContent === '0');
   assert.equal(await count(), 0, 'Unsave synchronizes between tabs');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'saved-view', 'A removed saved job leaves focus in its view');
   await savedDetail.close();
   await page.locator('#empty-browse').click();
   await page.locator('#search').fill('unmatched-shortlist-check');

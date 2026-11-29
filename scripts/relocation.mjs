@@ -58,7 +58,7 @@ export function relocationPage(jobs, companyMark) {
       <form class="relocation-search" id="relocation-search" role="search" hidden>
         <label class="sr-only" for="abroad-query">Search roles, companies or cities</label>
         <svg class="ui-icon" aria-hidden="true" width="19" height="19"><use href="../assets/navigation.svg#search"></use></svg>
-        <input id="abroad-query" name="q" type="search" placeholder="Role, company or city" autocomplete="off">
+        <input id="abroad-query" name="q" type="search" placeholder="Role, company, city" autocomplete="off">
         <button class="button" type="submit">Search</button>
       </form>
     </div><div class="relocation-photo"><img src="../assets/relocation-flight.webp" alt="" width="1152" height="740" fetchpriority="high"></div></header>

@@ -32,13 +32,9 @@
     try { localStorage.setItem(savedKey, JSON.stringify([...saved])); storageAvailable = true; }
     catch { storageAvailable = false; }
     syncSavedButtons();
+    if (button.closest('.job-card')) button.focus({preventScroll: true});
     onSavedChange();
     if (!removing) track('job_saved', { job_id: id });
-    const card = button.closest('.job-card');
-    if (card) {
-      const nextFocus = card.hidden ? document.querySelector('.job-card:not([hidden]) [data-save-id]') || byId('saved-view') : button;
-      nextFocus.focus({preventScroll: true});
-    }
     clearTimeout(statusTimer);
     byId('save-status').textContent = removing ? 'Job removed from saved jobs.' : storageAvailable ? 'Job saved on this browser.' : 'Saved for this visit. Browser storage is unavailable.';
     statusTimer = setTimeout(() => { byId('save-status').textContent = ''; }, 4500);
@@ -242,8 +238,7 @@
   byId('filters-done').addEventListener('click', () => {
     filterToggle.setAttribute('aria-expanded', 'false');
     syncFilterPanel();
-    filterToggle.focus({preventScroll: true});
-    byId('view-bar').scrollIntoView({block: 'start'});
+    focusResults();
   });
   function readURL() {
     const params = new URLSearchParams(location.search);
@@ -340,6 +335,8 @@
     const currentTime = now.toISOString();
     const active = card => activeOn(card, date);
     const focusedCardControl = list.contains(document.activeElement) ? document.activeElement : null;
+    const focusedRow = focusedCardControl?.closest('.job-card');
+    const oldIndex = focusedRow ? [...list.querySelectorAll('.job-card:not([hidden])')].indexOf(focusedRow) : -1;
     const tokens = controls.q.value
       .trim()
       .toLowerCase()
@@ -399,6 +396,7 @@
         a.dataset.ingested.localeCompare(b.dataset.ingested));
     }
     const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    const previousPage = page;
     page = Math.min(page, pages);
     cards.forEach((card) => {
       card.hidden = true;
@@ -407,7 +405,13 @@
       list.append(card);
       card.hidden = index < (page - 1) * pageSize || index >= page * pageSize;
     });
-    if (focusedCardControl && !focusedCardControl.closest('.job-card').hidden) focusedCardControl.focus({preventScroll: true});
+    if (focusedRow && !focusedRow.hidden) focusedCardControl.focus({preventScroll: true});
+    else if (focusedRow) {
+      const remaining = list.querySelectorAll('.job-card:not([hidden])');
+      const index = previousPage > page ? remaining.length - 1 : Math.min(oldIndex, remaining.length - 1);
+      const selector = focusedCardControl.matches('button') ? '[data-save-id]' : 'h3 a';
+      (remaining[index]?.querySelector(selector) || byId(savedOnly ? 'saved-view' : 'all-view')).focus();
+    }
     const start = filtered.length ? (page - 1) * pageSize + 1 : 0;
     byId("result-count").textContent = filtered.length
       ? `Showing ${start}–${Math.min(page * pageSize, filtered.length)} of ${filtered.length} opportunities`
@@ -416,6 +420,7 @@
     byId('saved-count').textContent = savedCount;
     byId('saved-view').setAttribute('aria-pressed', String(savedOnly));
     byId('all-view').setAttribute('aria-pressed', String(!savedOnly));
+    byId('open-roles').textContent = savedOnly ? 'Saved jobs' : 'Open roles';
     for (const link of document.querySelectorAll('[data-nav-view]')) {
       const current = (link.dataset.navView === 'saved') === savedOnly;
       link.classList.toggle('nav-current', current);
@@ -457,9 +462,12 @@
         button.textContent = `${label} ×`;
         button.setAttribute("aria-label", `Remove ${label} filter`);
         button.addEventListener("click", () => {
+          const index = [...chips.children].indexOf(button);
           input.value = "";
           changed();
-          (chips.querySelector("button") || controls.q).focus({ preventScroll: true });
+          const neighbor = chips.children[index] || chips.lastElementChild;
+          if (neighbor) neighbor.focus();
+          else focusResults();
         });
         return button;
       }));
@@ -511,14 +519,16 @@
   byId("search-form").addEventListener("submit", (event) => {
     event.preventDefault();
     changed();
-    byId("opportunities").scrollIntoView({
-      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "auto"
-        : "smooth",
-    });
+    focusResults();
   });
-  byId("reset").addEventListener("click", reset);
-  byId("empty-reset").addEventListener("click", reset);
+  byId("reset").addEventListener("click", () => {
+    reset();
+    controls.experience.focus();
+  });
+  byId("empty-reset").addEventListener("click", () => {
+    reset();
+    focusResults();
+  });
   document.querySelectorAll("[data-quick]").forEach((button) =>
     button.addEventListener("click", () => {
       const control = controls[button.dataset.quick];
@@ -526,14 +536,15 @@
       changed();
     }),
   );
-  function focusResults() {
-    list.querySelector(".job-card:not([hidden]) h3 a")?.focus({ preventScroll: true });
-    byId("opportunities").scrollIntoView();
+  function focusResults(target = byId('empty-state').hidden ? byId('open-roles') : byId('empty-title')) {
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: 'start'});
   }
+  const focusFirstJob = () => focusResults(list.querySelector('.job-card:not([hidden]) h3 a') || undefined);
   byId("page-select").addEventListener("change", () => {
     page = Number(byId("page-select").value);
     render();
-    focusResults();
+    focusFirstJob();
   });
   for (const [id, delta] of [
     ["previous", -1],
@@ -542,7 +553,7 @@
     byId(id).addEventListener("click", () => {
       page += delta;
       render();
-      focusResults();
+      focusFirstJob();
     });
   window.addEventListener("popstate", () => {
     readURL();

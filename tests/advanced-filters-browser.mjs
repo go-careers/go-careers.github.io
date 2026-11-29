@@ -40,6 +40,17 @@ try {
   await page.clock.install({time:new Date('2026-11-28T18:29:00Z')});
   await page.goto(origin);
   const visible = () => page.locator('.job-card:visible').evaluateAll(cards => cards.map(card => card.dataset.id));
+  const focused = () => page.evaluate(() => document.activeElement.id);
+  await page.locator('#search').fill('backend');
+  await page.locator('#search').press('Enter');
+  assert.equal(await focused(), 'open-roles');
+  await page.locator('#active-filters button').click();
+  assert.equal(await focused(), 'open-roles');
+  await page.locator('#search').fill('no-matching-role');
+  await page.locator('#search').press('Enter');
+  assert.equal(await focused(), 'empty-title');
+  await page.locator('#empty-reset').click();
+  assert.equal(await focused(), 'open-roles');
   const advanced = page.locator('#advanced-filters');
   assert.ok(!await page.getByLabel('Salary source').isVisible());
   await advanced.locator('summary').focus();
@@ -57,6 +68,7 @@ try {
   assert.equal(await page.locator('#advanced-count').innerText(), '(4)');
   await page.locator('.job-card:visible .save-job').click();
   await page.locator('#saved-view').click();
+  assert.equal(await page.locator('#open-roles').innerText(), 'Saved jobs');
   await page.locator('#job-charts summary').click();
   await page.getByRole('button', {name:'Remote, 1 job'}).click();
   const search = new URL(page.url()).search;
@@ -71,10 +83,12 @@ try {
   assert.ok(await page.locator('#empty-state').isVisible());
   assert.equal(await page.locator('#filters-done').innerText(), 'Show 0 results');
   await page.locator('#filters-done').click();
+  assert.equal(await focused(), 'empty-title');
   await page.getByRole('button', {name:'Remove Salary source: Market estimate filter'}).click();
   assert.deepEqual(await visible(), ['ai-backend']);
   assert.ok(!new URL(page.url()).searchParams.has('pay'));
   await page.locator('#all-view').click();
+  assert.equal(await page.locator('#open-roles').innerText(), 'Open roles');
   await page.locator('#filter-toggle').click();
   await page.locator('#reset').click();
   assert.equal((await visible()).length, roles.length);
@@ -84,6 +98,15 @@ try {
   assert.deepEqual(await visible(), ['frontend']);
   await page.goto(origin + '/?stage=invalid&role=invalid&added=99&pay=invalid');
   assert.equal((await visible()).length, roles.length);
+  for (const id of await visible()) {
+    const save = page.locator(`[data-save-id="${id}"]`);
+    if (await save.getAttribute('aria-pressed') === 'false') await save.click();
+  }
+  await page.locator('#saved-view').click();
+  const savedIds = await visible();
+  await page.locator(`[data-save-id="${savedIds[1]}"]`).focus();
+  await page.keyboard.press('Space');
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.saveId), savedIds[2]);
   await page.goto(origin + '/?added=1');
   assert.deepEqual(await visible(), ['ai-backend']);
   await page.clock.fastForward(60001);

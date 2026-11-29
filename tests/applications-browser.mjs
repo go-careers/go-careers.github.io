@@ -66,6 +66,23 @@ try {
   assert.deepEqual(await tracker.locator('.application-row h2').allTextContents(), [second.title,first.title]);
   await tracker.reload();
   assert.equal(await tracker.locator('.application-row').count(), 2);
+  // Updating the list in another tab must preserve a focused job link.
+  await tracker.getByRole('link', {name:first.title}).focus();
+  await detail.evaluate(() => {
+    const prefix = 'go-careers:applied:v1:';
+    for (const id of ['older-a', 'older-b']) {
+      localStorage.setItem(prefix + id, JSON.stringify({title:id, company:'Example', appliedAt:'2026-11-01T12:00:00Z'}));
+    }
+  });
+  const olderA = tracker.getByRole('button', {name:/Remove older-a/});
+  const olderB = tracker.getByRole('button', {name:/Remove older-b/});
+  await olderB.waitFor();
+  assert.ok(await tracker.getByRole('link', {name:first.title}).evaluate(el => el === document.activeElement));
+  await olderA.focus();
+  await tracker.keyboard.press('Enter');
+  assert.ok(await olderB.evaluate(el => el === document.activeElement), 'Removing a middle row focuses its neighbor');
+  await tracker.keyboard.press('Enter');
+  assert.equal(await tracker.locator('.application-row').count(), 2);
 
   await detail.clock.fastForward(61000);
   const oldRow = tracker.locator('.application-row').filter({hasText:first.title});

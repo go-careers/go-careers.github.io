@@ -40,6 +40,7 @@
     const fragment = document.createDocumentFragment();
     for (const record of records) {
       const row = template.content.firstElementChild.cloneNode(true);
+      row.dataset.id = record.id;
       const title = row.querySelector('h2');
       if (Object.hasOwn(listedThrough, record.id) && listedThrough[record.id] >= renderedDay) {
         const link = document.createElement('a');
@@ -74,10 +75,18 @@
         mark.textContent = record ? 'Applied' : 'Mark as applied';
         feedback.textContent = record ? 'Marked as applied on ' + dateLabel.format(new Date(record.appliedAt)) + '.' : '';
       } else {
-        const focused = document.activeElement?.dataset.removeId;
+        const focused = document.activeElement;
+        const oldRow = focused?.closest('.application-row');
+        const oldIndex = [...list.children].indexOf(oldRow);
+        const wasEmptyLink = empty.contains(focused);
         renderHistory();
-        if (focused) (list.querySelector(`[data-remove-id="${CSS.escape(focused)}"]`) ||
-          list.querySelector('button') || empty.querySelector('a')).focus({preventScroll: true});
+        if (oldRow || (wasEmptyLink && empty.hidden)) {
+          const sameRow = oldRow && list.querySelector(`[data-id="${CSS.escape(oldRow.dataset.id)}"]`);
+          const neighbor = list.children[Math.max(0, oldIndex)] || list.lastElementChild;
+          const row = sameRow || neighbor;
+          const target = (focused.matches('a') && row?.querySelector('a')) || row?.querySelector('button') || empty.querySelector('a');
+          target.focus();
+        }
       }
     } catch {
       feedback.textContent = 'Allow browser storage to use the application tracker.';
