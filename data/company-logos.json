@@ -2207,6 +2207,60 @@
       "checked_at": "2026-11-28",
       "retrieved_at": "2026-11-28T11:34:05.614289+00:00",
       "source_sha256": "85d9cfb284cf95cb1a4f50ab15c371caa4ee3477495f281facc467ffa2873a55"
+    },
+    {
+      "company": "OpenAI",
+      "file": "openai.png",
+      "page": "https://openai.com/",
+      "url": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:47:08.570069+00:00",
+      "source_sha256": "20e104394082ee2d501a2bd118ec36b8ae8bcf75c8ab5dee51c3a361e34f6837"
+    },
+    {
+      "company": "Halter",
+      "file": "halter.png",
+      "page": "https://www.halterhq.com/",
+      "url": "https://cdn.prod.website-files.com/693759106134f1ff8dd54d9e/693759106134f1ff8dd54f90_favicon-256.png",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:47:08.632013+00:00",
+      "source_sha256": "4f8183cc1ba04ae0ae8710d22da644ab2e3b202b61e159a63b34a4e05aacdefc"
+    },
+    {
+      "company": "Partly",
+      "file": "partly.png",
+      "page": "https://www.partly.com/",
+      "url": "https://www.partly.com/us/apple-icon",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:47:09.078250+00:00",
+      "source_sha256": "9e855fd2accee4fc0f18a0eb0deae36acdc0ee4f2828647ebefb508895a6455a"
+    },
+    {
+      "company": "The University of Queensland",
+      "file": "university-of-queensland.png",
+      "page": "https://www.uq.edu.au/",
+      "url": "https://static.uq.net.au/v10/logos/corporate/uq-apple-touch-icon.png",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:47:09.371442+00:00",
+      "source_sha256": "949b57ce56ae24af782b2993e922cd9507e902100bfec7a1f51a1804dcc752ce"
+    },
+    {
+      "company": "Wise",
+      "file": "wise.png",
+      "page": "https://wise.com/",
+      "url": "https://wise.com/public-resources/assets/icons/wise-personal/apple_touch_icon.png",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:48:11.949843+00:00",
+      "source_sha256": "0306b7127c224a8a0b95e74a080628119c534224d58a7c01e73630af3b9dbc2f"
+    },
+    {
+      "company": "Scalable Capital",
+      "file": "scalable-capital.png",
+      "page": "https://de.scalable.capital/en",
+      "url": "https://de.scalable.capital/apple-icon.png?apple-icon.1vj-6g1ntsmpi.png",
+      "checked_at": "2026-11-29",
+      "retrieved_at": "2026-11-29T06:48:12.383184+00:00",
+      "source_sha256": "a06c59ab0e75088f970f77330da7cbe365ce70b15fadd15a49f896c76060e1a7"
     }
   ]
 }
