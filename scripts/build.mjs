@@ -132,9 +132,9 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     </div><div class="chart-footer"><span>Select a bar to filter jobs. Select it again to clear.</span><a id="chart-result-link" href="#open-roles">View results ↓</a></div></details>`;
   const navigation = (path, prefix) => {
     const links = [
-      {icon: 'search', label: 'Browse jobs', text: 'Browse<span class="nav-suffix"> jobs</span>', href: '#opportunities', view: 'all', current: path === '' ? 'page' : /^(jobs|browse)\//.test(path) ? 'location' : ''},
+      {icon: 'search', label: 'Browse jobs', text: 'Browse<span class="nav-suffix"> jobs</span>', href: '', view: 'all', current: path === '' ? 'page' : /^(jobs|browse)\//.test(path) ? 'location' : ''},
       {icon: 'globe', label: 'Jobs abroad with relocation', text: 'Jobs abroad', href: relocationPath, current: path === relocationPath ? 'page' : path.startsWith(relocationPath) && 'location'},
-      {icon: 'bookmark', label: 'Saved jobs', text: 'Saved<span class="nav-suffix"> jobs</span>', href: '?saved=1#opportunities', view: 'saved'},
+      {icon: 'bookmark', label: 'Saved jobs', text: 'Saved<span class="nav-suffix"> jobs</span>', href: '?saved=1', view: 'saved'},
       {icon: 'applications', label: 'Applications', text: 'Applications', href: applicationsPath, current: path === applicationsPath && 'page'},
     ];
     return `<nav aria-label="Main navigation">${links.map(({icon, label, text, href, view, current}) => `<a href="${prefix}${href}" aria-label="${label}" class="nav-item${current ? ' nav-current' : ''}${view === 'saved' ? ' saved-nav' : ''}"${current ? ` aria-current="${current}"` : ''}${view ? ` data-nav-view="${view}"` : ''}${view === 'saved' ? ' hidden' : ''}>

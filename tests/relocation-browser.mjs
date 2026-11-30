@@ -14,6 +14,20 @@ try {
   const page = await context.newPage();
   await page.route('https://cloud.umami.is/**', route => route.abort());
   await page.goto(base);
+  const nav = page.getByRole('navigation', {name:'Main navigation'});
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({width, height:812});
+    for (const name of ['Applications', 'Saved jobs', 'Browse jobs', 'Jobs abroad with relocation', 'Browse jobs']) {
+      const link = nav.getByRole('link', {name, exact:true});
+      if (width === 390) {
+        await link.focus();
+        await link.press('Enter');
+      } else await link.click();
+      await nav.locator('[aria-current="page"]').and(link).waitFor();
+      assert.equal(new URL(page.url()).hash, '', name + ' should open at the top');
+      assert.equal(await page.evaluate(() => scrollY), 0);
+    }
+  }
   const views = page.getByRole('group', {name:'Job views'});
   const abroad = views.getByRole('link', {name:'Jobs abroad', exact:true});
   for (const width of [1440, 390, 320]) {
@@ -29,7 +43,6 @@ try {
   await page.waitForURL('**/relocation/');
   assert.ok(await page.getByRole('heading', {level:1, name:'Jobs abroad with relocation'}).isVisible());
   assert.equal(await page.locator('.relocation-toolbar button').count(), 0);
-  const nav = page.getByRole('navigation', {name:'Main navigation'});
   assert.equal(await nav.locator('[aria-current]').count(), 1);
   assert.equal(await nav.getByRole('link', {name:'Jobs abroad with relocation'}).getAttribute('aria-current'), 'page');
   const links = page.locator('.relocation-row:visible .row-link');
@@ -134,6 +147,8 @@ try {
     await page.getByRole('link', {name:job.title, exact:true}).click();
     assert.ok(new URL(page.url()).pathname.endsWith('/relocation/' + job.id + '/'));
     await page.getByRole('link', {name:'Saved jobs', exact:true}).click();
+    const savedTab = nav.locator('[data-nav-view="saved"][aria-current="page"]');
+    await savedTab.waitFor();
     const visibleRows = page.locator('#job-list .job-card:visible');
     const abroadId = 'relocation/' + job.id;
     assert.equal(await visibleRows.count(), 1);
@@ -152,7 +167,9 @@ try {
     assert.equal(await visibleRows.count(), 1);
     await visibleRows.getByRole('link', {name:job.title, exact:true}).click();
     await page.getByRole('link', {name:'Back to your results', exact:false}).click();
+    await savedTab.waitFor();
     assert.equal(new URL(page.url()).searchParams.get('saved'), '1');
+    assert.equal(new URL(page.url()).hash, '#opportunities');
     assert.equal(await page.locator('#company').inputValue(), job.company);
     assert.equal(await visibleRows.getAttribute('data-id'), abroadId);
     await page.goto(new URL('../?saved=1', filteredURL.href).href);

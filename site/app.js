@@ -74,6 +74,7 @@
       const back = detail.querySelector(".back-link");
       const fromSaved = new URLSearchParams(returnQuery).get('saved') === '1';
       const url = new URL(fromSaved ? document.querySelector('.saved-nav').href : back.href);
+      if (fromSaved) url.hash = 'opportunities';
       url.search = returnQuery;
       back.href = url.href;
       back.textContent = "← Back to your results";
