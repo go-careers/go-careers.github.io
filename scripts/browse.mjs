@@ -2,12 +2,12 @@ import { jobLocations } from './locations.mjs';
 
 // Keep a bounded set of useful destinations. Free-text searches and combinations
 // of filters stay on the main board.
-const topics = [
-  ['ai-ml-jobs-india', 'AI and machine learning', 'AI and machine learning jobs in India', /\b(ai|artificial intelligence|gen[ -]?ai|ml|mlops|machine[ -]learning|deep learning|applied scientist|data scien(?:ce|tist)|computer vision|nlp|llms?)\b/i],
-  ['backend-jobs-india', 'Backend engineering', 'Backend engineering jobs in India', /\bback[ -]?end\b/i],
-  ['frontend-jobs-india', 'Frontend engineering', 'Frontend engineering jobs in India', /\bfront[ -]?end\b/i],
-  ['full-stack-jobs-india', 'Full-stack engineering', 'Full-stack engineering jobs in India', /\bfull[ -]?stack\b/i],
-  ['devops-sre-jobs-india', 'DevOps and SRE', 'DevOps and site reliability jobs in India', /\b(devops|sre|site reliability)\b/i],
+export const roleTopics = [
+  ['ai-ml', 'AI and machine learning', /\b(ai|artificial intelligence|gen[ -]?ai|ml|mlops|machine[ -]learning|deep learning|applied scientist|data scien(?:ce|tist)|computer vision|nlp|llms?)\b/i],
+  ['backend', 'Backend engineering', /\bback[ -]?end\b/i],
+  ['frontend', 'Frontend engineering', /\bfront[ -]?end\b/i],
+  ['full-stack', 'Full-stack engineering', /\bfull[ -]?stack\b/i],
+  ['devops-sre', 'DevOps and SRE', /\b(devops|sre|site reliability)\b/i],
 ];
 const metros = new Set(['bengaluru', 'chennai', 'delhi-ncr', 'hyderabad', 'mumbai', 'pune']);
 
@@ -19,8 +19,9 @@ export function browseCollections(jobs, places) {
       byLocation.get(place.id).push(job);
     }
   }
-  const collections = topics.map(([slug, label, heading, pattern]) => ({
-    slug, label, heading, group: 'Role', roleFamily: true, jobs: jobs.filter(job => pattern.test(job.title)),
+  const collections = roleTopics.map(([key, label, pattern]) => ({
+    slug: key + '-jobs-india', label, heading: (key === 'devops-sre' ? 'DevOps and site reliability' : label) + ' jobs in India',
+    group: 'Role', roleFamily: true, jobs: jobs.filter(job => pattern.test(job.title)),
   }));
   collections.push({
     slug: 'engineering-internships-india', label: 'Engineering internships', heading: 'Startup engineering internships in India',

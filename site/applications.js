@@ -30,7 +30,7 @@
       const key = localStorage.key(i);
       if (!key?.startsWith(prefix)) continue;
       const id = key.slice(prefix.length);
-      if (!/^[a-z0-9-]{1,100}$/.test(id)) continue;
+      if (!/^(?:relocation\/)?[a-z0-9-]{1,100}$/.test(id)) continue;
       const record = read(id);
       if (record) records.push(record);
     }
@@ -44,7 +44,7 @@
       const title = row.querySelector('h2');
       if (Object.hasOwn(listedThrough, record.id) && listedThrough[record.id] >= renderedDay) {
         const link = document.createElement('a');
-        link.href = '../jobs/' + record.id + '/';
+        link.href = (record.id.startsWith('relocation/') ? '../' : '../jobs/') + record.id + '/';
         link.textContent = record.title;
         title.append(link);
       } else {

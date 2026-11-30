@@ -7,13 +7,14 @@
   const decodeSaved = value => {
     try {
       const ids = JSON.parse(value || '[]');
-      return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === 'string' && /^[a-z0-9-]{1,100}$/.test(id)).slice(0, 1000) : []);
+      return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === 'string' && /^(?:relocation\/)?[a-z0-9-]{1,100}$/.test(id)).slice(0, 1000) : []);
     } catch { return new Set(); }
   };
   let saved = new Set(), storageAvailable = true, onSavedChange = () => {}, statusTimer;
   try { saved = decodeSaved(localStorage.getItem(savedKey)); }
   catch { storageAvailable = false; }
-  const saveButtons = [...document.querySelectorAll('[data-save-id]')];
+  const abroadBookmarks = byId('relocation-bookmarks')?.content;
+  const saveButtons = [...document.querySelectorAll('[data-save-id]'), ...(abroadBookmarks?.querySelectorAll('[data-save-id]') || [])];
   function syncSavedButtons() {
     for (const button of saveButtons) {
       const selected = saved.has(button.dataset.saveId);
@@ -51,6 +52,7 @@
     share.addEventListener("click", async () => {
       const sharedURL = new URL(location.href);
       sharedURL.searchParams.delete('return');
+      sharedURL.hash = '';
       try {
         await navigator.clipboard.writeText(sharedURL.href);
         byId("share-status").textContent = "Job link copied.";
@@ -60,11 +62,18 @@
     });
   }
   const detail = document.querySelector(".detail-page");
+  function setReturnQuery(link) {
+    const url = new URL(link.href);
+    if (location.search) url.searchParams.set('return', location.search);
+    else url.searchParams.delete('return');
+    if (link.href !== url.href) link.href = url.href;
+  }
   if (detail) {
     const returnQuery = new URLSearchParams(location.search).get("return");
     if (returnQuery?.startsWith("?")) {
       const back = detail.querySelector(".back-link");
-      const url = new URL(back.href);
+      const fromSaved = new URLSearchParams(returnQuery).get('saved') === '1';
+      const url = new URL(fromSaved ? document.querySelector('.saved-nav').href : back.href);
       url.search = returnQuery;
       back.href = url.href;
       back.textContent = "← Back to your results";
@@ -95,93 +104,175 @@
     if (detail) setInterval(checkDetail, 60000);
     const destination = byId('destination');
     if (destination) {
+      if (new URLSearchParams(location.search).get('saved') === '1') {
+        location.replace(document.querySelector('.saved-nav').href);
+        return;
+      }
       const query = byId('abroad-query');
       const form = byId('relocation-search');
       const heading = byId('abroad-results-title');
-      const clearQuery = byId('abroad-clear-query');
-      const choices = [...document.querySelectorAll('[data-destination]')];
+      const noMatches = byId('relocation-no-matches');
+      const panel = byId('abroad-filters');
+      const chips = byId('abroad-active');
+      const sort = byId('abroad-sort');
+      const controls = [...panel.querySelectorAll('[data-abroad-filter]')];
+      const narrow = matchMedia('(max-width: 760px)');
+      const adaptPanel = () => { panel.open = !narrow.matches; };
+      adaptPanel();
+      narrow.addEventListener('change', adaptPanel);
+
       const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
       const listings = [...document.querySelectorAll('.relocation-row')].map(row => {
-        const terms = ['h3', '.relocation-company', '.relocation-place', '.relocation-description'].map(selector => row.querySelector(selector).textContent);
+        const terms = ['h3', '.relocation-company', '.relocation-place', '.relocation-description', '.moving-support dd', '.relocation-experience dd'];
+        const text = terms.flatMap(selector => [...row.querySelectorAll(selector)].map(node => node.textContent));
         const code = row.dataset.country;
-        return {row, code, search: normalize([...terms, code, {GB:'UK', US:'USA'}[code] || ''].join(' '))};
+        return {row, facets: JSON.parse(row.dataset.filters), search: normalize([...text, code, {GB:'UK', US:'USA'}[code] || ''].join(' '))};
       });
+      const days = [...byId('abroad-posted').options].map(option => option.value).filter(Boolean);
+      let lastSort = '';
+
+      function updateURL(changes) {
+        const url = new URL(location.href);
+        for (const [key, value] of Object.entries(changes)) {
+          if (value) url.searchParams.set(key, value);
+          else url.searchParams.delete(key);
+        }
+        if (url.href !== location.href) history.replaceState(null, '', url);
+        refreshRelocation();
+      }
+      function clearFilters() {
+        const changes = {q: ''};
+        for (const select of controls) changes[select.dataset.abroadFilter] = '';
+        updateURL(changes);
+      }
+      function renderChips(text) {
+        const selected = controls.filter(select => select.value);
+        byId('abroad-filter-count').textContent = selected.length ? '(' + selected.length + ')' : '';
+        const items = selected.map(select => ({
+          key: select.dataset.abroadFilter, label: select.selectedOptions[0].dataset.label, field: select.labels[0].textContent,
+        }));
+        if (text.trim()) items.unshift({key:'q', label:text.trim(), field:'Keyword'});
+        const signature = JSON.stringify(items);
+        if (signature === chips.dataset.signature) return;
+        chips.dataset.signature = signature;
+        chips.hidden = !items.length;
+        chips.replaceChildren(...items.map(({key, label, field}) => {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'filter-chip';
+          chip.dataset.remove = key;
+          chip.textContent = label + ' ×';
+          chip.setAttribute('aria-label', key === 'q' ? 'Clear keyword search: ' + label : 'Remove ' + field + ' filter: ' + label);
+          return chip;
+        }));
+        if (items.length) {
+          const clear = document.createElement('button');
+          clear.type = 'button';
+          clear.className = 'text-button';
+          clear.textContent = 'Clear all';
+          chips.append(clear);
+        }
+      }
+
       function refreshRelocation() {
         const date = today();
         const url = new URL(location.href);
-        const requested = url.searchParams.get('country') || '';
         const text = url.searchParams.get('q') || '';
         if (query.value !== text) query.value = text;
         const words = normalize(text).split(/\s+/).filter(Boolean);
         const current = listings.filter(({row}) => activeOn(row, date));
-        const countries = new Set(current.map(({code}) => code));
-        destination.value = countries.has(requested) ? requested : '';
-        if (requested && !destination.value) {
-          url.searchParams.delete('country');
-          history.replaceState(null, '', url);
+        const todayNumber = Date.parse(date);
+        for (const {row, facets} of current) {
+          const age = (todayNumber - Date.parse(row.dataset.posted)) / 86400000;
+          facets.posted = days.filter(daysBack => age >= 0 && age < Number(daysBack));
         }
-        const counts = new Map();
-        const matches = current.filter(({search, code}) => {
-          if (!words.every(word => search.includes(word))) return false;
-          counts.set(code, (counts.get(code) || 0) + 1);
-          return true;
-        });
-        const visible = new Set(matches.filter(({code}) => !destination.value || code === destination.value));
-        for (const listing of listings) listing.row.hidden = !visible.has(listing);
-        for (const choice of choices) {
-          const code = choice.dataset.destination;
-          choice.hidden = !!code && !countries.has(code);
-          choice.setAttribute('aria-pressed', String(code === destination.value));
-          choice.querySelector('.destination-total').textContent = code ? counts.get(code) || 0 : matches.length;
+        const active = {};
+        for (const select of [...controls, sort]) {
+          const key = select.dataset.abroadFilter || 'sort';
+          const requested = url.searchParams.get(key) || '';
+          select.value = requested;
+          if (requested && (!select.value || (key === 'country' && !current.some(job => job.facets.country.includes(requested))))) {
+            select.value = '';
+            url.searchParams.delete(key);
+          }
+          if (select.value && key !== 'sort') active[key] = select.value;
         }
-        for (const option of destination.options) {
-          option.disabled = !!option.value && !countries.has(option.value);
-          const total = option.value ? counts.get(option.value) || 0 : matches.length;
-          option.textContent = option.dataset.label + ' (' + total + ')';
+        if (url.href !== location.href) history.replaceState(null, '', url);
+
+        const candidates = current.filter(job => words.every(word => job.search.includes(word)));
+        const selections = Object.entries(active);
+        const matches = (job, except) => selections.every(([key, value]) => key === except || job.facets[key].includes(value));
+        const visible = new Set(candidates.filter(job => matches(job)));
+        for (const select of controls) {
+          const key = select.dataset.abroadFilter;
+          const counts = new Map();
+          const eligible = candidates.filter(job => matches(job, key));
+          for (const {facets} of eligible) {
+            for (const value of facets[key]) counts.set(value, (counts.get(value) || 0) + 1);
+          }
+          for (const option of select.options) {
+            const count = option.value ? counts.get(option.value) || 0 : eligible.length;
+            option.disabled = !!option.value && !count && option.value !== select.value;
+            option.textContent = option.dataset.label + ' (' + count + ')';
+          }
         }
-        byId('destination-field').hidden = countries.size < 2 && !destination.value;
+        if (sort.value !== lastSort) {
+          const ordered = [...listings];
+          if (sort.value) ordered.sort((a, b) => {
+            const byDate = a.row.dataset.posted.localeCompare(b.row.dataset.posted);
+            return sort.value === 'oldest' ? byDate : -byDate;
+          });
+          document.querySelector('.relocation-list').append(...ordered.map(job => job.row));
+          lastSort = sort.value;
+        }
+        for (const listing of listings) {
+          listing.row.hidden = !visible.has(listing);
+          if (!listing.row.hidden) {
+            for (const link of listing.row.querySelectorAll('.relocation-detail-link, .relocation-network-link')) setReturnQuery(link);
+          }
+        }
+        byId('destination-field').hidden = !current.length;
+        sort.parentElement.hidden = !current.length;
         form.hidden = !current.length;
-        const selected = destination.selectedOptions[0];
-        heading.textContent = destination.value ? 'Roles in ' + selected.dataset.label : 'Open roles';
-        clearQuery.hidden = !words.length || !current.length;
-        clearQuery.querySelector('span').textContent = text.trim();
-        clearQuery.setAttribute('aria-label', 'Clear keyword search: ' + text.trim());
+        const country = destination.selectedOptions[0].dataset.label;
+        heading.textContent = destination.value ? 'Roles in ' + country : 'Open roles';
+        renderChips(text);
         const summary = visible.size + (visible.size === 1 ? ' opening' : ' openings');
         const count = byId('relocation-count');
         if (count.textContent !== summary) count.textContent = summary;
+        byId('abroad-show-results').textContent = 'Show ' + summary;
         byId('relocation-empty').hidden = current.length > 0;
-        byId('relocation-no-matches').hidden = !current.length || visible.size > 0;
+        noMatches.hidden = !current.length || visible.size > 0;
         if (!current.length) markClosedPage();
       }
-      function setFilters(country, text) {
-        const url = new URL(location.href);
-        if (country) url.searchParams.set('country', country);
-        else url.searchParams.delete('country');
-        if (text) url.searchParams.set('q', text);
-        else url.searchParams.delete('q');
-        if (url.href !== location.href) history.replaceState(null, '', url);
-        refreshRelocation();
+      query.addEventListener('input', () => updateURL({q: query.value}));
+      for (const select of controls) {
+        select.addEventListener('change', () => updateURL({[select.dataset.abroadFilter]: select.value}));
       }
-      query.addEventListener('input', () => setFilters(destination.value, query.value));
-      clearQuery.addEventListener('click', () => {
-        setFilters(destination.value, '');
+      sort.addEventListener('change', () => updateURL({sort: sort.value}));
+      chips.addEventListener('click', event => {
+        const button = event.target.closest('button');
+        if (!button) return;
+        if (button.dataset.remove) updateURL({[button.dataset.remove]: ''});
+        else clearFilters();
         heading.focus();
       });
-      destination.addEventListener('change', () => setFilters(destination.value, query.value));
-      for (const choice of choices) choice.addEventListener('click', () => {
-        setFilters(choice.dataset.destination, query.value);
-        if (heading.getBoundingClientRect().bottom < 0) heading.scrollIntoView({block:'start'});
-      });
-      form.addEventListener('submit', event => {
-        event.preventDefault();
+      function showResults() {
+        if (narrow.matches) panel.open = false;
         heading.focus();
         heading.scrollIntoView({block:'start'});
+      }
+      byId('abroad-show-results').addEventListener('click', showResults);
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        showResults();
       });
       byId('abroad-reset').addEventListener('click', () => {
-        setFilters('', '');
+        clearFilters();
         query.focus();
       });
       refreshRelocation();
+      window.addEventListener('pageshow', event => { if (event.persisted) refreshRelocation(); });
       window.addEventListener('popstate', refreshRelocation);
       setInterval(refreshRelocation, 60000);
     }
@@ -204,7 +295,8 @@
     }
     return;
   }
-  const cards = [...list.querySelectorAll(".job-card")];
+  const abroadCards = [...abroadBookmarks.children];
+  const cards = [...list.querySelectorAll('.job-card'), ...abroadCards];
   const cardPlaces = new Map(cards.map(card => [card, JSON.parse(card.dataset.locations)]));
   const matchesLocation = (card, value) => !value || cardPlaces.get(card).includes(value) || card.dataset.location === value;
   const controls = {
@@ -224,6 +316,37 @@
   const pageSize = 20;
   let page = 1;
   let savedOnly = false;
+  const indiaCompanies = new Set([...controls.company.options].map(option => option.value));
+  const savedIntro = document.querySelectorAll('[data-saved-intro]');
+  const browseIntro = document.querySelectorAll('[data-browse-intro]');
+  const browseTitle = document.title;
+  let abroadOptionsKey;
+  function updateSavedOptions(date) {
+    const rows = savedOnly ? abroadCards.filter(card => saved.has(card.dataset.id) && activeOn(card, date)) : [];
+    const key = rows.map(card => card.dataset.id).join('|');
+    if (key === abroadOptionsKey) return;
+    abroadOptionsKey = key;
+    const companies = rows.map(card => card.dataset.company).filter(company => !indiaCompanies.has(company));
+    const cities = rows.flatMap(card => cardPlaces.get(card));
+    for (const [select, label, values] of [[controls.company, 'Other companies', companies], [controls.location, 'Cities abroad', cities]]) {
+      const selected = select.value;
+      select.querySelector('[data-saved-options]')?.remove();
+      if (values.length) {
+        const group = document.createElement('optgroup');
+        group.label = label;
+        group.dataset.savedOptions = '';
+        if (select === controls.location) group.dataset.cities = '';
+        for (const value of [...new Set(values)].sort((a, b) => a.localeCompare(b))) {
+          const option = new Option(value, value);
+          option.dataset.label = value;
+          group.append(option);
+        }
+        select.append(group);
+      }
+      select.value = selected;
+      if (select.selectedIndex < 0) select.value = '';
+    }
+  }
   const narrow = matchMedia("(max-width: 900px)");
   const filterToggle = byId("filter-toggle");
   function syncFilterPanel() {
@@ -243,6 +366,7 @@
   function readURL() {
     const params = new URLSearchParams(location.search);
     savedOnly = params.get('saved') === '1';
+    updateSavedOptions(today());
     for (const [key, input] of Object.entries(controls)) {
       let value = params.get(key) || (key === "sort" ? "newest" : "");
       if (key === 'location' && value && ![...input.options].some(option => option.value === value)) {
@@ -250,7 +374,7 @@
         const alias = value.toLowerCase().replace(/,\s*india$/i, '').trim();
         const canonical = [...input.options].find(option => JSON.parse(option.dataset.aliases || '[]').includes(alias));
         if (canonical) value = canonical.value;
-        else if (cards.some(card => card.dataset.location === value)) {
+        else if (cards.some(card => !card.hasAttribute('data-abroad') && card.dataset.location === value)) {
           const legacy = new Option(value, value);
           legacy.dataset.label = value;
           legacy.hidden = true;
@@ -328,6 +452,7 @@
   function render(updateURL = true) {
     const now = new Date();
     const date = calendar.format(now);
+    updateSavedOptions(date);
     // Count calendar days from midnight in India, including today.
     const addedSince = controls.added.value
       ? new Date(Date.parse(date + 'T00:00:00+05:30') - (Number(controls.added.value) - 1) * 86400000).toISOString()
@@ -350,7 +475,7 @@
         const d = card.dataset;
         return (
           active(card) &&
-          (!savedOnly || saved.has(d.id)) &&
+          (savedOnly ? saved.has(d.id) : !card.hasAttribute('data-abroad')) &&
           tokens.every((token) => d.search.includes(token)) &&
           (!controls.company.value || controls.company.value === d.company) &&
           (!controls.type.value || controls.type.value === d.type) &&
@@ -395,11 +520,18 @@
       filtered.sort((a, b) => Number(!a.dataset.ingested) - Number(!b.dataset.ingested) ||
         a.dataset.ingested.localeCompare(b.dataset.ingested));
     }
+    if (savedOnly && controls.sort.value === 'newest') {
+      filtered.sort((a, b) => b.dataset.ingested.localeCompare(a.dataset.ingested) ||
+        b.dataset.posted.localeCompare(a.dataset.posted) || a.dataset.id.localeCompare(b.dataset.id));
+    }
     const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
     const previousPage = page;
     page = Math.min(page, pages);
     cards.forEach((card) => {
       card.hidden = true;
+      if (card.hasAttribute('data-abroad') && list.contains(card) && (!savedOnly || !saved.has(card.dataset.id))) {
+        abroadBookmarks.append(card);
+      }
     });
     filtered.forEach((card, index) => {
       list.append(card);
@@ -428,12 +560,16 @@
       else link.removeAttribute('aria-current');
     }
     byId('saved-hint').hidden = !savedOnly;
+    for (const el of savedIntro) el.hidden = !savedOnly;
+    for (const el of browseIntro) el.hidden = savedOnly;
+    document.title = savedOnly ? 'Saved jobs | Go Careers' : browseTitle;
+    controls.company.options[0].textContent = savedOnly ? 'All companies' : 'All startups';
     byId('clear-search').hidden = !controls.q.value;
     byId('filters-done').textContent = `Show ${filtered.length} ${filtered.length === 1 ? 'result' : 'results'}`;
     byId('empty-title').textContent = savedOnly && !savedCount ? 'Your shortlist starts here' : 'No matching opportunities';
     byId('empty-description').textContent = savedOnly && !savedCount
       ? 'Save roles you like using the bookmark button. Your open saved jobs will appear here.'
-      : savedOnly ? 'No saved jobs match these filters. Try clearing a filter.' : cards.filter(active).length ? 'Try another keyword or remove a filter to see more roles.' : 'There are no open roles listed right now. Check back soon.';
+      : savedOnly ? 'No saved jobs match these filters. Try clearing a filter.' : cards.some(card => !card.hasAttribute('data-abroad') && active(card)) ? 'Try another keyword or remove a filter to see more roles.' : 'There are no open roles listed right now. Check back soon.';
     byId('empty-browse').hidden = !savedOnly;
     byId("empty-state").hidden = filtered.length > 0;
     byId("empty-reset").hidden = !Object.entries(controls).some(
@@ -483,12 +619,7 @@
       button.setAttribute("aria-pressed", String(controls[button.dataset.quick].value === button.dataset.value));
     });
     if (updateURL) writeURL();
-    for (const link of list.querySelectorAll('a[href*="jobs/"]')) {
-      const url = new URL(link.href);
-      if (location.search) url.searchParams.set("return", location.search);
-      else url.searchParams.delete("return");
-      link.href = url.href;
-    }
+    for (const link of list.querySelectorAll('.job-card a')) setReturnQuery(link);
   }
   function changed() {
     page = 1;

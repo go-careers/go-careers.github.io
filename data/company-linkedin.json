@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-23",
-  "method": "Company IDs extracted from the public LinkedIn company page's View all employees / See all employees link (facetCurrentCompany in the LinkedIn sign-in redirect). Company names and domains checked against the employer. No member profiles or connection data stored.",
+  "checked_at": "2026-11-29",
+  "method": "Company IDs come from the public LinkedIn employee-search link (facetCurrentCompany), or the companyId metadata on an employer's LinkedIn job listing when a verification_url is provided. Company names and domains checked against the employer. No member profiles or connection data stored.",
   "companies": [
     {
       "company": "Acceldata",
@@ -1650,6 +1650,122 @@
       "company_id": "167902",
       "source_url": "https://www.linkedin.com/company/zocdoc",
       "checked_at": "2026-11-27"
+    },
+    {
+      "company": "BlockTech",
+      "company_id": "28622277",
+      "source_url": "https://www.linkedin.com/company/blocktech-b-v",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Callosum",
+      "company_id": "110752928",
+      "source_url": "https://www.linkedin.com/company/callosumtechnologies",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Halter",
+      "company_id": "17895892",
+      "source_url": "https://www.linkedin.com/company/halter-limited",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Monzo",
+      "company_id": "9471107",
+      "source_url": "https://www.linkedin.com/company/monzo",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Mujin",
+      "company_id": "3746631",
+      "source_url": "https://www.linkedin.com/company/mujin-global",
+      "checked_at": "2026-11-29",
+      "verification_url": "https://jp.linkedin.com/jobs/view/senior-backend-software-engineer-go-at-mujin-4489628679"
+    },
+    {
+      "company": "N26",
+      "company_id": "3116425",
+      "source_url": "https://www.linkedin.com/company/n26",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "OpenAI",
+      "company_id": "11130470",
+      "source_url": "https://www.linkedin.com/company/openai",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Partly",
+      "company_id": "31572187",
+      "source_url": "https://www.linkedin.com/company/partly",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Rapyuta Robotics",
+      "company_id": "10169677",
+      "source_url": "https://www.linkedin.com/company/rapyutarobotics",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Scalable Capital",
+      "company_id": "6459769",
+      "source_url": "https://www.linkedin.com/company/scalable-capital",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "SmartNews",
+      "company_id": "3614165",
+      "source_url": "https://www.linkedin.com/company/smartnews-inc-",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "The University of Queensland",
+      "company_id": "166664",
+      "source_url": "https://www.linkedin.com/school/university-of-queensland",
+      "checked_at": "2026-11-29",
+      "verification_url": "https://au.linkedin.com/jobs/view/research-fellow-professional-development-education-and-training-program-leader-minerals-industry-safety-and-health-centre-at-the-university-of-queensland-4483536013"
+    },
+    {
+      "company": "Wayve",
+      "company_id": "18294957",
+      "source_url": "https://www.linkedin.com/company/wayve-technologies",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "Wise",
+      "company_id": "1769571",
+      "source_url": "https://www.linkedin.com/company/wiseaccount",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "company": "CloudBees",
+      "company_id": "1189836",
+      "source_url": "https://www.linkedin.com/company/cloudbees",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Nium",
+      "company_id": "40836719",
+      "source_url": "https://www.linkedin.com/company/nium-global",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Sleek",
+      "company_id": "16201214",
+      "source_url": "https://www.linkedin.com/company/sleekcorp",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Phenom",
+      "company_id": "1195173",
+      "source_url": "https://www.linkedin.com/company/phenomai",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Canonical",
+      "company_id": "234280",
+      "source_url": "https://www.linkedin.com/company/canonical",
+      "checked_at": "2026-12-01"
     }
   ]
 }

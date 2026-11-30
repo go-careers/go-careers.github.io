@@ -1,0 +1,229 @@
+{
+  "started_at": "2026-11-30T15:54:47.198183+00:00",
+  "run_date": "2026-11-30",
+  "status": "complete",
+  "target": 50,
+  "added_ids": [
+    "youtrip-780eb04619",
+    "techdome-172113",
+    "sleek-6099f3857a",
+    "motive-8933774002",
+    "arctic-wolf-r26-1289",
+    "cloudbees-83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+    "nium-63a33282-ee83-46d6-b97f-7bbbf4415f94",
+    "nium-4d1f00af-5e5b-4dee-a178-fbd41f42cc01",
+    "cloudbees-4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+    "cloudbees-8af4655c-7915-4389-8eae-9cb6f1c1900a",
+    "cloudbees-203b39c4-e1ff-43dc-878f-c60c052a3db7",
+    "rippling-4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+    "azodha-5145422",
+    "azodha-5145424",
+    "arivihan-technologies-5105872",
+    "automation-anywhere-jr1496",
+    "highradius-8033180003",
+    "canonical-8379825",
+    "phenom-p-104838",
+    "phenom-p-104852",
+    "phenom-p-104873",
+    "rapyuta-robotics-74cf871878"
+  ],
+  "ingested_at": "2026-11-30T19:07:51.652Z",
+  "added_count": 22,
+  "target_met": false,
+  "companies_represented": [
+    "Arctic Wolf",
+    "Arivihan Technologies",
+    "Automation Anywhere",
+    "Azodha",
+    "Canonical",
+    "CloudBees",
+    "HighRadius",
+    "Motive",
+    "Nium",
+    "Phenom",
+    "Rapyuta Robotics",
+    "Rippling",
+    "Sleek",
+    "Techdome",
+    "YouTrip"
+  ],
+  "new_companies": [
+    "Canonical",
+    "CloudBees",
+    "Nium",
+    "Phenom",
+    "Rapyuta Robotics",
+    "Sleek"
+  ],
+  "relocation_additions": [
+    {
+      "id": "wise-744000159590339",
+      "title": "Lead Data Scientist - Agentic AI / AML",
+      "company": "Wise",
+      "source_url": "https://jobs.smartrecruiters.com/Wise/744000159590339-lead-data-scientist-agentic-ai-aml-",
+      "source_api": "https://api.smartrecruiters.com/v1/companies/Wise/postings/744000159590339",
+      "source_job_id": "R10731",
+      "checked_at": "2026-11-30T19:05:37.443114+00:00",
+      "source_sha256": "a60524408850387673b5dc9d2b0733ac17904ee60ff8c1f5e748e11e65006d66"
+    },
+    {
+      "id": "wayve-330f5ef2",
+      "title": "Data Engineer, Security Analytics",
+      "company": "Wayve",
+      "source_url": "https://jobs.ashbyhq.com/wayve/330f5ef2-63e5-4de1-aa2c-a7581a07ea1a",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/wayve?includeCompensation=true",
+      "source_job_id": "330f5ef2-63e5-4de1-aa2c-a7581a07ea1a",
+      "checked_at": "2026-11-30T19:05:37.519402+00:00",
+      "source_sha256": "1c6e26bcd41d75484b34af74ba7ff41f94984ed837ff62f5cecb8760a8d7dce6"
+    },
+    {
+      "id": "wayve-fb4f8940",
+      "title": "Principal System Architect",
+      "company": "Wayve",
+      "source_url": "https://jobs.ashbyhq.com/wayve/fb4f8940-2ebb-4b1d-80ba-9fcf9c281cc1",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/wayve?includeCompensation=true",
+      "source_job_id": "fb4f8940-2ebb-4b1d-80ba-9fcf9c281cc1",
+      "checked_at": "2026-11-30T19:05:37.753124+00:00",
+      "source_sha256": "5fbbb48f15e2e2646de98056d6bae6a92a911bca4162342f4f575d16c209d301"
+    },
+    {
+      "id": "wayve-a4bd512b",
+      "title": "Principal Research Scientist – Multimodal Reasoning & Embodied AI",
+      "company": "Wayve",
+      "source_url": "https://jobs.ashbyhq.com/wayve/a4bd512b-36de-4a28-96b4-80e6b056ee4b",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/wayve?includeCompensation=true",
+      "source_job_id": "a4bd512b-36de-4a28-96b4-80e6b056ee4b",
+      "checked_at": "2026-11-30T19:05:37.769274+00:00",
+      "source_sha256": "1c7f22640e21b0085d1c804df7f766c919cb1d1e61826d4e860c839051d421b8"
+    }
+  ],
+  "final_validation_date": "2026-12-01",
+  "search_window": {
+    "previous_completed_run": "2026-11-27T15-00-17Z",
+    "first_pass": "Postings since the November 27 evening refresh, widened to the rolling calendar month.",
+    "final_cutoff": "2026-11-01",
+    "final_through": "2026-12-01",
+    "timezone": "Asia/Kolkata"
+  },
+  "retention": {
+    "initial": {
+      "date": "2026-11-30",
+      "cutoff": "2026-10-30",
+      "before": 469,
+      "remaining": 410,
+      "removed_count": 59,
+      "by_reason": {
+        "older-than-one-month": 59
+      },
+      "archive": "data/job-archive/2026-11-30T15-37-08.678Z-a26325d8.json"
+    },
+    "final": {
+      "date": "2026-12-01",
+      "cutoff": "2026-11-01",
+      "before": 432,
+      "remaining": 412,
+      "removed_count": 20,
+      "by_reason": {
+        "older-than-one-month": 20
+      },
+      "archive": "data/job-archive/2026-11-30T19-08-03.031Z-cf7c00f3.json"
+    }
+  },
+  "sources": [
+    {
+      "name": "LinkedIn Jobs",
+      "url": "https://in.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer&location=India&f_TPR=r86400",
+      "result": "Public India ML results used for discovery. Public employer filters confirmed several organization IDs. Some subsequent company lookups were rate-limited."
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/role/l/machine-learning-engineer/india",
+      "result": "Employer-authored vacancies and company boards checked against prior requisitions and original ATS dates. Three additions use employer-authored postings."
+    },
+    {
+      "name": "Instahyre jobs",
+      "url": "https://www.instahyre.com/search-jobs/",
+      "result": "Public jobs endpoint returned HTTP 403."
+    },
+    {
+      "name": "Naukri",
+      "url": "https://www.naukri.com/machine-learning-engineer-startup-jobs",
+      "result": "The public search returned an HTML application shell without independently verifiable posting details."
+    },
+    {
+      "name": "Himalayas",
+      "url": "https://himalayas.app/jobs/countries/india/machine-learning",
+      "result": "Public jobs endpoint returned HTTP 403."
+    },
+    {
+      "name": "Remotive",
+      "url": "https://remotive.com/api/remote-jobs?category=software-dev",
+      "result": "The public endpoint returned a notice that the service moved. No verified additions came from it."
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteok.com/remote-india-jobs",
+      "result": "Public search page retrieved. No qualifying new employer-verified role selected from it."
+    },
+    {
+      "name": "Cutshort",
+      "url": "https://cutshort.io/jobs/artificial-intelligence-ai-jobs-in-bangalore-bengaluru",
+      "result": "Searched and read individual ads. Excluded cross-posts, staffing leads and openings with unresolved employer evidence."
+    },
+    {
+      "name": "Y Combinator",
+      "url": "https://www.ycombinator.com/jobs/location/india",
+      "result": "Public India startup and software hiring pages searched. No distinct eligible addition from these pages."
+    },
+    {
+      "name": "Firecrawl Job Postings",
+      "result": "Searched for India software/AI internships and engineering roles and for international relocation vacancies. Checked employer/ATS pages and compared with live role and application data."
+    },
+    {
+      "name": "Employer careers and public ATS",
+      "result": "Checked employer boards across Ashby, Greenhouse, Lever, Keka, Workable, Workday, Rippling, SmartRecruiters and Phenom. Individual role and application checks are recorded per addition."
+    }
+  ],
+  "shortfall_reason": "Original employer dates, duplicate requisitions across boards, source access limits and unconfirmed ownership reduced the verified India batch. The requested scope was software development, AI and ML.",
+  "excluded_examples": [
+    {
+      "company": "CloudSEK",
+      "role": "SDE Intern - Frontend",
+      "reason": "November board listing mirrored the employer requisition first published September 18.",
+      "source": "https://job-boards.greenhouse.io/cloudsek/jobs/6200261004"
+    },
+    {
+      "company": "Bitwarden",
+      "role": "Lead Software Engineer - (Web Platform)",
+      "reason": "The employer first published the requisition September 25.",
+      "source": "https://bitwarden.com/careers/8002606003/?gh_jid=8002606003"
+    },
+    {
+      "company": "Sardine",
+      "role": "Software Engineer - Backend",
+      "reason": "Earlier employer-feed capture dated the same requisition October 14.",
+      "source": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704"
+    },
+    {
+      "company": "Scalable Capital",
+      "role": "Full Stack Engineer - Client Alliance",
+      "reason": "Berlin and Munich postings share requisition REF836T, already represented on the relocation board."
+    }
+  ],
+  "active_listings": 412,
+  "total_listings": 412,
+  "active_companies": 193,
+  "relocation_active": 41,
+  "relocation_total": 43,
+  "relocation_added_count": 4,
+  "completed_at": "2026-11-30T19:10:57Z",
+  "validation": {
+    "unit_tests_passed": 33,
+    "npm_run_check": "passed",
+    "csv_audit_consistency": "passed for all 22 new India listings",
+    "git_diff_check": "passed",
+    "desktop_mobile_browser": "passed for 412 India listings and 41 active relocation listings",
+    "new_detail_pages": "26 titles, employer application destinations and recruiter searches checked at 1440px and 390px"
+  },
+  "added_company_count": 15
+}

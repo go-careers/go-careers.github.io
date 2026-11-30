@@ -928,12 +928,12 @@
       "round_date": "",
       "source_url": "https://www.linkedin.com/company/azodha",
       "additional_sources": [],
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-01",
       "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-19",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/azodha"
         ],
@@ -2212,12 +2212,12 @@
       "round_date": "2025-05-09",
       "source_url": "https://www.rippling.com/blog/series-g-fundraising-tender-offer",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-01",
       "note": "Latest supported named round in reviewed company/funding evidence and subsequent-change searches. Undisclosed means no current named round was established, not that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/rippling"
         ],
@@ -2645,12 +2645,12 @@
       "additional_sources": [
         "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding"
       ],
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-01",
       "note": "Motive withdrew its S-1 following General Catalyst growth financing. The latest named equity round supported here is Series F.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/motive-inc",
           "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
@@ -2875,12 +2875,12 @@
       "additional_sources": [
         "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-the-closing-of-a-401-million-convertible-notes-offering/"
       ],
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-01",
       "note": "The named Series F preceded a convertible note offering.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/arctic-wolf-networks",
           "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-150-million-series-f-financing-round/",
@@ -3254,12 +3254,12 @@
       "additional_sources": [
         "https://www.zaubacorp.com/TECHDOME-SOLUTIONS-PRIVATE-LIMITED-U72900MP2020PTC053008"
       ],
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-01",
       "note": "Founder-led Indian private software company established in 2020. A named financing round was not established.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/techdome-solutions",
           "https://techdome.io/about",
@@ -3277,12 +3277,12 @@
       "additional_sources": [
         "https://www.automationanywhere.com/company/about-us"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-01",
       "note": "Independent privately financed automation software vendor. Series B is the latest named round supported here.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/automation-anywhere",
           "https://www.automationanywhere.com/company/press-room/automation-anywhere-announces-290-million-in-series-b-financing",
@@ -4244,12 +4244,12 @@
       "additional_sources": [
         "https://www.highradius.com/about/company-overview/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-01",
       "note": "The founder-led finance software company announced a $300 million Series C. Current company and ownership records were checked for a subsequent listing or takeover.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-01",
         "sources": [
           "https://www.linkedin.com/company/highradius",
           "https://www.highradius.com/en-gb/about/news/highradius-raises-300m-series-c-at-over-3-billion-valuation/",
@@ -4728,9 +4728,9 @@
           "https://www.linkedin.com/company/arivihan"
         ],
         "note": "Prosus and Accel co-led the AI learning company’s $10 million Series A.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-01"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-01"
     },
     {
       "company": "Backbase",
@@ -5149,9 +5149,9 @@
           "https://www.linkedin.com/company/youtrip"
         ],
         "note": "The independent payments company announced its US$50 million Lightspeed-led Series B.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-01"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-01"
     },
     {
       "company": "ownpath",
@@ -5495,6 +5495,132 @@
         "checked_at": "2026-11-27"
       },
       "checked_at": "2026-11-27"
+    },
+    {
+      "company": "CloudBees",
+      "stage": "Series F",
+      "eligible": true,
+      "source_url": "https://www.cloudbees.com/newsroom/cloudbees-raises-245-million-dollar-new-financing",
+      "additional_sources": [
+        "https://www.cloudbees.com/about-us"
+      ],
+      "note": "CloudBees identifies its Series F financing and its current leadership as an independent developer-tools business.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.cloudbees.com/newsroom/cloudbees-raises-245-million-dollar-new-financing",
+          "https://www.cloudbees.com/about-us"
+        ],
+        "note": "CloudBees identifies its Series F financing and its current leadership as an independent developer-tools business.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Nium",
+      "stage": "Series E",
+      "eligible": true,
+      "source_url": "https://www.nium.com/newsroom/nium-raises-us50-million-in-series-e-round-to-expand-real-time-payments-global-infrastructure",
+      "additional_sources": [
+        "https://www.nium.com/about-us"
+      ],
+      "note": "The payments company announced a $50 million Series E and continues to identify its co-founder as CEO.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.nium.com/newsroom/nium-raises-us50-million-in-series-e-round-to-expand-real-time-payments-global-infrastructure",
+          "https://www.nium.com/about-us"
+        ],
+        "note": "The payments company announced a $50 million Series E and continues to identify its co-founder as CEO.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Sleek",
+      "stage": "Series A",
+      "eligible": true,
+      "source_url": "https://sleek.com/sg/uncategorized/sleek-raises-14m-series-a/",
+      "additional_sources": [
+        "https://sleek.com/sg/about/"
+      ],
+      "note": "Sleek’s founders describe their company-building platform and its $14 million Series A.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://sleek.com/sg/uncategorized/sleek-raises-14m-series-a/",
+          "https://sleek.com/sg/about/"
+        ],
+        "note": "Sleek’s founders describe their company-building platform and its $14 million Series A.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Phenom",
+      "stage": "Series D",
+      "eligible": true,
+      "source_url": "https://www.phenom.com/blog/phenom-series-d-funding-announcement",
+      "additional_sources": [
+        "https://www.phenom.com"
+      ],
+      "note": "The founder-led HR software company announced a $100 million Series D.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.phenom.com/blog/phenom-series-d-funding-announcement",
+          "https://www.phenom.com"
+        ],
+        "note": "The founder-led HR software company announced a $100 million Series D.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Canonical",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://canonical.com/blog/canonical-and-ubuntu-user-statistics",
+      "additional_sources": [
+        "https://canonical.com/company"
+      ],
+      "note": "Canonical describes its private ownership and founder financing. Its company materials do not name an external equity round.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://canonical.com/blog/canonical-and-ubuntu-user-statistics",
+          "https://canonical.com/company"
+        ],
+        "note": "Canonical describes its private ownership and founder financing. Its company materials do not name an external equity round.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Rapyuta Robotics",
+      "stage": "Series C",
+      "eligible": true,
+      "source_url": "https://www.rapyuta-robotics.com/2022/04/20/series-c-eng/",
+      "additional_sources": [
+        "https://www.rapyuta-robotics.com/about/"
+      ],
+      "note": "The founders lead the Tokyo robotics company. Goldman Sachs led its announced $51 million Series C.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.rapyuta-robotics.com/2022/04/20/series-c-eng/",
+          "https://www.rapyuta-robotics.com/about/"
+        ],
+        "note": "The founders lead the Tokyo robotics company. Goldman Sachs led its announced $51 million Series C.",
+        "checked_at": "2026-12-01"
+      },
+      "checked_at": "2026-12-01"
     }
   ]
 }

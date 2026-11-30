@@ -2261,6 +2261,51 @@
       "checked_at": "2026-11-29",
       "retrieved_at": "2026-11-29T06:48:12.383184+00:00",
       "source_sha256": "a06c59ab0e75088f970f77330da7cbe365ce70b15fadd15a49f896c76060e1a7"
+    },
+    {
+      "company": "CloudBees",
+      "file": "cloudbees.png",
+      "page": "https://www.cloudbees.com/about-us",
+      "url": "https://cdn.prod.website-files.com/695e1939655d6c0175b126da/69712fa082fbe845b939a243_CloudBees-favicon.png",
+      "checked_at": "2026-12-01",
+      "retrieved_at": "2026-11-30T18:59:38.084448+00:00",
+      "source_sha256": "1ad48f73f4fa8b21d961f43291f07f38910fdd78a930c501577de579ad09b42f"
+    },
+    {
+      "company": "Nium",
+      "file": "nium.png",
+      "page": "https://www.nium.com/about-us",
+      "url": "https://cdn.prod.website-files.com/6a3122e82af584bddf72f106/6a43f3eb4fe8f6f9a7357123_nium-dark-icon.png",
+      "checked_at": "2026-12-01",
+      "retrieved_at": "2026-11-30T18:59:38.085629+00:00",
+      "source_sha256": "36faa850c3bf0fc10ccb50b02fdd2a07fb7a0358f841db45c64668a9fb1b8392"
+    },
+    {
+      "company": "Sleek",
+      "file": "sleek.png",
+      "page": "https://sleek.com/sg/about/",
+      "url": "https://sleek.com/sg/wp-content/uploads/sites/3/2021/09/cropped-ic_favicon-158x158.png",
+      "checked_at": "2026-12-01",
+      "retrieved_at": "2026-11-30T18:59:38.295051+00:00",
+      "source_sha256": "7a3e80b59f9f37d2e8162e83fba9a9e4ef99d81d7bf1fd126e0a9dcddb95db34"
+    },
+    {
+      "company": "Phenom",
+      "file": "phenom.png",
+      "page": "https://www.phenom.com",
+      "url": "https://www.phenom.com/images/favicon-180x180.png",
+      "checked_at": "2026-12-01",
+      "retrieved_at": "2026-11-30T18:59:38.481859+00:00",
+      "source_sha256": "adc8d04b39225a7398c062117615bee0e038a8837d6170076c14abafe14e8c7e"
+    },
+    {
+      "company": "Canonical",
+      "file": "canonical.png",
+      "page": "https://canonical.com/company",
+      "url": "https://canonical.com/static/favicons/COF-favicon-48x48.png?v=fa3c63f",
+      "checked_at": "2026-12-01",
+      "retrieved_at": "2026-11-30T19:06:23.688542+00:00",
+      "source_sha256": "5599ce82720dd9e9990fa8717f6480d0b942799de7ea3700a66140270746500c"
     }
   ]
 }

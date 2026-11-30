@@ -92,5 +92,28 @@
       "url": "https://www.ycombinator.com/companies/hyperbound/jobs",
       "reason": "Current technical role restricted to San Francisco; no India eligibility established."
     }
+  ],
+  "runs": [
+    {
+      "audit": "data/job-runs/2026-11-30T15-54-47Z.json",
+      "started_at": "2026-11-30T15:54:47.198183+00:00",
+      "final_validation_date": "2026-12-01",
+      "india_added": 22,
+      "relocation_added": 4,
+      "cutoff": "2026-11-01",
+      "sources_checked": [
+        "LinkedIn Jobs",
+        "Wellfound",
+        "Instahyre jobs",
+        "Naukri",
+        "Himalayas",
+        "Remotive",
+        "Remote OK",
+        "Cutshort",
+        "Y Combinator",
+        "Firecrawl Job Postings",
+        "Employer careers and public ATS"
+      ]
+    }
   ]
 }

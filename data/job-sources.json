@@ -17896,6 +17896,555 @@
       "verification": "Reviewed the active employer posting, India eligibility, original publication and application destination.",
       "can_apply": true,
       "posted": true
+    },
+    {
+      "id": "youtrip-780eb04619",
+      "company": "YouTrip",
+      "title": "Software Engineer - Mobile App Development",
+      "source_title": "Software Engineer - Mobile App Development",
+      "source_kind": "workable",
+      "source_job_id": "780EB04619",
+      "source_url": "https://apply.workable.com/youtrip/j/780EB04619/",
+      "application_url": "https://apply.workable.com/youtrip/j/780EB04619/",
+      "source_api": "https://apply.workable.com/api/v1/widget/accounts/youtrip?details=true",
+      "source_publication_field": "published_on",
+      "source_published_at": "2026-11-30",
+      "posted_date": "2026-11-30",
+      "source_location": "Chennai, Tamil Nadu, India",
+      "source_additional_locations": [
+        "Chennai, Tamil Nadu, India"
+      ],
+      "checked_at": "2026-11-30T19:05:30.522840+00:00",
+      "http_status": 200,
+      "source_sha256": "edf9ec5c81ab629b34c887ae269c5da74269618b3db912064dd6fd096d5de3d9",
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/youtrip?details=true",
+        "https://apply.workable.com/youtrip/j/780EB04619/"
+      ]
+    },
+    {
+      "id": "techdome-172113",
+      "company": "Techdome",
+      "title": "Software Architect",
+      "source_title": "Software Architect",
+      "source_kind": "keka",
+      "source_job_id": "172113",
+      "source_url": "https://techdome.keka.com/careers/jobdetails/172113",
+      "application_url": "https://techdome.keka.com/careers/jobdetails/172113",
+      "source_api": "https://techdome.keka.com/careers/api/embedjobs/default/active/db914ff9-927c-40ee-8942-23c09ee515ce",
+      "source_publication_field": "publishedOn",
+      "source_published_at": "2026-11-30T05:57:46.443Z",
+      "posted_date": "2026-11-30",
+      "source_location": "Indore, India / Hyderabad, India",
+      "source_additional_locations": [
+        "Indore, India / Hyderabad, India"
+      ],
+      "checked_at": "2026-11-30T19:05:30.523431+00:00",
+      "http_status": 200,
+      "source_sha256": "f5ddc9234c02143d112f025098c81070e93c14d9806333454b095870bf00e697",
+      "discovered_on": [
+        "https://techdome.keka.com/careers/api/embedjobs/default/active/db914ff9-927c-40ee-8942-23c09ee515ce",
+        "https://techdome.keka.com/careers/jobdetails/172113"
+      ]
+    },
+    {
+      "id": "sleek-6099f3857a",
+      "company": "Sleek",
+      "title": "AI Solutions Engineer",
+      "source_title": "AI Solutions Engineer",
+      "source_kind": "workable",
+      "source_job_id": "6099F3857A",
+      "source_url": "https://apply.workable.com/careers-at-sleek/j/6099F3857A/",
+      "application_url": "https://apply.workable.com/careers-at-sleek/j/6099F3857A/",
+      "source_api": "https://apply.workable.com/api/v1/widget/accounts/careers-at-sleek?details=true",
+      "source_publication_field": "published_on",
+      "source_published_at": "2026-11-30",
+      "posted_date": "2026-11-30",
+      "source_location": "India",
+      "source_additional_locations": [
+        "India"
+      ],
+      "checked_at": "2026-11-30T19:05:30.523902+00:00",
+      "http_status": 200,
+      "source_sha256": "c3a19010e66a329a51a747edfcb8f2f04568b89831dfc255851ff91d59651862",
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/careers-at-sleek?details=true",
+        "https://apply.workable.com/careers-at-sleek/j/6099F3857A/"
+      ]
+    },
+    {
+      "id": "motive-8933774002",
+      "company": "Motive",
+      "title": "Engineering Manager - Data Science",
+      "source_title": "Engineering Manager - Data Science",
+      "source_kind": "greenhouse",
+      "source_job_id": "8933774002",
+      "source_url": "https://job-boards.greenhouse.io/gomotive/jobs/8933774002",
+      "application_url": "https://job-boards.greenhouse.io/gomotive/jobs/8933774002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-11-30T04:52:43-05:00",
+      "posted_date": "2026-11-30",
+      "source_location": "Hybrid - Bangalore",
+      "source_additional_locations": [
+        "Hybrid - Bangalore"
+      ],
+      "checked_at": "2026-11-30T19:05:30.887730+00:00",
+      "http_status": 200,
+      "source_sha256": "2bc381e87ecec06d2e0bd10d5d633ac6f284185fa6b2a2e3801eab9ded61e4d0",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true",
+        "https://job-boards.greenhouse.io/gomotive/jobs/8933774002"
+      ]
+    },
+    {
+      "id": "arctic-wolf-r26-1289",
+      "company": "Arctic Wolf",
+      "title": "Software Developer",
+      "source_title": "Software Developer",
+      "source_kind": "workday",
+      "source_job_id": "R26_1289",
+      "source_url": "https://arcticwolf.wd1.myworkdayjobs.com/External/job/Bengaluru-IND/Software-Developer_R26_1289",
+      "application_url": "https://arcticwolf.wd1.myworkdayjobs.com/External/job/Bengaluru-IND/Software-Developer_R26_1289",
+      "source_api": "https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/job/Bengaluru-IND/Software-Developer_R26_1289",
+      "source_publication_field": "startDate",
+      "source_published_at": "2026-11-30",
+      "posted_date": "2026-11-30",
+      "source_location": "Bengaluru, IND ",
+      "source_additional_locations": [
+        "Bengaluru, IND "
+      ],
+      "checked_at": "2026-11-30T19:05:30.905513+00:00",
+      "http_status": 200,
+      "source_sha256": "988c840fcfe17886a4288acf9a4cfed2ed14f3b3a63616331a49738acd393095",
+      "discovered_on": [
+        "https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/job/Bengaluru-IND/Software-Developer_R26_1289",
+        "https://arcticwolf.wd1.myworkdayjobs.com/External/job/Bengaluru-IND/Software-Developer_R26_1289"
+      ]
+    },
+    {
+      "id": "cloudbees-83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+      "company": "CloudBees",
+      "title": "Software Engineer",
+      "source_title": "Software Engineer",
+      "source_kind": "ashby",
+      "source_job_id": "83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+      "source_url": "https://jobs.ashbyhq.com/cloudbees/83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+      "application_url": "https://jobs.ashbyhq.com/cloudbees/83ea4a5f-0f52-43b1-b573-30e4bc35b57b/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-27T11:04:30.413+00:00",
+      "posted_date": "2026-11-27",
+      "source_location": "India",
+      "source_additional_locations": [
+        "India"
+      ],
+      "checked_at": "2026-11-30T19:05:31.451815+00:00",
+      "http_status": 200,
+      "source_sha256": "d14e8dff2d11bba3d51893bf5de5c3b360518d6a40bfc191108d10fc7cfa2206",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+        "https://jobs.ashbyhq.com/cloudbees/83ea4a5f-0f52-43b1-b573-30e4bc35b57b"
+      ]
+    },
+    {
+      "id": "nium-63a33282-ee83-46d6-b97f-7bbbf4415f94",
+      "company": "Nium",
+      "title": "Sr Data Engineer",
+      "source_title": "Sr Data Engineer",
+      "source_kind": "lever",
+      "source_job_id": "63a33282-ee83-46d6-b97f-7bbbf4415f94",
+      "source_url": "https://jobs.lever.co/nium/63a33282-ee83-46d6-b97f-7bbbf4415f94",
+      "application_url": "https://jobs.lever.co/nium/63a33282-ee83-46d6-b97f-7bbbf4415f94/apply",
+      "source_api": "https://api.lever.co/v0/postings/nium?mode=json",
+      "source_publication_field": "createdAt",
+      "source_published_at": 1795671949203,
+      "posted_date": "2026-11-26",
+      "source_location": "Mumbai",
+      "source_additional_locations": [
+        "Mumbai",
+        "Mumbai"
+      ],
+      "checked_at": "2026-11-30T19:05:31.640574+00:00",
+      "http_status": 200,
+      "source_sha256": "3339661a33f2278c6db1a5071e91a995523646bacaa9b4482e1031f258093885",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/nium?mode=json",
+        "https://jobs.lever.co/nium/63a33282-ee83-46d6-b97f-7bbbf4415f94"
+      ]
+    },
+    {
+      "id": "nium-4d1f00af-5e5b-4dee-a178-fbd41f42cc01",
+      "company": "Nium",
+      "title": "Data Engineer II",
+      "source_title": "Data Engineer II",
+      "source_kind": "lever",
+      "source_job_id": "4d1f00af-5e5b-4dee-a178-fbd41f42cc01",
+      "source_url": "https://jobs.lever.co/nium/4d1f00af-5e5b-4dee-a178-fbd41f42cc01",
+      "application_url": "https://jobs.lever.co/nium/4d1f00af-5e5b-4dee-a178-fbd41f42cc01/apply",
+      "source_api": "https://api.lever.co/v0/postings/nium?mode=json",
+      "source_publication_field": "createdAt",
+      "source_published_at": 1795671909453,
+      "posted_date": "2026-11-26",
+      "source_location": "Mumbai",
+      "source_additional_locations": [
+        "Mumbai",
+        "Mumbai"
+      ],
+      "checked_at": "2026-11-30T19:05:32.004182+00:00",
+      "http_status": 200,
+      "source_sha256": "a91839b4213e96897aa1a0293df4c01808232f3c92333cf58a41aa27ae80cff0",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/nium?mode=json",
+        "https://jobs.lever.co/nium/4d1f00af-5e5b-4dee-a178-fbd41f42cc01"
+      ]
+    },
+    {
+      "id": "cloudbees-4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+      "company": "CloudBees",
+      "title": "Senior Software Engineer - Developer Tool & AI",
+      "source_title": "Senior Software Engineer - Developer Tool & AI",
+      "source_kind": "ashby",
+      "source_job_id": "4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+      "source_url": "https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+      "application_url": "https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-26T09:06:00.973+00:00",
+      "posted_date": "2026-11-26",
+      "source_location": "India",
+      "source_additional_locations": [
+        "India"
+      ],
+      "checked_at": "2026-11-30T19:05:32.026007+00:00",
+      "http_status": 200,
+      "source_sha256": "7b353988b49c095676ca53c365be5f92e3f5abfb7bf7562ea15bd3ad10b9fc90",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+        "https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69"
+      ]
+    },
+    {
+      "id": "cloudbees-8af4655c-7915-4389-8eae-9cb6f1c1900a",
+      "company": "CloudBees",
+      "title": "Software Engineer - Java",
+      "source_title": "Software Engineer - Java",
+      "source_kind": "ashby",
+      "source_job_id": "8af4655c-7915-4389-8eae-9cb6f1c1900a",
+      "source_url": "https://jobs.ashbyhq.com/cloudbees/8af4655c-7915-4389-8eae-9cb6f1c1900a",
+      "application_url": "https://jobs.ashbyhq.com/cloudbees/8af4655c-7915-4389-8eae-9cb6f1c1900a/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-25T12:49:25.669+00:00",
+      "posted_date": "2026-11-25",
+      "source_location": "India",
+      "source_additional_locations": [
+        "India"
+      ],
+      "checked_at": "2026-11-30T19:05:32.417268+00:00",
+      "http_status": 200,
+      "source_sha256": "4b92fba2e8c50a79bcb5208d8104d48f061c3b6afb68693130ee842f54c43679",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+        "https://jobs.ashbyhq.com/cloudbees/8af4655c-7915-4389-8eae-9cb6f1c1900a"
+      ]
+    },
+    {
+      "id": "cloudbees-203b39c4-e1ff-43dc-878f-c60c052a3db7",
+      "company": "CloudBees",
+      "title": "Software Engineer - Golang",
+      "source_title": "Software Engineer - Golang",
+      "source_kind": "ashby",
+      "source_job_id": "203b39c4-e1ff-43dc-878f-c60c052a3db7",
+      "source_url": "https://jobs.ashbyhq.com/cloudbees/203b39c4-e1ff-43dc-878f-c60c052a3db7",
+      "application_url": "https://jobs.ashbyhq.com/cloudbees/203b39c4-e1ff-43dc-878f-c60c052a3db7/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-25T13:40:49.145+00:00",
+      "posted_date": "2026-11-25",
+      "source_location": "India",
+      "source_additional_locations": [
+        "India"
+      ],
+      "checked_at": "2026-11-30T19:05:32.775382+00:00",
+      "http_status": 200,
+      "source_sha256": "98bff8aa501794ce322dbd68f4a203cb9c1102fe072e35998cceb3a9355b2d95",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+        "https://jobs.ashbyhq.com/cloudbees/203b39c4-e1ff-43dc-878f-c60c052a3db7"
+      ]
+    },
+    {
+      "id": "rippling-4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+      "company": "Rippling",
+      "title": "Staff Software Engineer",
+      "source_title": "Staff Software Engineer",
+      "source_kind": "rippling",
+      "source_job_id": "4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+      "source_url": "https://ats.rippling.com/rippling/jobs/4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+      "application_url": "https://ats.rippling.com/rippling/jobs/4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+      "source_api": "https://ats.rippling.com/rippling/jobs/4d8cc8e5-f186-4cb9-a356-6b90022cbeb4",
+      "source_publication_field": "createdOn",
+      "source_published_at": "2026-11-24T07:19:26.342000-08:00",
+      "posted_date": "2026-11-24",
+      "source_location": "Bangalore, India",
+      "source_additional_locations": [
+        "Bangalore, India"
+      ],
+      "checked_at": "2026-11-30T19:05:32.820779+00:00",
+      "http_status": 200,
+      "source_sha256": "6a9426c0846812b6cb461c773e3f2ced19443ec4056cfb1a73d22585e4f5f016",
+      "discovered_on": [
+        "https://ats.rippling.com/rippling/jobs/4d8cc8e5-f186-4cb9-a356-6b90022cbeb4"
+      ]
+    },
+    {
+      "id": "azodha-5145422",
+      "company": "Azodha",
+      "title": "Mobile Lead – AI-Native Care Delivery Applications",
+      "source_title": "Mobile Lead – AI-Native Care Delivery Applications",
+      "source_kind": "wellfound",
+      "source_job_id": "5145422",
+      "source_url": "https://wellfound.com/jobs/5145422-mobile-lead-ai-native-care-delivery-applications",
+      "application_url": "https://wellfound.com/jobs/5145422-mobile-lead-ai-native-care-delivery-applications",
+      "source_api": "https://wellfound.com/jobs/5145422-mobile-lead-ai-native-care-delivery-applications",
+      "source_publication_field": "datePosted",
+      "source_published_at": "2026-11-28T11:09:46Z",
+      "posted_date": "2026-11-28",
+      "source_location": "Pune, India",
+      "source_additional_locations": [
+        "Pune, India"
+      ],
+      "checked_at": "2026-11-30T19:05:33.040728+00:00",
+      "http_status": 200,
+      "source_sha256": "ad522e2a50eb44d34c04a1c3b5b221c33cb183e8a68aa9f5a31104c5a135b4ba",
+      "discovered_on": [
+        "https://wellfound.com/company/azodha-2/jobs",
+        "https://wellfound.com/jobs/5145422-mobile-lead-ai-native-care-delivery-applications"
+      ]
+    },
+    {
+      "id": "azodha-5145424",
+      "company": "Azodha",
+      "title": "Backend Lead – AI-Native Care Orchestration Platform",
+      "source_title": "Backend Lead – AI-Native Care Orchestration Platform",
+      "source_kind": "wellfound",
+      "source_job_id": "5145424",
+      "source_url": "https://wellfound.com/jobs/5145424-backend-lead-ai-native-care-orchestration-platform",
+      "application_url": "https://wellfound.com/jobs/5145424-backend-lead-ai-native-care-orchestration-platform",
+      "source_api": "https://wellfound.com/jobs/5145424-backend-lead-ai-native-care-orchestration-platform",
+      "source_publication_field": "datePosted",
+      "source_published_at": "2026-11-28T11:17:34Z",
+      "posted_date": "2026-11-28",
+      "source_location": "Pune, India",
+      "source_additional_locations": [
+        "Pune, India"
+      ],
+      "checked_at": "2026-11-30T19:05:33.127059+00:00",
+      "http_status": 200,
+      "source_sha256": "a266a3b4f16bed5aa03de6994da90ffd92f15ec946961fab631bb8ebab106901",
+      "discovered_on": [
+        "https://wellfound.com/company/azodha-2/jobs",
+        "https://wellfound.com/jobs/5145424-backend-lead-ai-native-care-orchestration-platform"
+      ]
+    },
+    {
+      "id": "arivihan-technologies-5105872",
+      "company": "Arivihan Technologies",
+      "title": "Backend Intern (JAVA)",
+      "source_title": "Backend Intern (JAVA)",
+      "source_kind": "wellfound",
+      "source_job_id": "5105872",
+      "source_url": "https://wellfound.com/jobs/5105872-backend-intern-java",
+      "application_url": "https://wellfound.com/jobs/5105872-backend-intern-java",
+      "source_api": "https://wellfound.com/jobs/5105872-backend-intern-java",
+      "source_publication_field": "datePosted",
+      "source_published_at": "2026-11-19T09:13:22Z",
+      "posted_date": "2026-11-19",
+      "source_location": "Indore, India",
+      "source_additional_locations": [
+        "Indore, India"
+      ],
+      "checked_at": "2026-11-30T19:05:33.213895+00:00",
+      "http_status": 200,
+      "source_sha256": "10bca9da7ee111bc4916f9fc22dd8a5299728041ecd1936d746e99357b4d32bc",
+      "discovered_on": [
+        "https://wellfound.com/company/arivihan-technologies/jobs",
+        "https://wellfound.com/jobs/5105872-backend-intern-java"
+      ]
+    },
+    {
+      "id": "automation-anywhere-jr1496",
+      "company": "Automation Anywhere",
+      "title": "Sr. Staff Engineer",
+      "source_title": "Sr. Staff Engineer",
+      "source_kind": "workday",
+      "source_job_id": "JR1496",
+      "source_url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs/job/Bengaluru-India/Sr-Staff-Engineer_JR1496",
+      "application_url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs/job/Bengaluru-India/Sr-Staff-Engineer_JR1496",
+      "source_api": "https://automationanywhere.wd5.myworkdayjobs.com/wday/cxs/automationanywhere/AutomationAnywhereJobs/job/Bengaluru-India/Sr-Staff-Engineer_JR1496",
+      "source_publication_field": "startDate",
+      "source_published_at": "2026-11-30",
+      "posted_date": "2026-11-30",
+      "source_location": "Bengaluru, India",
+      "source_additional_locations": [],
+      "checked_at": "2026-11-30T19:05:33.336911+00:00",
+      "http_status": 200,
+      "source_sha256": "7653318fa47b501288f95df2664e104f0d313956e2c02d93608b5106f7226dce",
+      "discovered_on": [
+        "https://automationanywhere.wd5.myworkdayjobs.com/wday/cxs/automationanywhere/AutomationAnywhereJobs/job/Bengaluru-India/Sr-Staff-Engineer_JR1496",
+        "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs/job/Bengaluru-India/Sr-Staff-Engineer_JR1496"
+      ]
+    },
+    {
+      "id": "highradius-8033180003",
+      "company": "HighRadius",
+      "title": "Technical Consultant - Java L3 Support",
+      "source_title": "Technical Consultant - Java L3 Support",
+      "source_kind": "greenhouse",
+      "source_job_id": "8033180003",
+      "source_url": "https://job-boards.greenhouse.io/embed/job_app?for=highradius&token=8033180003",
+      "application_url": "https://job-boards.greenhouse.io/embed/job_app?for=highradius&token=8033180003",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/highradius/jobs?content=true",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-11-19T02:03:53-05:00",
+      "posted_date": "2026-11-19",
+      "source_location": "Hyderabad, Telangana, India",
+      "source_additional_locations": [
+        "Hyderabad, Telangana, India"
+      ],
+      "checked_at": "2026-11-30T19:06:39.382536+00:00",
+      "http_status": 200,
+      "source_sha256": "dec183192392a6e6b892acfd11303d31c81a7e1ec6bd5a2ec9ec25fd2601ef59",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/highradius/jobs?content=true",
+        "https://job-boards.greenhouse.io/embed/job_app?for=highradius&token=8033180003"
+      ]
+    },
+    {
+      "id": "canonical-8379825",
+      "company": "Canonical",
+      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+      "source_title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+      "source_kind": "greenhouse",
+      "source_job_id": "8379825",
+      "source_url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
+      "application_url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs?content=true",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-11-16T08:39:36-05:00",
+      "posted_date": "2026-11-16",
+      "source_location": "Home based - Worldwide",
+      "source_additional_locations": [
+        "Home based - Worldwide"
+      ],
+      "checked_at": "2026-11-30T19:05:34.116880+00:00",
+      "http_status": 200,
+      "source_sha256": "195a85b18f70f152b7bf3e850513c9231ea65de215f9ea4fa516d6a18addadfd",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/canonical/jobs?content=true",
+        "https://job-boards.greenhouse.io/canonical/jobs/8379825"
+      ]
+    },
+    {
+      "id": "phenom-p-104838",
+      "company": "Phenom",
+      "title": "Product Quality Engineer II",
+      "source_title": "Product Quality Engineer II",
+      "source_kind": "phenom",
+      "source_job_id": "P-104838",
+      "source_url": "https://careers.phenom.com/in/en/job/P-104838/Product-Quality-Engineer-II",
+      "application_url": "https://careers.phenom.com/in/en/job/P-104838/Product-Quality-Engineer-II",
+      "source_api": "https://careers.phenom.com/in/en/search-results?from=10&s=1",
+      "source_publication_field": "postedDate",
+      "source_published_at": "2026-11-06T00:00:00.000+0000",
+      "posted_date": "2026-11-06",
+      "source_location": "Hyderabad, India",
+      "source_additional_locations": [
+        "Hyderabad, India"
+      ],
+      "checked_at": "2026-11-30T19:05:34.417453+00:00",
+      "http_status": 200,
+      "source_sha256": "7cc1217bcc6172b3ed6005e02310a1c48e947739c91777b3cbd3fb1f424a12a9",
+      "discovered_on": [
+        "https://careers.phenom.com/in/en/search-results?from=10&s=1",
+        "https://careers.phenom.com/in/en/job/P-104838/Product-Quality-Engineer-II"
+      ]
+    },
+    {
+      "id": "phenom-p-104852",
+      "company": "Phenom",
+      "title": "Product Development Engineer - 1 (fullstack)",
+      "source_title": "Product Development Engineer - 1 (fullstack)",
+      "source_kind": "phenom",
+      "source_job_id": "P-104852",
+      "source_url": "https://careers.phenom.com/in/en/job/P-104852/Product-Development-Engineer-1-fullstack",
+      "application_url": "https://careers.phenom.com/in/en/job/P-104852/Product-Development-Engineer-1-fullstack",
+      "source_api": "https://careers.phenom.com/in/en/search-results?from=10&s=1",
+      "source_publication_field": "postedDate",
+      "source_published_at": "2026-11-17T00:00:00.000+0000",
+      "posted_date": "2026-11-17",
+      "source_location": "Hyderabad, India",
+      "source_additional_locations": [
+        "Hyderabad, India"
+      ],
+      "checked_at": "2026-11-30T19:05:34.892330+00:00",
+      "http_status": 200,
+      "source_sha256": "2f666dc9c236a9292ab9000516efbbc5d47c4432721b28d7ab62377e1faaed1f",
+      "discovered_on": [
+        "https://careers.phenom.com/in/en/search-results?from=10&s=1",
+        "https://careers.phenom.com/in/en/job/P-104852/Product-Development-Engineer-1-fullstack"
+      ]
+    },
+    {
+      "id": "phenom-p-104873",
+      "company": "Phenom",
+      "title": "Product Quality Engineer I",
+      "source_title": "Product Quality Engineer I",
+      "source_kind": "phenom",
+      "source_job_id": "P-104873",
+      "source_url": "https://careers.phenom.com/in/en/job/P-104873/Product-Quality-Engineer-I",
+      "application_url": "https://careers.phenom.com/in/en/job/P-104873/Product-Quality-Engineer-I",
+      "source_api": "https://careers.phenom.com/in/en/search-results?from=20&s=1",
+      "source_publication_field": "postedDate",
+      "source_published_at": "2026-11-26T00:00:00.000+0000",
+      "posted_date": "2026-11-26",
+      "source_location": "Hyderabad, India",
+      "source_additional_locations": [
+        "Hyderabad, India"
+      ],
+      "checked_at": "2026-11-30T19:05:34.992131+00:00",
+      "http_status": 200,
+      "source_sha256": "bca62fb94daeaaeb411f43e2a11ec8f63e75943869ffb9afd1447cb3ba332c49",
+      "discovered_on": [
+        "https://careers.phenom.com/in/en/search-results?from=20&s=1",
+        "https://careers.phenom.com/in/en/job/P-104873/Product-Quality-Engineer-I"
+      ]
+    },
+    {
+      "id": "rapyuta-robotics-74cf871878",
+      "company": "Rapyuta Robotics",
+      "title": "Engineering Manager - Warehouse Applications",
+      "source_title": "Engineering Manager - Warehouse Applications",
+      "source_kind": "workable",
+      "source_job_id": "74CF871878",
+      "source_url": "https://apply.workable.com/rapyuta-robotics/j/74CF871878/",
+      "application_url": "https://apply.workable.com/rapyuta-robotics/j/74CF871878/",
+      "source_api": "https://apply.workable.com/api/v1/widget/accounts/rapyuta-robotics?details=true",
+      "source_publication_field": "published_on",
+      "source_published_at": "2026-11-10",
+      "posted_date": "2026-11-10",
+      "source_location": "Chennai, India",
+      "source_additional_locations": [
+        "Chennai, India"
+      ],
+      "checked_at": "2026-11-30T19:05:37.090885+00:00",
+      "http_status": 200,
+      "source_sha256": "9326f1f3e5936fc36fa36ed4bee35a91a29286d07d38c22e756758e145477617",
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/rapyuta-robotics?details=true",
+        "https://apply.workable.com/rapyuta-robotics/j/74CF871878/"
+      ]
     }
   ],
   "checked_at": "2026-11-23",

@@ -25,13 +25,14 @@ test('LinkedIn links restrict current company and only the connections link rest
 test('each currently listed real employer has a unique researched LinkedIn company mapping', async () => {
   const data = JSON.parse(await readFile(new URL('../data/company-linkedin.json', import.meta.url), 'utf8'));
   const jobs = readJobs(await readFile(new URL('../data/jobs.csv', import.meta.url), 'utf8'));
+  const relocation = JSON.parse(await readFile(new URL('../data/relocation-jobs.json', import.meta.url), 'utf8'));
   const map = new Map(data.companies.map(company => [company.company, company]));
   assert.equal(map.size, data.companies.length);
   assert.equal(new Set(data.companies.map(company => company.company_id)).size, data.companies.length);
-  for (const name of new Set(jobs.filter(job => !job.is_demo).map(job => job.company))) {
+  for (const name of new Set([...jobs.filter(job => !job.is_demo), ...relocation].map(job => job.company))) {
     const company = map.get(name);
     assert.ok(company, `Missing LinkedIn mapping for ${name}`);
-    assert.match(company.source_url, /^https:\/\/www\.linkedin\.com\/company\/[\w-]+\/?$/);
+    assert.match(company.source_url, /^https:\/\/www\.linkedin\.com\/(?:company|school)\/[\w-]+\/?$/);
     assert.match(company.checked_at, /^\d{4}-\d{2}-\d{2}$/);
     assert.doesNotThrow(() => linkedinPeopleLinks(company.company_id));
   }
