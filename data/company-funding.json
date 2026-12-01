@@ -32,12 +32,12 @@
       "additional_sources": [
         "https://jumpcloud.com/company"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-02",
       "note": "Independent cloud directory vendor backed by the participants in its Series F financing.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/jumpcloud",
           "https://jumpcloud.com/press/seriesfclose",
@@ -1447,12 +1447,12 @@
       "round_date": "2024-11-19",
       "source_url": "https://konghq.com/company/press-room/press-release/kong-secures-175-million-new-financing",
       "additional_sources": [],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-02",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/konghq"
         ],
@@ -2875,12 +2875,12 @@
       "additional_sources": [
         "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-the-closing-of-a-401-million-convertible-notes-offering/"
       ],
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "note": "The named Series F preceded a convertible note offering.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/arctic-wolf-networks",
           "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-150-million-series-f-financing-round/",
@@ -3047,12 +3047,12 @@
       "additional_sources": [
         "https://wellfound.com/company/isomorph-ai"
       ],
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-02",
       "note": "The company recruits its own founding team to build an enterprise agent platform. No named round was established.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-19",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/isomorph-ai",
           "https://isomorph.ai/careers/",
@@ -3162,12 +3162,12 @@
       "additional_sources": [
         "https://www.onetrust.com/news/onetrust-secures-150m-investment-led-by-generation-investment-management/"
       ],
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-02",
       "note": "OneTrust later announced an unnumbered investment led by Generation Investment Management.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/onetrust",
           "https://www.onetrust.com/news/onetrust-series-c/",
@@ -3761,12 +3761,12 @@
       "additional_sources": [
         "https://www.intangles.ai/news/intangles-raises-10-million-in-series-a-funding/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-02",
       "note": "Avataar led a $30 million Series B in the independent fleet analytics startup after its Baring-backed Series A.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-02",
         "sources": [
           "https://www.linkedin.com/company/intangles-lab-pvt-ltd",
           "https://www.intangles.ai/news/predictive-ai-firm-intangles-grabs-30m-funding-led-by-avataar-venture-partners/",
@@ -5513,9 +5513,9 @@
           "https://www.cloudbees.com/about-us"
         ],
         "note": "CloudBees identifies its Series F financing and its current leadership as an independent developer-tools business.",
-        "checked_at": "2026-12-01"
+        "checked_at": "2026-12-02"
       },
-      "checked_at": "2026-12-01"
+      "checked_at": "2026-12-02"
     },
     {
       "company": "Nium",

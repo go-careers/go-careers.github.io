@@ -2306,6 +2306,22 @@
       "checked_at": "2026-12-01",
       "retrieved_at": "2026-11-30T19:06:23.688542+00:00",
       "source_sha256": "5599ce82720dd9e9990fa8717f6480d0b942799de7ea3700a66140270746500c"
+    },
+    {
+      "company": "Granola",
+      "file": "granola.png",
+      "page": "https://www.linkedin.com/company/meetgranola",
+      "url": "https://media.licdn.com/dms/image/v2/D4E0BAQEGEoJAuWPEVA/company-logo_200_200/B4EaIxPY.SGwAE-/0/1796122448025/meetgranola_logo?e=2147483647&v=beta&t=JUDScXXa_YUSvZqBLytOiq3NxI72nkhZUAUAMKtoIHE",
+      "checked_at": "2026-12-02",
+      "source_sha256": "6f8ce0164bfa862c7a442b8bd560f6eb218ef96470b1f6a1311701ae9ec92288"
+    },
+    {
+      "company": "Picnic",
+      "file": "picnic.png",
+      "page": "https://www.linkedin.com/company/picnictechnologies/",
+      "url": "https://media.licdn.com/dms/image/v2/C4D0BAQHS7qmjAasAyw/company-logo_200_200/company-logo_200_200/0/1636644894680/picnictechnologies_logo?e=2147483647&v=beta&t=TDD3aeZw7C5GiIISzWo-esWIWj8-6n9F1POQPUH-Ks0",
+      "checked_at": "2026-12-02",
+      "source_sha256": "76c9171f91b8c8747a98b56f129b42aaa3e64886a8eb56343d6f93a9ccab8b7b"
     }
   ]
 }

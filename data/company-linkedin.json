@@ -1766,6 +1766,18 @@
       "company_id": "234280",
       "source_url": "https://www.linkedin.com/company/canonical",
       "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Granola",
+      "company_id": "93812541",
+      "source_url": "https://www.linkedin.com/company/meetgranola",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "company": "Picnic",
+      "company_id": "10191458",
+      "source_url": "https://www.linkedin.com/company/picnictechnologies/",
+      "checked_at": "2026-12-02"
     }
   ]
 }
