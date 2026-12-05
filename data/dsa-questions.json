@@ -1,0 +1,410 @@
+{
+  "snapshotDate": "2026-10-21",
+  "source": "https://github.com/liquidslr/leetcode-company-wise-problems/blob/2b71796266751b4736a7ef180efb6847879166ee/",
+  "questions": [
+    {
+      "slug": "3sum",
+      "title": "3Sum",
+      "difficulty": "Medium",
+      "topic": "Two pointers",
+      "prompt": "Find every distinct triple of values that adds up to zero, using three different positions in the array.",
+      "ranks": {
+        "Amazon": 7,
+        "Google": 5,
+        "Microsoft": 4,
+        "Meta": 3
+      }
+    },
+    {
+      "slug": "add-two-numbers",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "topic": "Linked lists",
+      "prompt": "Two linked lists hold the digits of two numbers in reverse order. Return their sum in the same format.",
+      "ranks": {
+        "Amazon": 6,
+        "Google": 2,
+        "Microsoft": 2,
+        "Meta": 7
+      }
+    },
+    {
+      "slug": "best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "prompt": "Given daily prices, find the best profit from buying once and selling on a later day. Return zero if no trade makes money.",
+      "ranks": {
+        "Amazon": 5,
+        "Google": 6,
+        "Microsoft": 7,
+        "Meta": 6
+      }
+    },
+    {
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "prompt": "Build a new array by placing two copies of the input end to end.",
+      "ranks": {
+        "Google": 9
+      }
+    },
+    {
+      "slug": "container-with-most-water",
+      "title": "Container With Most Water",
+      "difficulty": "Medium",
+      "topic": "Two pointers",
+      "prompt": "Choose two vertical lines that, together with the x-axis, can hold the greatest area of water.",
+      "ranks": {
+        "Amazon": 15,
+        "Google": 13,
+        "Microsoft": 10,
+        "Meta": 11
+      }
+    },
+    {
+      "slug": "course-schedule",
+      "title": "Course Schedule",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "prompt": "Given a set of courses and their prerequisites, decide whether it is possible to finish every course.",
+      "ranks": {
+        "Amazon": 17
+      }
+    },
+    {
+      "slug": "group-anagrams",
+      "title": "Group Anagrams",
+      "difficulty": "Medium",
+      "topic": "Hash tables",
+      "prompt": "Group words that contain exactly the same letters with the same counts, regardless of order.",
+      "ranks": {
+        "Amazon": 8,
+        "Google": 17,
+        "Meta": 14
+      }
+    },
+    {
+      "slug": "house-robber",
+      "title": "House Robber",
+      "difficulty": "Medium",
+      "topic": "Dynamic programming",
+      "prompt": "Choose houses along a street to maximize the money collected, with no two neighboring houses selected.",
+      "ranks": {
+        "Microsoft": 20
+      }
+    },
+    {
+      "slug": "koko-eating-bananas",
+      "title": "Koko Eating Bananas",
+      "difficulty": "Medium",
+      "topic": "Binary search",
+      "prompt": "Find the slowest whole-number eating speed that finishes all the piles on time. Each hour can be spent on only one pile.",
+      "ranks": {
+        "Amazon": 13
+      }
+    },
+    {
+      "slug": "kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "difficulty": "Medium",
+      "topic": "Heaps",
+      "prompt": "Find the value in position k when the array is ordered from largest to smallest, counting duplicates.",
+      "ranks": {
+        "Meta": 16
+      }
+    },
+    {
+      "slug": "longest-common-prefix",
+      "title": "Longest Common Prefix",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "prompt": "Find the longest starting sequence of characters shared by every string in a list.",
+      "ranks": {
+        "Google": 12,
+        "Microsoft": 11
+      }
+    },
+    {
+      "slug": "longest-consecutive-sequence",
+      "title": "Longest Consecutive Sequence",
+      "difficulty": "Medium",
+      "topic": "Hash tables",
+      "prompt": "Find how many values form the longest run of consecutive integers in an unsorted array, in linear time.",
+      "ranks": {
+        "Google": 10,
+        "Microsoft": 16
+      }
+    },
+    {
+      "slug": "longest-palindromic-substring",
+      "title": "Longest Palindromic Substring",
+      "difficulty": "Medium",
+      "topic": "Strings",
+      "prompt": "Return the longest contiguous part of a string that reads the same forward and backward.",
+      "ranks": {
+        "Amazon": 11,
+        "Google": 15,
+        "Microsoft": 3,
+        "Meta": 18
+      }
+    },
+    {
+      "slug": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "topic": "Sliding window",
+      "prompt": "Find the length of the longest contiguous stretch of a string in which no character appears twice.",
+      "ranks": {
+        "Amazon": 4,
+        "Google": 7,
+        "Microsoft": 5,
+        "Meta": 4
+      }
+    },
+    {
+      "slug": "lru-cache",
+      "title": "LRU Cache",
+      "difficulty": "Medium",
+      "topic": "Data structure design",
+      "prompt": "Design a fixed-capacity cache with constant-time reads and writes. When it fills up, evict the least recently used key.",
+      "ranks": {
+        "Amazon": 9,
+        "Microsoft": 15
+      }
+    },
+    {
+      "slug": "majority-element",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "topic": "Counting",
+      "prompt": "An array contains a value that appears more than half the time. Identify it.",
+      "ranks": {
+        "Google": 19
+      }
+    },
+    {
+      "slug": "maximum-coins-from-k-consecutive-bags",
+      "title": "Maximum Coins From K Consecutive Bags",
+      "difficulty": "Medium",
+      "topic": "Sliding window",
+      "prompt": "Some ranges of bags hold coins and the rest are empty. Find the most coins in any k consecutive bags.",
+      "ranks": {
+        "Amazon": 3
+      }
+    },
+    {
+      "slug": "maximum-subarray",
+      "title": "Maximum Subarray",
+      "difficulty": "Medium",
+      "topic": "Dynamic programming",
+      "prompt": "Find the largest sum you can make by taking a nonempty, contiguous part of an array.",
+      "ranks": {
+        "Google": 20,
+        "Microsoft": 13,
+        "Meta": 13
+      }
+    },
+    {
+      "slug": "median-of-two-sorted-arrays",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "Hard",
+      "topic": "Binary search",
+      "prompt": "Find the median of two sorted arrays in logarithmic time relative to their combined length.",
+      "ranks": {
+        "Amazon": 10,
+        "Google": 4,
+        "Microsoft": 14,
+        "Meta": 2
+      }
+    },
+    {
+      "slug": "merge-intervals",
+      "title": "Merge Intervals",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "prompt": "Combine overlapping intervals and return a list that covers the same ranges without overlaps.",
+      "ranks": {
+        "Amazon": 14,
+        "Microsoft": 19
+      }
+    },
+    {
+      "slug": "merge-sorted-array",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "topic": "Two pointers",
+      "prompt": "Merge two sorted integer arrays into the spare space at the end of the first array, keeping the result sorted.",
+      "ranks": {
+        "Google": 18
+      }
+    },
+    {
+      "slug": "move-zeroes",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "topic": "Two pointers",
+      "prompt": "Move every zero to the end of an array in place while keeping the other values in their original order.",
+      "ranks": {
+        "Meta": 17
+      }
+    },
+    {
+      "slug": "next-permutation",
+      "title": "Next Permutation",
+      "difficulty": "Medium",
+      "topic": "Arrays",
+      "prompt": "Rearrange the numbers in place into the next lexicographic order. If already last, wrap to the first ordering.",
+      "ranks": {
+        "Meta": 8
+      }
+    },
+    {
+      "slug": "number-of-islands",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "topic": "Graph traversal",
+      "prompt": "Count the connected patches of land in a grid. Cells connect horizontally or vertically.",
+      "ranks": {
+        "Amazon": 12
+      }
+    },
+    {
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "difficulty": "Easy",
+      "topic": "Math",
+      "prompt": "Decide whether the decimal digits of an integer read the same from either end.",
+      "ranks": {
+        "Amazon": 20,
+        "Google": 3,
+        "Microsoft": 18,
+        "Meta": 10
+      }
+    },
+    {
+      "slug": "remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "topic": "Two pointers",
+      "prompt": "Compact a sorted array in place so each distinct value appears once at the front, then return the number of distinct values.",
+      "ranks": {
+        "Google": 16,
+        "Microsoft": 8,
+        "Meta": 12
+      }
+    },
+    {
+      "slug": "reverse-integer",
+      "title": "Reverse Integer",
+      "difficulty": "Medium",
+      "topic": "Math",
+      "prompt": "Reverse the decimal digits of a signed 32-bit integer. Return zero if the result would overflow that range.",
+      "ranks": {
+        "Google": 11
+      }
+    },
+    {
+      "slug": "rotting-oranges",
+      "title": "Rotting Oranges",
+      "difficulty": "Medium",
+      "topic": "Breadth-first search",
+      "prompt": "Rot spreads to adjacent fresh oranges each minute. Find when every orange is rotten, or report that some cannot be reached.",
+      "ranks": {
+        "Amazon": 19
+      }
+    },
+    {
+      "slug": "single-number",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "topic": "Bit manipulation",
+      "prompt": "Every value in an array occurs twice except one. Find the unpaired value in linear time using constant extra space.",
+      "ranks": {
+        "Meta": 15
+      }
+    },
+    {
+      "slug": "sliding-window-maximum",
+      "title": "Sliding Window Maximum",
+      "difficulty": "Hard",
+      "topic": "Monotonic queue",
+      "prompt": "Slide a window of k elements across an array one position at a time and return the largest value in each window.",
+      "ranks": {
+        "Microsoft": 17
+      }
+    },
+    {
+      "slug": "subarray-sum-equals-k",
+      "title": "Subarray Sum Equals K",
+      "difficulty": "Medium",
+      "topic": "Prefix sums",
+      "prompt": "Count how many nonempty contiguous parts of an integer array have a sum of exactly k.",
+      "ranks": {
+        "Amazon": 16,
+        "Microsoft": 6,
+        "Meta": 9
+      }
+    },
+    {
+      "slug": "top-k-frequent-elements",
+      "title": "Top K Frequent Elements",
+      "difficulty": "Medium",
+      "topic": "Counting",
+      "prompt": "Return the k distinct values that occur most often in the input array.",
+      "ranks": {
+        "Amazon": 18
+      }
+    },
+    {
+      "slug": "trapping-rain-water",
+      "title": "Trapping Rain Water",
+      "difficulty": "Hard",
+      "topic": "Two pointers",
+      "prompt": "Given a row of unit-width bars of different heights, calculate how much rainwater settles between them.",
+      "ranks": {
+        "Amazon": 2,
+        "Google": 8,
+        "Microsoft": 12,
+        "Meta": 19
+      }
+    },
+    {
+      "slug": "two-sum",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "topic": "Hash tables",
+      "prompt": "Find the indices of two different elements in an array whose values add up to a given target.",
+      "ranks": {
+        "Amazon": 1,
+        "Google": 1,
+        "Microsoft": 1,
+        "Meta": 1
+      }
+    },
+    {
+      "slug": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "topic": "Two pointers",
+      "prompt": "Ignore punctuation, spaces, and letter case. Decide whether the remaining letters and digits form a palindrome.",
+      "ranks": {
+        "Meta": 20
+      }
+    },
+    {
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "topic": "Stacks",
+      "prompt": "Check whether a string of round, square, and curly brackets closes every opening bracket in the correct order.",
+      "ranks": {
+        "Google": 14,
+        "Microsoft": 9,
+        "Meta": 5
+      }
+    }
+  ]
+}

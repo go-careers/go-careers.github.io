@@ -223,7 +223,7 @@ test("search destinations and breadcrumbs follow the live feed on project subpat
   assert.ok(home.includes(`href="${aiPath}"`));
   const sitemap = await readFile(join(output, "sitemap.xml"), "utf8");
   const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", "jobs/ml/", "jobs/remote/"].map(path => base + path)));
+  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", "dsa/", "dsa/amazon/", "dsa/google/", "dsa/microsoft/", "dsa/meta/", "jobs/ml/", "jobs/remote/"].map(path => base + path)));
   assert.equal(paths.length, new Set(paths).size);
   const collection = await page(aiPath);
   assert.ok(collection.includes('href="../../jobs/ml/"'));

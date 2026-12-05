@@ -10,6 +10,7 @@ import { jobLocations, locationOptions, locationSearchTerms } from './locations.
 import { browseCollections, roleTopics } from './browse.mjs';
 import { discoveryHead, jobPreview } from './seo.mjs';
 import { relocationListings, relocationPage, relocationPlace, movingSupport } from './relocation.mjs';
+import { practiceCompanies, practicePage, practicePath } from './dsa.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 const dateLabel = value => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
@@ -133,9 +134,10 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
   const navigation = (path, prefix) => {
     const links = [
       {icon: 'search', label: 'Browse jobs', text: 'Browse<span class="nav-suffix"> jobs</span>', href: '', view: 'all', current: path === '' ? 'page' : /^(jobs|browse)\//.test(path) ? 'location' : ''},
-      {icon: 'globe', label: 'Jobs abroad with relocation', text: 'Jobs abroad', href: relocationPath, current: path === relocationPath ? 'page' : path.startsWith(relocationPath) && 'location'},
+      {icon: 'globe', label: 'Jobs abroad with relocation', text: '<span class="nav-full">Jobs abroad</span><span class="nav-compact">Abroad</span>', href: relocationPath, current: path === relocationPath ? 'page' : path.startsWith(relocationPath) && 'location'},
       {icon: 'bookmark', label: 'Saved jobs', text: 'Saved<span class="nav-suffix"> jobs</span>', href: '?saved=1', view: 'saved'},
       {icon: 'applications', label: 'Applications', text: 'Applications', href: applicationsPath, current: path === applicationsPath && 'page'},
+      {icon: 'code', label: 'DSA interview practice', text: 'DSA<span class="nav-suffix"> prep</span>', href: practicePath(), current: path === practicePath() ? 'page' : path.startsWith(practicePath()) && 'location'},
     ];
     return `<nav aria-label="Main navigation">${links.map(({icon, label, text, href, view, current}) => `<a href="${prefix}${href}" aria-label="${label}" class="nav-item${current ? ' nav-current' : ''}${view === 'saved' ? ' saved-nav' : ''}"${current ? ` aria-current="${current}"` : ''}${view ? ` data-nav-view="${view}"` : ''}${view === 'saved' ? ' hidden' : ''}>
       <svg class="ui-icon" aria-hidden="true" width="18" height="18"><use href="${prefix}assets/navigation.svg#${icon}"></use></svg><span>${text}</span></a>`).join('')}</nav>`;
@@ -168,6 +170,20 @@ ${browseMenu}</main>` });
   }
   await writeFile(join(output, 'index.html'), index);
   await writeFile(join(output, '.nojekyll'), '');
+  const practiceData = JSON.parse(await readFile(join(root, 'data/dsa-questions.json'), 'utf8'));
+  const practicePages = [null, ...practiceCompanies];
+  for (const company of practicePages) {
+    const path = practicePath(company);
+    const prefix = company ? '../../' : '../';
+    const title = company ? `${company} top 20 DSA interview questions` : 'Top 20 DSA interview questions';
+    const crumbs = [homeCrumb, {name: 'DSA practice', path: practicePath()}];
+    if (company) crumbs.push({name: company, path});
+    const content = shell({path, prefix, crumbs, type: 'CollectionPage', title: title + ' | Go Careers',
+      description: `Practice 20 ranked data structures and algorithms questions for ${company || 'Amazon, Google, Microsoft and Meta'} with short prompts, difficulty levels and direct LeetCode links.`,
+      body: practicePage(practiceData, company, prefix)});
+    await mkdir(join(output, path), {recursive: true});
+    await writeFile(join(output, path, 'index.html'), content);
+  }
   const listedThrough = Object.fromEntries([...jobs, ...overseas.map(job => ({...job, id: relocationPath + job.id}))].map(job => {
     const end = windowEnd(job.posted_date);
     return [job.id, job.expiry_date && job.expiry_date < end ? job.expiry_date : end];
@@ -260,7 +276,7 @@ ${browseMenu}</main>` });
   }
   await writeFile(join(output, '404.html'), shell({ title: 'Page not found | Go Careers', description: 'This opportunity may have closed or moved.', path: '404.html', noindex: true, prefix: canonicalBase || '/', body: `<main id="main" class="container not-found"><h1>Page not found</h1><p>The job may have closed, or the link may be incorrect.</p><a class="button" href="${e(canonicalBase || '/')}">Explore current opportunities →</a></main>` }));
   if (canonicalBase && !demo) {
-    await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', aboutPath, ...(overseas.length ? [relocationPath, ...overseas.map(job => relocationPath + job.id + '/')] : []), ...collections.map(browsePath), ...jobs.map(job => `jobs/${job.id}/`)].map(path => `<url><loc>${e(canonicalBase + path)}</loc></url>`).join('')}</urlset>`);
+    await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', aboutPath, ...practicePages.map(practicePath), ...(overseas.length ? [relocationPath, ...overseas.map(job => relocationPath + job.id + '/')] : []), ...collections.map(browsePath), ...jobs.map(job => `jobs/${job.id}/`)].map(path => `<url><loc>${e(canonicalBase + path)}</loc></url>`).join('')}</urlset>`);
     await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${canonicalBase}sitemap.xml\n`);
   } else await writeFile(join(output, 'robots.txt'), demo ? 'User-agent: *\nDisallow: /\n' : 'User-agent: *\nAllow: /\n');
   return { total: allJobs.length, active: jobs.length };
