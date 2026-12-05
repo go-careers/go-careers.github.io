@@ -19,12 +19,14 @@ test('new company routes match their ranked source and time window', () => {
     assert.equal(practicePath(company), 'dsa/' + slug + '/');
     const html = practicePage(data, company, '../../');
     assert.ok(html.includes(source + '"'));
-    assert.ok(html.includes(company === 'IBM' ? 'six-month interview frequency' : 'all-time interview frequency'));
+    assert.ok(html.includes(company === 'IBM' ? 'Six months' : 'All time'));
+    if (company === 'IBM') assert.match(html, /IBM\/5\.%20All.csv">Ranks 25–30/);
+    if (company === 'Tekion') assert.match(html, /tekion\/all.csv">Ranks 29–30/);
     assert.equal(topQuestions(data.questions, company)[0].slug, first);
   }
 });
 
-test('each company has 20 distinct ranked LeetCode questions with prompts', () => {
+test('each company has 30 distinct ranked LeetCode questions with prompts', () => {
   assert.equal(new Set(data.questions.map(q => q.slug)).size, data.questions.length);
   for (const q of data.questions) {
     assert.match(q.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -34,19 +36,19 @@ test('each company has 20 distinct ranked LeetCode questions with prompts', () =
   }
   for (const company of practiceCompanies) {
     const questions = topQuestions(data.questions, company);
-    assert.deepEqual(questions.map(q => q.ranks[company]), Array.from({length: 20}, (_, n) => n + 1));
+    assert.deepEqual(questions.map(q => q.ranks[company]), Array.from({length: 30}, (_, n) => n + 1));
     const html = practicePage(data, company, '../../');
     for (const q of questions) assert.ok(html.includes('href="https://leetcode.com/problems/' + q.slug + '/"'));
-    assert.equal((html.match(/href="https:\/\/leetcode\.com\/problems\//g) || []).length, 20);
+    assert.equal((html.match(/href="https:\/\/leetcode\.com\/problems\//g) || []).length, 30);
   }
 });
 
-test('the combined top 20 adds rank points and breaks ties by title', () => {
-  assert.equal(topQuestions(data.questions).length, 20);
+test('the combined top 30 adds rank points and breaks ties by title', () => {
+  assert.equal(topQuestions(data.questions).length, 30);
   const questions = [
     {title: 'Second', ranks: {Meta: 1}},
     {title: 'First', ranks: {Amazon: 1}},
-    {title: 'Shared', ranks: {Google: 4, Microsoft: 4}},
+    {title: 'Shared', ranks: {Google: 14, Microsoft: 14}},
   ];
   assert.deepEqual(topQuestions(questions).map(q => q.title), ['Shared', 'First', 'Second']);
 });

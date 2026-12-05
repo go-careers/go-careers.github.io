@@ -10,7 +10,7 @@ import { jobLocations, locationOptions, locationSearchTerms } from './locations.
 import { browseCollections, roleTopics } from './browse.mjs';
 import { discoveryHead, jobPreview } from './seo.mjs';
 import { relocationListings, relocationPage, relocationPlace, movingSupport } from './relocation.mjs';
-import { practiceCompanies, practicePage, practicePath } from './dsa.mjs';
+import { practiceCompanies, practiceLimit, practicePage, practicePath } from './dsa.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 const dateLabel = value => new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
@@ -175,11 +175,11 @@ ${browseMenu}</main>` });
   for (const company of practicePages) {
     const path = practicePath(company);
     const prefix = company ? '../../' : '../';
-    const title = company ? `${company} top 20 DSA interview questions` : 'Top 20 DSA interview questions';
+    const title = company ? `${company} top ${practiceLimit} DSA interview questions` : `Top ${practiceLimit} DSA interview questions`;
     const crumbs = [homeCrumb, {name: 'DSA practice', path: practicePath()}];
     if (company) crumbs.push({name: company, path});
     const content = shell({path, prefix, crumbs, type: 'CollectionPage', title: title + ' | Go Careers',
-      description: `Practice 20 ranked data structures and algorithms questions ${company ? 'for ' + company : 'across ' + practiceCompanies.length + ' companies'} with short prompts, difficulty levels and direct LeetCode links.`,
+      description: `Practice ${practiceLimit} ranked data structures and algorithms questions ${company ? 'for ' + company : 'across ' + practiceCompanies.length + ' companies'} with short prompts, difficulty levels and direct LeetCode links.`,
       body: practicePage(practiceData, company, prefix)});
     await mkdir(join(output, path), {recursive: true});
     await writeFile(join(output, path, 'index.html'), content);

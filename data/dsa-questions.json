@@ -14,7 +14,8 @@
         "Microsoft": 4,
         "Meta": 3,
         "Oracle": 18,
-        "Morgan Stanley": 20
+        "Morgan Stanley": 20,
+        "Samsung": 30
       }
     },
     {
@@ -28,6 +29,16 @@
         "Google": 2,
         "Microsoft": 2,
         "Meta": 7
+      }
+    },
+    {
+      "slug": "asteroid-collision",
+      "title": "Asteroid Collision",
+      "difficulty": "Medium",
+      "topic": "Stacks",
+      "prompt": "Simulate collisions between asteroids moving left or right along a line. Larger asteroids survive a collision and equal sizes destroy each other.",
+      "ranks": {
+        "Oracle": 21
       }
     },
     {
@@ -67,6 +78,16 @@
       }
     },
     {
+      "slug": "binary-tree-right-side-view",
+      "title": "Binary Tree Right Side View",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "prompt": "Return the value visible at each depth when looking at a binary tree from its right side.",
+      "ranks": {
+        "Oracle": 26
+      }
+    },
+    {
       "slug": "burst-balloons",
       "title": "Burst Balloons",
       "difficulty": "Hard",
@@ -97,6 +118,17 @@
       }
     },
     {
+      "slug": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "difficulty": "Easy",
+      "topic": "Dynamic programming",
+      "prompt": "Count the different ways to reach the top of a staircase if each move climbs one or two steps.",
+      "ranks": {
+        "Google": 24,
+        "Microsoft": 25
+      }
+    },
+    {
       "slug": "concatenation-of-array",
       "title": "Concatenation of Array",
       "difficulty": "Easy",
@@ -104,6 +136,16 @@
       "prompt": "Build a new array by placing two copies of the input end to end.",
       "ranks": {
         "Google": 9
+      }
+    },
+    {
+      "slug": "construct-string-with-repeat-limit",
+      "title": "Construct String With Repeat Limit",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "prompt": "Build the lexicographically largest string from some or all of the given letters while keeping every consecutive run within the repeat limit.",
+      "ranks": {
+        "J.P. Morgan": 26
       }
     },
     {
@@ -119,6 +161,27 @@
         "Meta": 11,
         "IBM": 8,
         "Oracle": 17
+      }
+    },
+    {
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "topic": "Hash tables",
+      "prompt": "Determine whether any value occurs at least twice in the input array.",
+      "ranks": {
+        "Google": 23,
+        "Meta": 24
+      }
+    },
+    {
+      "slug": "contiguous-array",
+      "title": "Contiguous Array",
+      "difficulty": "Medium",
+      "topic": "Prefix sums",
+      "prompt": "Find the longest contiguous segment of a binary array that contains just as many zeros as ones.",
+      "ranks": {
+        "Morgan Stanley": 28
       }
     },
     {
@@ -163,6 +226,16 @@
       }
     },
     {
+      "slug": "count-ways-to-group-overlapping-ranges",
+      "title": "Count Ways to Group Overlapping Ranges",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "prompt": "Assign each interval to one of two labeled groups so overlapping intervals always stay together. Count the valid assignments.",
+      "ranks": {
+        "IBM": 26
+      }
+    },
+    {
       "slug": "course-schedule",
       "title": "Course Schedule",
       "difficulty": "Medium",
@@ -179,7 +252,8 @@
       "topic": "Stacks",
       "prompt": "For each daily temperature, report how many days you must wait for a warmer reading. Use zero if none follows.",
       "ranks": {
-        "Tekion": 15
+        "Tekion": 15,
+        "Morgan Stanley": 25
       }
     },
     {
@@ -210,7 +284,8 @@
       "topic": "Data structure design",
       "prompt": "Implement expiring tokens with operations to generate a token, renew an unexpired token, and count tokens still valid at a given time.",
       "ranks": {
-        "IBM": 5
+        "IBM": 5,
+        "Oracle": 30
       }
     },
     {
@@ -254,6 +329,36 @@
       }
     },
     {
+      "slug": "faulty-keyboard",
+      "title": "Faulty Keyboard",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "prompt": "Simulate a keyboard where typing the letter i reverses the text so far and every other letter is appended normally.",
+      "ranks": {
+        "Samsung": 22
+      }
+    },
+    {
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "difficulty": "Medium",
+      "topic": "Binary search",
+      "prompt": "Find the first and last indices of a target in a sorted array in logarithmic time, returning −1 for both if it is absent.",
+      "ranks": {
+        "Tekion": 30
+      }
+    },
+    {
+      "slug": "find-k-th-smallest-pair-distance",
+      "title": "Find K-th Smallest Pair Distance",
+      "difficulty": "Hard",
+      "topic": "Binary search",
+      "prompt": "Consider the absolute difference for every pair of positions. Return the kth smallest difference, counting ties separately.",
+      "ranks": {
+        "Tekion": 28
+      }
+    },
+    {
       "slug": "find-maximum-value-in-a-constrained-sequence",
       "title": "Find Maximum Value in a Constrained Sequence",
       "difficulty": "Medium",
@@ -270,7 +375,48 @@
       "topic": "Heaps",
       "prompt": "Support inserting numbers into a stream and retrieving the median of all numbers seen so far.",
       "ranks": {
-        "Tekion": 20
+        "Tekion": 20,
+        "Oracle": 28
+      }
+    },
+    {
+      "slug": "find-minimum-diameter-after-merging-two-trees",
+      "title": "Find Minimum Diameter After Merging Two Trees",
+      "difficulty": "Hard",
+      "topic": "Trees",
+      "prompt": "Connect two trees with a single edge and find the smallest possible diameter of the resulting tree.",
+      "ranks": {
+        "Tekion": 25
+      }
+    },
+    {
+      "slug": "find-occurrences-of-an-element-in-an-array",
+      "title": "Find Occurrences of an Element in an Array",
+      "difficulty": "Medium",
+      "topic": "Arrays",
+      "prompt": "Each query asks for the index of a particular occurrence of a target value. Return −1 when that occurrence does not exist.",
+      "ranks": {
+        "IBM": 28
+      }
+    },
+    {
+      "slug": "find-peak-element",
+      "title": "Find Peak Element",
+      "difficulty": "Medium",
+      "topic": "Binary search",
+      "prompt": "Find an index whose value is greater than its immediate neighbors in logarithmic time, treating the positions beyond the array as negative infinity.",
+      "ranks": {
+        "Samsung": 29
+      }
+    },
+    {
+      "slug": "find-resultant-array-after-removing-anagrams",
+      "title": "Find Resultant Array After Removing Anagrams",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "prompt": "Whenever two neighboring words are anagrams, discard the second. Return the words left when no such pair remains.",
+      "ranks": {
+        "J.P. Morgan": 22
       }
     },
     {
@@ -281,6 +427,16 @@
       "prompt": "Decide whether two different starting positions in an array have the same sum of two consecutive elements.",
       "ranks": {
         "Morgan Stanley": 7
+      }
+    },
+    {
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "title": "Find the Index of the First Occurrence in a String",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "prompt": "Locate the first occurrence of a pattern inside a string and return its starting index, or −1 if it never appears.",
+      "ranks": {
+        "Meta": 25
       }
     },
     {
@@ -314,6 +470,16 @@
       }
     },
     {
+      "slug": "find-valid-pair-of-adjacent-digits-in-string",
+      "title": "Find Valid Pair of Adjacent Digits in String",
+      "difficulty": "Easy",
+      "topic": "Counting",
+      "prompt": "Find the first adjacent pair of different digits where each digit occurs exactly its own numeric value of times in the full string.",
+      "ranks": {
+        "Oracle": 23
+      }
+    },
+    {
       "slug": "first-unique-character-in-a-string",
       "title": "First Unique Character in a String",
       "difficulty": "Easy",
@@ -334,6 +500,36 @@
       }
     },
     {
+      "slug": "fruit-into-baskets",
+      "title": "Fruit Into Baskets",
+      "difficulty": "Medium",
+      "topic": "Sliding window",
+      "prompt": "Walk along a row of fruit trees with two baskets that can each hold one type. Find the longest stretch you can harvest without skipping a tree.",
+      "ranks": {
+        "Amazon": 22
+      }
+    },
+    {
+      "slug": "gas-station",
+      "title": "Gas Station",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "prompt": "Choose a starting station that lets a car complete a circular route with an initially empty tank, or return −1 if the trip is impossible.",
+      "ranks": {
+        "Tekion": 26
+      }
+    },
+    {
+      "slug": "generate-parentheses",
+      "title": "Generate Parentheses",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "prompt": "Generate every correctly nested string that uses exactly n pairs of parentheses.",
+      "ranks": {
+        "Morgan Stanley": 30
+      }
+    },
+    {
       "slug": "group-anagrams",
       "title": "Group Anagrams",
       "difficulty": "Medium",
@@ -344,7 +540,8 @@
         "Google": 17,
         "Meta": 14,
         "Oracle": 5,
-        "J.P. Morgan": 1
+        "J.P. Morgan": 1,
+        "Morgan Stanley": 21
       }
     },
     {
@@ -378,13 +575,45 @@
       }
     },
     {
+      "slug": "ipo",
+      "title": "IPO",
+      "difficulty": "Hard",
+      "topic": "Heaps",
+      "prompt": "Choose up to k projects to maximize your final capital. A project becomes available when your capital reaches its required minimum.",
+      "ranks": {
+        "Samsung": 26
+      }
+    },
+    {
+      "slug": "is-graph-bipartite",
+      "title": "Is Graph Bipartite?",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "prompt": "Can you split the vertices of an undirected graph into two groups so every edge crosses between them?",
+      "ranks": {
+        "Samsung": 27
+      }
+    },
+    {
+      "slug": "jump-game",
+      "title": "Jump Game",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "prompt": "Each array entry gives the farthest jump allowed from that position. Decide whether you can reach the last index from the first.",
+      "ranks": {
+        "Morgan Stanley": 27
+      }
+    },
+    {
       "slug": "koko-eating-bananas",
       "title": "Koko Eating Bananas",
       "difficulty": "Medium",
       "topic": "Binary search",
       "prompt": "Find the slowest whole-number eating speed that finishes all the piles on time. Each hour can be spent on only one pile.",
       "ranks": {
-        "Amazon": 13
+        "Amazon": 13,
+        "Google": 25,
+        "Oracle": 24
       }
     },
     {
@@ -409,6 +638,16 @@
       }
     },
     {
+      "slug": "largest-divisible-subset",
+      "title": "Largest Divisible Subset",
+      "difficulty": "Medium",
+      "topic": "Dynamic programming",
+      "prompt": "Select as many positive integers as possible such that one number in every selected pair divides the other.",
+      "ranks": {
+        "Tekion": 27
+      }
+    },
+    {
       "slug": "length-of-the-longest-alphabetical-continuous-substring",
       "title": "Length of the Longest Alphabetical Continuous Substring",
       "difficulty": "Medium",
@@ -416,6 +655,37 @@
       "prompt": "Find the longest substring in which each letter is exactly one place after the preceding letter in the alphabet.",
       "ranks": {
         "IBM": 17
+      }
+    },
+    {
+      "slug": "letter-combinations-of-a-phone-number",
+      "title": "Letter Combinations of a Phone Number",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "prompt": "List the strings a sequence of digits from 2 to 9 could spell using a telephone keypad.",
+      "ranks": {
+        "Microsoft": 22,
+        "Tekion": 24
+      }
+    },
+    {
+      "slug": "lexicographically-maximum-mex-array",
+      "title": "Lexicographically Maximum MEX Array",
+      "difficulty": "Hard",
+      "topic": "Greedy",
+      "prompt": "Repeatedly remove a nonempty prefix and record its smallest missing nonnegative integer. Choose the prefixes that produce the lexicographically largest sequence.",
+      "ranks": {
+        "Tekion": 21
+      }
+    },
+    {
+      "slug": "lexicographically-smallest-palindrome",
+      "title": "Lexicographically Smallest Palindrome",
+      "difficulty": "Easy",
+      "topic": "Two pointers",
+      "prompt": "Turn a string into a palindrome using as few character replacements as possible. Among equally short edits, choose the alphabetically smallest result.",
+      "ranks": {
+        "IBM": 22
       }
     },
     {
@@ -449,6 +719,26 @@
       }
     },
     {
+      "slug": "linked-list-cycle-ii",
+      "title": "Linked List Cycle II",
+      "difficulty": "Medium",
+      "topic": "Linked lists",
+      "prompt": "Return the node where a cycle begins in a singly linked list, or null if following the links eventually reaches the end.",
+      "ranks": {
+        "IBM": 21
+      }
+    },
+    {
+      "slug": "longest-balanced-substring-after-one-swap",
+      "title": "Longest Balanced Substring After One Swap",
+      "difficulty": "Medium",
+      "topic": "Prefix sums",
+      "prompt": "After at most one swap anywhere in a binary string, find the longest substring containing equal numbers of zeros and ones.",
+      "ranks": {
+        "Tekion": 23
+      }
+    },
+    {
       "slug": "longest-common-prefix",
       "title": "Longest Common Prefix",
       "difficulty": "Easy",
@@ -457,7 +747,9 @@
       "ranks": {
         "Google": 12,
         "Microsoft": 11,
-        "IBM": 19
+        "IBM": 19,
+        "Amazon": 27,
+        "Meta": 23
       }
     },
     {
@@ -468,7 +760,8 @@
       "prompt": "Find how many values form the longest run of consecutive integers in an unsorted array, in linear time.",
       "ranks": {
         "Google": 10,
-        "Microsoft": 16
+        "Microsoft": 16,
+        "Amazon": 25
       }
     },
     {
@@ -479,6 +772,16 @@
       "prompt": "Find the length of the longest strictly increasing sequence you can keep when deleting elements without reordering the rest.",
       "ranks": {
         "Samsung": 1
+      }
+    },
+    {
+      "slug": "longest-mountain-in-array",
+      "title": "Longest Mountain in Array",
+      "difficulty": "Medium",
+      "topic": "Two pointers",
+      "prompt": "Find the longest contiguous segment that rises strictly and then falls strictly, with at least one step on each side of the peak.",
+      "ranks": {
+        "IBM": 30
       }
     },
     {
@@ -493,7 +796,9 @@
         "Microsoft": 3,
         "Meta": 18,
         "IBM": 12,
-        "Oracle": 16
+        "Oracle": 16,
+        "Tekion": 22,
+        "J.P. Morgan": 29
       }
     },
     {
@@ -525,6 +830,26 @@
       }
     },
     {
+      "slug": "longest-valid-parentheses",
+      "title": "Longest Valid Parentheses",
+      "difficulty": "Hard",
+      "topic": "Stacks",
+      "prompt": "Find the length of the longest contiguous stretch of correctly matched parentheses.",
+      "ranks": {
+        "Meta": 29
+      }
+    },
+    {
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "prompt": "Find the deepest node whose subtree contains both target nodes. A node can be its own ancestor.",
+      "ranks": {
+        "Amazon": 29
+      }
+    },
+    {
       "slug": "lru-cache",
       "title": "LRU Cache",
       "difficulty": "Medium",
@@ -535,7 +860,8 @@
         "Microsoft": 15,
         "Samsung": 7,
         "Oracle": 1,
-        "Morgan Stanley": 14
+        "Morgan Stanley": 14,
+        "J.P. Morgan": 25
       }
     },
     {
@@ -545,7 +871,18 @@
       "topic": "Counting",
       "prompt": "An array contains a value that appears more than half the time. Identify it.",
       "ranks": {
-        "Google": 19
+        "Google": 19,
+        "Amazon": 26
+      }
+    },
+    {
+      "slug": "max-consecutive-ones",
+      "title": "Max Consecutive Ones",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "prompt": "Scan a binary array for the longest uninterrupted run of ones.",
+      "ranks": {
+        "Google": 30
       }
     },
     {
@@ -555,7 +892,8 @@
       "topic": "Sliding window",
       "prompt": "Find the longest stretch of ones you can obtain in a binary array by flipping at most k zeros.",
       "ranks": {
-        "Tekion": 10
+        "Tekion": 10,
+        "Meta": 28
       }
     },
     {
@@ -595,7 +933,18 @@
       "topic": "Arrays",
       "prompt": "Pick two different positions, subtract one from each selected value, and maximize the product of the results.",
       "ranks": {
-        "Samsung": 17
+        "Samsung": 17,
+        "J.P. Morgan": 23
+      }
+    },
+    {
+      "slug": "maximum-product-subarray",
+      "title": "Maximum Product Subarray",
+      "difficulty": "Medium",
+      "topic": "Dynamic programming",
+      "prompt": "Find the largest product of a nonempty contiguous segment of an integer array that may include zeros and negative numbers.",
+      "ranks": {
+        "Morgan Stanley": 24
       }
     },
     {
@@ -608,7 +957,19 @@
         "Google": 20,
         "Microsoft": 13,
         "Meta": 13,
-        "Tekion": 4
+        "Tekion": 4,
+        "Amazon": 24,
+        "Oracle": 22
+      }
+    },
+    {
+      "slug": "maximum-units-on-a-truck",
+      "title": "Maximum Units on a Truck",
+      "difficulty": "Easy",
+      "topic": "Greedy",
+      "prompt": "Load a truck with a limited number of boxes. Choose from box types with different unit counts to maximize the total units carried.",
+      "ranks": {
+        "J.P. Morgan": 28
       }
     },
     {
@@ -648,7 +1009,8 @@
         "Microsoft": 19,
         "IBM": 4,
         "Oracle": 13,
-        "Morgan Stanley": 12
+        "Morgan Stanley": 12,
+        "J.P. Morgan": 21
       }
     },
     {
@@ -658,7 +1020,8 @@
       "topic": "Heaps",
       "prompt": "Combine k sorted linked lists into a single sorted linked list containing all their nodes.",
       "ranks": {
-        "Oracle": 8
+        "Oracle": 8,
+        "Amazon": 30
       }
     },
     {
@@ -672,6 +1035,16 @@
       }
     },
     {
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "difficulty": "Easy",
+      "topic": "Linked lists",
+      "prompt": "Splice the nodes of two sorted linked lists together and return the head of the merged list.",
+      "ranks": {
+        "Google": 26
+      }
+    },
+    {
       "slug": "middle-of-the-linked-list",
       "title": "Middle of the Linked List",
       "difficulty": "Easy",
@@ -679,6 +1052,16 @@
       "prompt": "Return the middle node of a singly linked list. If there are two middle nodes, return the second.",
       "ranks": {
         "IBM": 20
+      }
+    },
+    {
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "topic": "Data structure design",
+      "prompt": "Build a stack that can push, pop, read its top, and report its current minimum, each in constant time.",
+      "ranks": {
+        "Oracle": 25
       }
     },
     {
@@ -710,6 +1093,17 @@
       "ranks": {
         "Samsung": 9
       }
+    },
+    {
+      "slug": "minimum-cost-to-connect-sticks",
+      "title": "Minimum Cost to Connect Sticks",
+      "difficulty": "Medium",
+      "topic": "Heaps",
+      "prompt": "Joining two sticks costs the sum of their lengths. Choose the joining order that minimizes the total cost of making one stick.",
+      "ranks": {
+        "J.P. Morgan": 30
+      },
+      "premium": true
     },
     {
       "slug": "minimum-cost-to-move-chips-to-the-same-position",
@@ -753,6 +1147,16 @@
       }
     },
     {
+      "slug": "minimum-operations-to-make-columns-strictly-increasing",
+      "title": "Minimum Operations to Make Columns Strictly Increasing",
+      "difficulty": "Easy",
+      "topic": "Greedy",
+      "prompt": "You may increment one matrix cell by one per move. Find the fewest moves that make every column strictly increasing from top to bottom.",
+      "ranks": {
+        "IBM": 29
+      }
+    },
+    {
       "slug": "minimum-prefix-removal-to-make-array-strictly-increasing",
       "title": "Minimum Prefix Removal to Make Array Strictly Increasing",
       "difficulty": "Medium",
@@ -760,6 +1164,16 @@
       "prompt": "Find the shortest prefix you can remove so the remaining array is strictly increasing.",
       "ranks": {
         "J.P. Morgan": 20
+      }
+    },
+    {
+      "slug": "minimum-size-subarray-sum",
+      "title": "Minimum Size Subarray Sum",
+      "difficulty": "Medium",
+      "topic": "Sliding window",
+      "prompt": "Find the shortest contiguous segment of positive integers whose sum reaches a target. Return zero if the entire array falls short.",
+      "ranks": {
+        "Meta": 30
       }
     },
     {
@@ -773,13 +1187,34 @@
       }
     },
     {
+      "slug": "minimum-window-substring",
+      "title": "Minimum Window Substring",
+      "difficulty": "Hard",
+      "topic": "Sliding window",
+      "prompt": "Find the shortest substring that contains all the target letters, including repeated letters. Return an empty string if none qualifies.",
+      "ranks": {
+        "Microsoft": 30
+      }
+    },
+    {
+      "slug": "most-stones-removed-with-same-row-or-column",
+      "title": "Most Stones Removed with Same Row or Column",
+      "difficulty": "Medium",
+      "topic": "Graph traversal",
+      "prompt": "Remove a stone only when another remaining stone shares its row or column. Find the most stones you can remove.",
+      "ranks": {
+        "Tekion": 29
+      }
+    },
+    {
       "slug": "move-zeroes",
       "title": "Move Zeroes",
       "difficulty": "Easy",
       "topic": "Two pointers",
       "prompt": "Move every zero to the end of an array in place while keeping the other values in their original order.",
       "ranks": {
-        "Meta": 17
+        "Meta": 17,
+        "Microsoft": 23
       }
     },
     {
@@ -789,7 +1224,8 @@
       "topic": "Arrays",
       "prompt": "Rearrange the numbers in place into the next lexicographic order. If already last, wrap to the first ordering.",
       "ranks": {
-        "Meta": 8
+        "Meta": 8,
+        "Microsoft": 24
       }
     },
     {
@@ -800,7 +1236,9 @@
       "prompt": "Count the connected patches of land in a grid. Cells connect horizontally or vertically.",
       "ranks": {
         "Amazon": 12,
-        "Oracle": 4
+        "Oracle": 4,
+        "Microsoft": 26,
+        "Samsung": 24
       }
     },
     {
@@ -868,6 +1306,26 @@
       }
     },
     {
+      "slug": "possible-bipartition",
+      "title": "Possible Bipartition",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "prompt": "Assign people to two groups so that each pair who dislike one another ends up in different groups. Decide if this can be done.",
+      "ranks": {
+        "Samsung": 25
+      }
+    },
+    {
+      "slug": "product-of-array-except-self",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "topic": "Prefix sums",
+      "prompt": "For each index, compute the product of every other array entry in linear time without division.",
+      "ranks": {
+        "Meta": 27
+      }
+    },
+    {
       "slug": "product-of-the-last-k-numbers",
       "title": "Product of the Last K Numbers",
       "difficulty": "Medium",
@@ -875,6 +1333,16 @@
       "prompt": "Maintain a stream of integers and answer queries for the product of the most recent k entries, including streams containing zeros.",
       "ranks": {
         "Tekion": 13
+      }
+    },
+    {
+      "slug": "put-marbles-in-bags",
+      "title": "Put Marbles in Bags",
+      "difficulty": "Hard",
+      "topic": "Greedy",
+      "prompt": "Split the marbles into k consecutive bags. Each bag scores the sum of its two end weights. Find the difference between the highest and lowest total scores.",
+      "ranks": {
+        "IBM": 24
       }
     },
     {
@@ -898,6 +1366,16 @@
       }
     },
     {
+      "slug": "rearrange-array-to-maximize-prefix-score",
+      "title": "Rearrange Array to Maximize Prefix Score",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "prompt": "Reorder an integer array to maximize the number of its prefix sums that are strictly positive.",
+      "ranks": {
+        "J.P. Morgan": 24
+      }
+    },
+    {
       "slug": "remove-all-adjacent-duplicates-in-string-ii",
       "title": "Remove All Adjacent Duplicates in String II",
       "difficulty": "Medium",
@@ -916,7 +1394,28 @@
       "ranks": {
         "Google": 16,
         "Microsoft": 8,
-        "Meta": 12
+        "Meta": 12,
+        "Morgan Stanley": 29
+      }
+    },
+    {
+      "slug": "remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "topic": "Linked lists",
+      "prompt": "Remove the nth node counted from the end of a singly linked list, then return the resulting head.",
+      "ranks": {
+        "Morgan Stanley": 26
+      }
+    },
+    {
+      "slug": "reorganize-string",
+      "title": "Reorganize String",
+      "difficulty": "Medium",
+      "topic": "Heaps",
+      "prompt": "Reorder the letters so that no two neighbors are identical. Return an empty string if every possible arrangement has a repeat.",
+      "ranks": {
+        "Amazon": 23
       }
     },
     {
@@ -926,7 +1425,8 @@
       "topic": "Math",
       "prompt": "Reverse the decimal digits of a signed 32-bit integer. Return zero if the result would overflow that range.",
       "ranks": {
-        "Google": 11
+        "Google": 11,
+        "Meta": 22
       }
     },
     {
@@ -947,6 +1447,18 @@
       "prompt": "Reverse the node values at each odd depth of a perfect binary tree. Keep the tree structure intact.",
       "ranks": {
         "J.P. Morgan": 10
+      }
+    },
+    {
+      "slug": "roman-to-integer",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "prompt": "Read a Roman numeral and compute its integer value, accounting for smaller symbols that precede larger ones.",
+      "ranks": {
+        "Google": 27,
+        "Microsoft": 21,
+        "IBM": 23
       }
     },
     {
@@ -971,13 +1483,24 @@
       }
     },
     {
+      "slug": "search-a-2d-matrix",
+      "title": "Search a 2D Matrix",
+      "difficulty": "Medium",
+      "topic": "Binary search",
+      "prompt": "Search a matrix whose rows are sorted and whose next row starts above the previous row’s largest value. Use logarithmic time.",
+      "ranks": {
+        "Microsoft": 29
+      }
+    },
+    {
       "slug": "search-in-rotated-sorted-array",
       "title": "Search in Rotated Sorted Array",
       "difficulty": "Medium",
       "topic": "Binary search",
       "prompt": "Find a target in a rotated ascending array of distinct values in logarithmic time. Return its index or −1 if absent.",
       "ranks": {
-        "Oracle": 11
+        "Oracle": 11,
+        "Amazon": 21
       }
     },
     {
@@ -1039,7 +1562,8 @@
       "topic": "Arrays",
       "prompt": "Return every entry in a rectangular matrix in clockwise spiral order, starting at the top-left corner.",
       "ranks": {
-        "Oracle": 19
+        "Oracle": 19,
+        "Morgan Stanley": 23
       }
     },
     {
@@ -1049,7 +1573,28 @@
       "topic": "Binary search",
       "prompt": "Divide an array of nonnegative numbers into exactly k nonempty contiguous parts. Minimize the largest part sum.",
       "ranks": {
-        "Tekion": 5
+        "Tekion": 5,
+        "Google": 29
+      }
+    },
+    {
+      "slug": "sqrtx",
+      "title": "Sqrt(x)",
+      "difficulty": "Easy",
+      "topic": "Binary search",
+      "prompt": "Find the integer part of the square root of a nonnegative number without using a power or exponent function.",
+      "ranks": {
+        "Google": 28
+      }
+    },
+    {
+      "slug": "stamping-the-sequence",
+      "title": "Stamping The Sequence",
+      "difficulty": "Hard",
+      "topic": "Greedy",
+      "prompt": "Find a sequence of stamp placements that spells the target on a blank strip. Later stamps may overwrite earlier letters.",
+      "ranks": {
+        "Morgan Stanley": 22
       }
     },
     {
@@ -1069,7 +1614,8 @@
       "topic": "Sliding window",
       "prompt": "Count the contiguous segments of a positive-integer array whose product is strictly below k.",
       "ranks": {
-        "Tekion": 16
+        "Tekion": 16,
+        "Samsung": 28
       }
     },
     {
@@ -1081,7 +1627,21 @@
       "ranks": {
         "Amazon": 16,
         "Microsoft": 6,
-        "Meta": 9
+        "Meta": 9,
+        "Google": 22,
+        "IBM": 27,
+        "J.P. Morgan": 27
+      }
+    },
+    {
+      "slug": "subsets",
+      "title": "Subsets",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "prompt": "Generate every subset of a list of distinct numbers, including the empty set.",
+      "ranks": {
+        "Microsoft": 28,
+        "Meta": 26
       }
     },
     {
@@ -1102,6 +1662,16 @@
       "prompt": "Use sequential task completion logs to identify who performed the longest individual task. Break a tie with the smallest employee ID.",
       "ranks": {
         "Morgan Stanley": 8
+      }
+    },
+    {
+      "slug": "time-based-key-value-store",
+      "title": "Time Based Key-Value Store",
+      "difficulty": "Medium",
+      "topic": "Data structure design",
+      "prompt": "Store timestamped versions of a key’s value. For a lookup, return its newest version at or before the requested time.",
+      "ranks": {
+        "Oracle": 29
       }
     },
     {
@@ -1144,7 +1714,19 @@
         "Tekion": 6,
         "Oracle": 2,
         "J.P. Morgan": 3,
-        "Morgan Stanley": 3
+        "Morgan Stanley": 3,
+        "Samsung": 23,
+        "IBM": 25
+      }
+    },
+    {
+      "slug": "two-sum-iv-input-is-a-bst",
+      "title": "Two Sum IV - Input is a BST",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "prompt": "Determine whether two different nodes in a binary search tree have values that sum to the target.",
+      "ranks": {
+        "Samsung": 21
       }
     },
     {
@@ -1154,7 +1736,11 @@
       "topic": "Hash tables",
       "prompt": "Decide whether two strings contain exactly the same characters with the same multiplicities.",
       "ranks": {
-        "IBM": 9
+        "IBM": 9,
+        "Google": 21,
+        "Microsoft": 27,
+        "Meta": 21,
+        "Oracle": 27
       }
     },
     {
@@ -1178,7 +1764,8 @@
         "Microsoft": 9,
         "Meta": 5,
         "IBM": 2,
-        "Oracle": 9
+        "Oracle": 9,
+        "Amazon": 28
       }
     },
     {
