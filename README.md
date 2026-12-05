@@ -155,7 +155,7 @@ Search, filtering, pagination, LinkedIn links and copying links generate no extr
 
 The sender removes search/filter/return parameters and URL fragments from analytics URLs, preserving only standard UTM campaign parameters. Referrer query strings are removed. Normal navigation remains unchanged. Tracking is asynchronous, queues at most 50 early actions in memory, and does not interrupt the site if blocked. There is no session replay, custom visitor identity or free-form search-text collection.
 
-In Umami Cloud, open Go Careers. Under **Pages**, compare `/dsa/` with `/dsa/amazon/`, `/dsa/google/`, `/dsa/microsoft/` and `/dsa/meta/` for visits to each list. Under **Events**, select a DSA event and open **Properties → problem_id** to see which problems readers opened or marked solved. The same Events view shows `apply_click` and `job_saved` for job listings. [Umami Cloud](https://cloud.umami.is/)
+In Umami Cloud, open Go Careers. Under **Pages**, compare `/dsa/` with individual company pages such as `/dsa/samsung/` and `/dsa/jp-morgan/`. Under **Events**, select a DSA event and open **Properties → problem_id** to see which problems readers opened or marked solved. The same Events view shows `apply_click` and `job_saved` for job listings. [Umami Cloud](https://cloud.umami.is/)
 
 `tests/analytics-browser.mjs` exercises the real public tracker using a locally downloaded script supplied via `UMAMI_SCRIPT_PATH`. It intercepts every request (including collection and outbound destinations), checks the payloads and verifies preview, blocked-tracker and delayed-tracker behavior without sending test data to Umami. It uses the same `PLAYWRIGHT_MODULE` / `CHROMIUM_EXECUTABLE` environment variables as the main browser QA.
 

@@ -1,6 +1,7 @@
 // Run against the local preview with the same Playwright environment as tests/browser.mjs.
 import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
+import { practiceCompanies } from '../scripts/dsa.mjs';
 
 const {chromium} = await import(process.env.PLAYWRIGHT_MODULE ? pathToFileURL(process.env.PLAYWRIGHT_MODULE).href : 'playwright');
 const browser = await chromium.launch({executablePath: process.env.CHROMIUM_EXECUTABLE});
@@ -14,11 +15,11 @@ try {
   const nav = page.getByRole('navigation', {name:'Question lists'});
   const lookup = page.getByRole('searchbox', {name:'Search problems'});
   const problems = page.locator('.practice-table tbody tr:visible');
-  for (const name of ['Amazon','Google','Microsoft','Meta','Across companies']) {
+  for (const name of [...practiceCompanies, 'Across companies']) {
     await nav.getByRole('link', {name,exact:true}).click();
     assert.equal(await nav.locator('[aria-current=page]').innerText(), name);
     assert.equal(await problems.count(), 20);
-    assert.equal(await nav.locator('img').count(), 4);
+    assert.equal(await nav.locator('img').count(), practiceCompanies.length);
     assert.ok(await page.locator('.practice-logo').evaluateAll(logos => logos.every(logo => logo.complete && logo.naturalWidth > 0)));
   }
   await lookup.fill('two sum');

@@ -91,10 +91,10 @@ try {
   const practiceStart = events.length;
   await page.getByRole('link', {name:'DSA interview practice'}).click();
   await settle(page);
-  await page.getByRole('navigation', {name:'Question lists'}).getByRole('link', {name:'Google'}).click();
+  await page.getByRole('navigation', {name:'Question lists'}).getByRole('link', {name:'J.P. Morgan', exact:true}).click();
   await settle(page);
   assert.deepEqual(events.slice(practiceStart).map(({payload}) => [payload.url, payload.name]), [
-    ['/dsa/', undefined], ['/dsa/google/', undefined],
+    ['/dsa/', undefined], ['/dsa/jp-morgan/', undefined],
   ]);
   const actionStart = events.length;
   const query = page.getByRole('searchbox', {name:'Search problems'});
@@ -118,9 +118,9 @@ try {
   await settle(page);
   const actions = events.slice(actionStart).filter(({payload}) => payload.name);
   assert.deepEqual(actions.map(({payload}) => [payload.name, payload.data, payload.url]), [
-    ['dsa_brief_open', {problem_id:'two-sum'}, '/dsa/google/'],
-    ['dsa_marked_solved', {problem_id:'two-sum'}, '/dsa/google/'],
-    ['dsa_leetcode_click', {problem_id:'two-sum'}, '/dsa/google/'],
+    ['dsa_brief_open', {problem_id:'two-sum'}, '/dsa/jp-morgan/'],
+    ['dsa_marked_solved', {problem_id:'two-sum'}, '/dsa/jp-morgan/'],
+    ['dsa_leetcode_click', {problem_id:'two-sum'}, '/dsa/jp-morgan/'],
   ]);
   assert.equal(events.slice(actionStart).filter(({payload}) => !payload.name).length, 1, 'Only the reload adds a pageview');
   assert.ok(!JSON.stringify(events).includes('private@example.com'));

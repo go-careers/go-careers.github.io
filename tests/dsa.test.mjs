@@ -1,9 +1,28 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { practiceCompanies, practicePage, topQuestions } from '../scripts/dsa.mjs';
+import { practiceCompanies, practicePage, practicePath, topQuestions } from '../scripts/dsa.mjs';
 
 const data = JSON.parse(await readFile(new URL('../data/dsa-questions.json', import.meta.url)));
+
+test('new company routes match their ranked source and time window', () => {
+  const cases = [
+    ['Samsung', 'samsung', 'Samsung/5.%20All.csv', 'longest-increasing-subsequence'],
+    ['Tekion', 'tekion', 'Tekion/5.%20All.csv', 'count-the-number-of-infection-sequences'],
+    ['IBM', 'ibm', 'IBM/3.%20Six%20Months.csv', 'pythagorean-distance-nodes-in-a-tree'],
+    ['Oracle', 'oracle', 'Oracle/5.%20All.csv', 'lru-cache'],
+    ['J.P. Morgan', 'jp-morgan', 'jpmorgan/all.csv', 'group-anagrams'],
+    ['Morgan Stanley', 'morgan-stanley', 'Morgan%20Stanley/5.%20All.csv', 'best-time-to-buy-and-sell-stock'],
+  ];
+  for (const [company, slug, source, first] of cases) {
+    assert.ok(practiceCompanies.includes(company));
+    assert.equal(practicePath(company), 'dsa/' + slug + '/');
+    const html = practicePage(data, company, '../../');
+    assert.ok(html.includes(source + '"'));
+    assert.ok(html.includes(company === 'IBM' ? 'six-month interview frequency' : 'all-time interview frequency'));
+    assert.equal(topQuestions(data.questions, company)[0].slug, first);
+  }
+});
 
 test('each company has 20 distinct ranked LeetCode questions with prompts', () => {
   assert.equal(new Set(data.questions.map(q => q.slug)).size, data.questions.length);

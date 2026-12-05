@@ -575,13 +575,14 @@ button:disabled { opacity: .45; cursor: default; }
 .practice-brief summary { min-height: 24px; width: fit-content; padding-block: 3px; font-size: 12px; cursor: pointer; }
 .practice-brief p { margin: 5px 0 9px; line-height: 1.5; color: #41464c; }
 .practice-warmup { margin: 8px 0; border-left: 2px solid #d79a39; padding-left: 10px; }
-.practice-mobile-companies { display: none; }
+.practice-companies, .practice-extra { font-size: 12px; }
 .practice-level { font-weight: 600; font-size: 12px; }
 .practice-table td > .practice-level { display: block; padding-top: 5px; }
 .practice-level[data-level="Easy"] { color: #137651; }
 .practice-level[data-level="Medium"] { color: #915800; }
 .practice-level[data-level="Hard"] { color: #ae3746; }
-.practice-marks { display: flex; width: max-content; padding-top: 2px; }
+.practice-marks { display: flex; align-items: center; width: max-content; padding-top: 2px; }
+.practice-extra { margin-left: 3px; color: var(--dsa-muted); }
 .practice-marks .practice-mark { width: 23px; height: 23px; border-radius: 50%; }
 .practice-marks .practice-mark + .practice-mark { margin-left: -2px; }
 .practice-marks .practice-logo { width: 15px; height: 15px; }
@@ -623,7 +624,6 @@ button:disabled { opacity: .45; cursor: default; }
   .practice-choice select { flex: 1; padding-left: 3px; }
   .practice-problems { padding: 12px 8px 0; }
   .practice-table .practice-company-column { display: none; }
-  .practice-mobile-companies { display: block; font-size: 12px; }
   .practice-table th, .practice-table td { padding-inline: 3px; }
   .practice-table :is(th, td).practice-status, .practice-status label { width: 28px; }
   .practice-question-link { font-size: 14px; align-content: center; min-height: 44px; }

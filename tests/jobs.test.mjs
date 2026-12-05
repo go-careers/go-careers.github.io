@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { columns, parseCSV, readJobs, activeJobs } from "../scripts/jobs.mjs";
 import { build as buildSite } from "../scripts/build.mjs";
 import { readIngestionTimes } from "../scripts/ingestion.mjs";
+import { practiceCompanies, practicePath } from "../scripts/dsa.mjs";
 
 const companyAudit = { companies: [{ company: 'Example', eligible: true, stage: 'Seed', ownership: { status: 'private', independent: true, checked_at: '2026-11-16', sources: ['https://example.com/about'] } }] };
 const build = options => buildSite({ companyAudit, ...options });
@@ -223,7 +224,7 @@ test("search destinations and breadcrumbs follow the live feed on project subpat
   assert.ok(home.includes(`href="${aiPath}"`));
   const sitemap = await readFile(join(output, "sitemap.xml"), "utf8");
   const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", "dsa/", "dsa/amazon/", "dsa/google/", "dsa/microsoft/", "dsa/meta/", "jobs/ml/", "jobs/remote/"].map(path => base + path)));
+  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", practicePath(), ...practiceCompanies.map(practicePath), "jobs/ml/", "jobs/remote/"].map(path => base + path)));
   assert.equal(paths.length, new Set(paths).size);
   const collection = await page(aiPath);
   assert.ok(collection.includes('href="../../jobs/ml/"'));

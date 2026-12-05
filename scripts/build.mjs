@@ -179,7 +179,7 @@ ${browseMenu}</main>` });
     const crumbs = [homeCrumb, {name: 'DSA practice', path: practicePath()}];
     if (company) crumbs.push({name: company, path});
     const content = shell({path, prefix, crumbs, type: 'CollectionPage', title: title + ' | Go Careers',
-      description: `Practice 20 ranked data structures and algorithms questions for ${company || 'Amazon, Google, Microsoft and Meta'} with short prompts, difficulty levels and direct LeetCode links.`,
+      description: `Practice 20 ranked data structures and algorithms questions ${company ? 'for ' + company : 'across ' + practiceCompanies.length + ' companies'} with short prompts, difficulty levels and direct LeetCode links.`,
       body: practicePage(practiceData, company, prefix)});
     await mkdir(join(output, path), {recursive: true});
     await writeFile(join(output, path, 'index.html'), content);
