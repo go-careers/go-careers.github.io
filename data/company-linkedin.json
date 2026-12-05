@@ -1778,6 +1778,36 @@
       "company_id": "10191458",
       "source_url": "https://www.linkedin.com/company/picnictechnologies/",
       "checked_at": "2026-12-02"
+    },
+    {
+      "company": "Richpanel",
+      "company_id": "13686962",
+      "source_url": "https://www.linkedin.com/company/richpanel",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "company": "SumUp",
+      "company_id": "2619512",
+      "source_url": "https://www.linkedin.com/company/sumup/",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "company": "WisdomAI",
+      "company_id": "99371315",
+      "source_url": "https://www.linkedin.com/company/wisdomai-inc/",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "company": "Wysa",
+      "company_id": "9374813",
+      "source_url": "https://www.linkedin.com/company/wysa-ai/",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "company": "Kodense",
+      "company_id": "145365350",
+      "source_url": "https://www.linkedin.com/company/kodense/",
+      "checked_at": "2026-12-05"
     }
   ]
 }

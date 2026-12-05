@@ -32,12 +32,12 @@
       "additional_sources": [
         "https://jumpcloud.com/company"
       ],
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-05",
       "note": "Independent cloud directory vendor backed by the participants in its Series F financing.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/jumpcloud",
           "https://jumpcloud.com/press/seriesfclose",
@@ -121,12 +121,12 @@
       "source_url": "https://www.sarvam.ai/announcing-series-b",
       "homepage": "https://www.sarvam.ai",
       "category": "Foundation models and enterprise AI",
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-05",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.barandbench.com/dealstreet/trilegal-tta-cyril-amarchand-mangaldas-act-on-sarvam-ai-300-million-series-b-fundraise",
           "https://www.sarvam.ai/announcing-series-b"
@@ -1235,12 +1235,12 @@
         "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents",
         "https://www.getdbt.com/blog/fivetran-and-dbt-are-one-company-now-here-s-what-that-means"
       ],
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-05",
       "note": "Fivetran and dbt Labs completed their merger in June 2026. Fivetran is the continuing private combined operating company, not an acquired subsidiary of a public employer. The old round is not represented as the latest combined-company financing.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/fivetran",
           "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents",
@@ -1829,12 +1829,12 @@
       "additional_sources": [
         "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group"
       ],
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-05",
       "note": "Company announced $200M growth equity in July 2024; no Series letter assigned to this unlabelled later financing.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-19",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/tekion",
           "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
@@ -3231,12 +3231,12 @@
       "additional_sources": [
         "https://www.sigmoid.com/"
       ],
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-05",
       "note": "Sequoia Capital India funded the independent data engineering and analytics business.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/sigmoid-analytics",
           "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/?rand=23331",
@@ -3300,12 +3300,12 @@
       "additional_sources": [
         "https://www.ycombinator.com/companies/firstwork"
       ],
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-03",
       "note": "Founder-led workforce software startup. The company announced its Series A for applied AI in workforce operations.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-12-03",
         "sources": [
           "https://www.linkedin.com/company/firstworkhr",
           "https://www.firstwork.com/post/firstwork-raises-15m-series-a-to-scale-applied-ai-for-frontline-workforce-operations",
@@ -3761,12 +3761,12 @@
       "additional_sources": [
         "https://www.intangles.ai/news/intangles-raises-10-million-in-series-a-funding/"
       ],
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-05",
       "note": "Avataar led a $30 million Series B in the independent fleet analytics startup after its Baring-backed Series A.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/intangles-lab-pvt-ltd",
           "https://www.intangles.ai/news/predictive-ai-firm-intangles-grabs-30m-funding-led-by-avataar-venture-partners/",
@@ -4076,19 +4076,22 @@
     },
     {
       "company": "Abacus Insights",
-      "stage": "Series B",
+      "stage": "Series D",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://abacusinsights.com/abacus-insights-raises-35-million-in-series-b-financing-to-help-health-plans-liberate-data-enabling-consumers-to-make-better-health-choices-and-their-providers-to-offer-more-informed-recommendations/",
+      "source_url": "https://pitchbook.com/profiles/company/226198-54",
       "additional_sources": [
-        "https://www.linkedin.com/company/abacusinsights"
+        "https://www.linkedin.com/company/abacusinsights",
+        "https://abacusinsights.com/abacus-insights-raises-35-million-in-series-b-financing-to-help-health-plans-liberate-data-enabling-consumers-to-make-better-health-choices-and-their-providers-to-offer-more-informed-recommendations/",
+        "https://app.dealroom.co/companies/abacus_insights",
+        "https://abacusinsights.com/abacus-insights-and-coverself-partner-to-strengthen-payment-integrity/"
       ],
-      "checked_at": "2026-11-23",
-      "note": "The healthcare data company announced its Series B and continues to recruit under its own company name.",
+      "checked_at": "2026-12-05",
+      "note": "PitchBook and Dealroom both identify Series D financing after the issuer-announced Series B. Their dates and amounts differ. The round date is left unspecified.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-05",
         "sources": [
           "https://www.linkedin.com/company/abacusinsights",
           "https://abacusinsights.com/abacus-insights-raises-35-million-in-series-b-financing-to-help-health-plans-liberate-data-enabling-consumers-to-make-better-health-choices-and-their-providers-to-offer-more-informed-recommendations/",
@@ -4750,9 +4753,9 @@
           "https://www.linkedin.com/company/backbase"
         ],
         "note": "Motive Partners describes a €120 million growth-equity investment and Backbase’s continued independence. It does not assign a series label.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-03"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-03"
     },
     {
       "company": "Commenda",
@@ -5083,9 +5086,9 @@
           "https://www.linkedin.com/company/schpot"
         ],
         "note": "The founder-led Bengaluru marketplace operates through Schpot Technologies Private Limited. No named external round was identified.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-05"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-05"
     },
     {
       "company": "Techjays",
@@ -5399,9 +5402,9 @@
           "https://www.linkedin.com/company/montycloud"
         ],
         "note": "MontyCloud announced its Series B to expand its autonomous cloud operations platform. S3 Ventures separately identifies it as a portfolio company.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-05"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-05"
     },
     {
       "company": "ProArch",
@@ -5621,6 +5624,90 @@
         "checked_at": "2026-12-01"
       },
       "checked_at": "2026-12-01"
+    },
+    {
+      "company": "Richpanel",
+      "stage": "Seed",
+      "eligible": true,
+      "source_url": "https://wellfound.com/jobs/5154559-full-stack-developer-intern",
+      "homepage": "https://www.richpanel.com/",
+      "category": "Customer support software",
+      "checked_at": "2026-12-03",
+      "note": "The employer profile on the vacancy lists a September 2020 seed round. Richpanel’s careers page identifies Sequoia as a backer.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-03",
+        "sources": [
+          "https://www.linkedin.com/company/richpanel",
+          "https://www.richpanel.com/careers",
+          "https://wellfound.com/jobs/5154559-full-stack-developer-intern"
+        ],
+        "note": "Founder-led, privately held ecommerce software company backed by Sequoia."
+      }
+    },
+    {
+      "company": "WisdomAI",
+      "stage": "Series A",
+      "eligible": true,
+      "source_url": "https://www.wisdom.ai/blog/announcing-our-series-a-funding",
+      "homepage": "https://www.wisdom.ai/",
+      "category": "Enterprise analytics software",
+      "checked_at": "2026-12-05",
+      "note": "The employer reports a $50 million Series A led by Kleiner Perkins and identifies itself as a private B2B software company.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.linkedin.com/company/wisdomai-inc/",
+          "https://www.wisdom.ai/blog/announcing-our-series-a-funding",
+          "https://www.wisdom.ai/",
+          "https://www.wisdom.ai/llm-info"
+        ],
+        "checked_at": "2026-12-05",
+        "note": "The employer reports a $50 million Series A led by Kleiner Perkins and identifies itself as a private B2B software company."
+      }
+    },
+    {
+      "company": "Wysa",
+      "stage": "Series B",
+      "eligible": true,
+      "source_url": "https://blogs.wysa.io/blog/wysa-news/wysa-secures-20m-to-address-global-mental-health-demand-with-ai-digital-therapeutics",
+      "homepage": "https://www.wysa.com/",
+      "category": "Digital mental health software",
+      "checked_at": "2026-12-05",
+      "note": "The company announced a $20 million Series B led by HealthQuad. Wysa describes the April Health collaboration on its own site.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.linkedin.com/company/wysa-ai/",
+          "https://blogs.wysa.io/blog/wysa-news/wysa-secures-20m-to-address-global-mental-health-demand-with-ai-digital-therapeutics",
+          "https://www.wysa.com/"
+        ],
+        "checked_at": "2026-12-05",
+        "note": "The company announced a $20 million Series B led by HealthQuad. Wysa describes the April Health collaboration on its own site."
+      }
+    },
+    {
+      "company": "Kodense",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://kodense.ai/",
+      "homepage": "https://kodense.ai/",
+      "category": "Enterprise AI software",
+      "checked_at": "2026-12-05",
+      "note": "The founder-led company identifies its operating entity as Kodense Private Limited. No named financing round was established.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "sources": [
+          "https://www.linkedin.com/company/kodense/",
+          "https://kodense.ai/"
+        ],
+        "checked_at": "2026-12-05",
+        "note": "The founder-led company identifies its operating entity as Kodense Private Limited. No named financing round was established."
+      }
     }
   ]
 }

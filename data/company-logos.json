@@ -2322,6 +2322,46 @@
       "url": "https://media.licdn.com/dms/image/v2/C4D0BAQHS7qmjAasAyw/company-logo_200_200/company-logo_200_200/0/1636644894680/picnictechnologies_logo?e=2147483647&v=beta&t=TDD3aeZw7C5GiIISzWo-esWIWj8-6n9F1POQPUH-Ks0",
       "checked_at": "2026-12-02",
       "source_sha256": "76c9171f91b8c8747a98b56f129b42aaa3e64886a8eb56343d6f93a9ccab8b7b"
+    },
+    {
+      "company": "Richpanel",
+      "file": "richpanel.png",
+      "page": "https://www.linkedin.com/company/richpanel",
+      "url": "https://media.licdn.com/dms/image/v2/D560BAQGCbHFvxGi92w/company-logo_200_200/B56aHah2HVIkAE-/0/1794667668184/richpanel_logo?e=2147483647&v=beta&t=nkuQfsOIzckG1Q-vQwnrSMDVn-WnDBYTIcqagCYGuDs",
+      "checked_at": "2026-12-03",
+      "source_sha256": "da0efa0497c7bc5c176a34939746d6750e4e3e36f1cb58a909ea471278f12974"
+    },
+    {
+      "company": "SumUp",
+      "file": "sumup.png",
+      "page": "https://www.linkedin.com/company/sumup/",
+      "url": "https://media.licdn.com/dms/image/v2/D560BAQHqwxdI_YvUMg/company-logo_200_200/B56Z6JNPm7I8AE-/0/1780418411178/sumup_logo?e=2147483647&v=beta&t=L7zcsiMtc9DX9PlSV-Jikvwf0PvvHTiF-QlUeAKotik",
+      "checked_at": "2026-12-03",
+      "source_sha256": "fdcfed6fbe3d6a47d07a862d2a890fff93440be1acf06ede666fc51f2147f7bd"
+    },
+    {
+      "company": "WisdomAI",
+      "file": "wisdomai.png",
+      "page": "https://www.linkedin.com/company/wisdomai-inc/",
+      "url": "https://media.licdn.com/dms/image/v2/D560BAQEHNV7jOMzP2w/company-logo_200_200/B56Z0wq.C8JMAM-/0/1774638064885/wisdomai_inc_logo?e=2147483647&v=beta&t=zPS6IoKA_lz9zN8KDxGzPZ766EGW-uHFLa7altmYk4o",
+      "checked_at": "2026-12-05",
+      "source_sha256": "91851b6e1294de162422022d6496b3bf65cf77eca24fe9e9c6048bc776ea6760"
+    },
+    {
+      "company": "Wysa",
+      "file": "wysa.png",
+      "page": "https://www.linkedin.com/company/wysa-ai/",
+      "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGfCltm12LWtA/company-logo_200_200/company-logo_200_200/0/1719849566502/wysa_ai_logo?e=2147483647&v=beta&t=RNo0gnRMpumNwE16EPgBqcA89Qy4qly02ta41lJUUS8",
+      "checked_at": "2026-12-05",
+      "source_sha256": "a5100e804bebc73ac801cdbb054d37ea79db5d41fe18980f5202ab997de955cc"
+    },
+    {
+      "company": "Kodense",
+      "file": "kodense.png",
+      "page": "https://www.linkedin.com/company/kodense/",
+      "url": "https://media.licdn.com/dms/image/v2/D560BAQHGSmEPxSC5nw/company-logo_200_200/B56aG6oxKWKkAE-/0/1794132611956/kodense_logo?e=2147483647&v=beta&t=Pm41wt9Sh9beKHa9_8djsVBNdr3eby996wd1usDtHyI",
+      "checked_at": "2026-12-05",
+      "source_sha256": "a64563dfea9a3fe6be4687dec1b4750f28199d220405efbcc19bcb2abb0b1adb"
     }
   ]
 }
