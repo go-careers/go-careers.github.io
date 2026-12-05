@@ -142,17 +142,20 @@ The sitemap is [go-careers.github.io/sitemap.xml](https://go-careers.github.io/s
 
 Production pages use the owner's Umami Cloud website `e6cb80e5-9b47-4a06-823e-7d76c5c0e762`, restricted to `go-careers.github.io`. Local/preview builds omit tracking. The website ID is public configuration, not a secret.
 
-The Hobby-plan configuration records only:
+The Hobby-plan configuration records the following activity.
 
 - **Pageviews**: one per document load, supporting visitors, traffic sources and popular job pages. Job detail views do not generate a duplicate custom event.
 - **`apply_click`**: one per Apply click, with no custom properties; its page URL identifies the job. This measures an outbound click, not a completed application.
 - **`job_saved`**: one per save action, with only `job_id` to distinguish jobs saved from the board. Unsave actions are not recorded. This counts actions, not a synchronized database of saved jobs.
+- **`dsa_brief_open`** records the first time a reader expands a particular problem brief during a page visit.
+- **`dsa_leetcode_click`** records an outbound click on a problem title, including opening it in a new tab with the middle mouse button.
+- **`dsa_marked_solved`** records a reader checking the Solved box. Readers can mark a problem again after clearing it. Restoring progress from this browser is silent.
 
-Search, filtering, pagination, LinkedIn links and copying links generate no extra events. Automatic history-based pageviews, performance tracking and error tracking are not enabled. Umami counts pageviews, custom events and stored event properties toward usage, so the extra properties are deliberately limited to one on saves. See [current Umami pricing](https://umami.is/pricing).
+Search, filtering, pagination, LinkedIn links and copying links generate no extra events. Automatic history-based pageviews, performance tracking and error tracking are not enabled. Each DSA event carries one property, `problem_id`, the LeetCode slug (for example, `two-sum`). The event URL identifies the combined list or the company. Umami counts pageviews, custom events and stored event properties toward usage. [Umami pricing](https://umami.is/pricing)
 
 The sender removes search/filter/return parameters and URL fragments from analytics URLs, preserving only standard UTM campaign parameters. Referrer query strings are removed. Normal navigation remains unchanged. Tracking is asynchronous, queues at most 50 early actions in memory, and does not interrupt the site if blocked. There is no session replay, custom visitor identity or free-form search-text collection.
 
-In [Umami Cloud](https://cloud.umami.is/), open this website to see Visitors, Views, Referrers and Pages. Under Events, use `apply_click` and `job_saved`; the latter's `job_id` property distinguishes saved roles. Traffic starts after installation; historical visits cannot be reconstructed.
+In Umami Cloud, open Go Careers. Under **Pages**, compare `/dsa/` with `/dsa/amazon/`, `/dsa/google/`, `/dsa/microsoft/` and `/dsa/meta/` for visits to each list. Under **Events**, select a DSA event and open **Properties → problem_id** to see which problems readers opened or marked solved. The same Events view shows `apply_click` and `job_saved` for job listings. [Umami Cloud](https://cloud.umami.is/)
 
 `tests/analytics-browser.mjs` exercises the real public tracker using a locally downloaded script supplied via `UMAMI_SCRIPT_PATH`. It intercepts every request (including collection and outbound destinations), checks the payloads and verifies preview, blocked-tracker and delayed-tracker behavior without sending test data to Umami. It uses the same `PLAYWRIGHT_MODULE` / `CHROMIUM_EXECUTABLE` environment variables as the main browser QA.
 

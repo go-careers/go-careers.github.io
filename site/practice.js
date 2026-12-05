@@ -47,15 +47,30 @@
     }
     updateProgress();
   }
-  for (const {checkbox, key} of entries) checkbox.addEventListener('change', () => {
-    if (canStore) {
-      try {
-        if (checkbox.checked) localStorage.setItem(key, '1');
-        else localStorage.removeItem(key);
-      } catch { storageUnavailable(); }
-    }
-    updateProgress();
-  });
+  for (const {row, checkbox, key} of entries) {
+    const track = name => window.goCareersAnalytics?.track(name, {problem_id: row.dataset.problem});
+    const link = row.querySelector('.practice-question-link');
+    link.addEventListener('click', () => track('dsa_leetcode_click'));
+    link.addEventListener('auxclick', event => {
+      if (event.button === 1) track('dsa_leetcode_click');
+    });
+    const brief = row.querySelector('.practice-brief');
+    brief.addEventListener('toggle', function onOpen() {
+      if (!brief.open) return;
+      brief.removeEventListener('toggle', onOpen);
+      track('dsa_brief_open');
+    });
+    checkbox.addEventListener('change', () => {
+      if (canStore) {
+        try {
+          if (checkbox.checked) localStorage.setItem(key, '1');
+          else localStorage.removeItem(key);
+        } catch { storageUnavailable(); }
+      }
+      updateProgress();
+      if (checkbox.checked) track('dsa_marked_solved');
+    });
+  }
   form.addEventListener('submit', event => event.preventDefault());
   query.addEventListener('input', filter);
   difficulty.addEventListener('change', filter);

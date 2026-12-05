@@ -87,6 +87,54 @@ try {
   await settle(page);
   assert.equal(events.length,4);
   assert.ok(!JSON.stringify(events).includes('private@example.com'));
+
+  const practiceStart = events.length;
+  await page.getByRole('link', {name:'DSA interview practice'}).click();
+  await settle(page);
+  await page.getByRole('navigation', {name:'Question lists'}).getByRole('link', {name:'Google'}).click();
+  await settle(page);
+  assert.deepEqual(events.slice(practiceStart).map(({payload}) => [payload.url, payload.name]), [
+    ['/dsa/', undefined], ['/dsa/google/', undefined],
+  ]);
+  const actionStart = events.length;
+  const query = page.getByRole('searchbox', {name:'Search problems'});
+  await query.fill('private@example.com');
+  await query.fill('two sum');
+  await page.getByLabel('Filter by difficulty').selectOption('Easy');
+  const problem = page.locator('[data-problem="two-sum"]');
+  const brief = problem.locator('.practice-brief > summary');
+  await brief.focus();
+  await page.keyboard.press('Enter');
+  await settle(page);
+  await brief.click(); await brief.click();
+  await problem.getByText('Reveal the indices').click();
+  await problem.getByRole('checkbox').check();
+  await page.reload();
+  assert.ok(await problem.getByRole('checkbox').isChecked());
+  await problem.getByRole('checkbox').uncheck();
+  const problemLink = problem.getByRole('link', {name:'Two Sum on LeetCode'});
+  await problemLink.focus(); await page.keyboard.press('Enter');
+  await page.waitForURL('https://leetcode.com/problems/two-sum/');
+  await settle(page);
+  const actions = events.slice(actionStart).filter(({payload}) => payload.name);
+  assert.deepEqual(actions.map(({payload}) => [payload.name, payload.data, payload.url]), [
+    ['dsa_brief_open', {problem_id:'two-sum'}, '/dsa/google/'],
+    ['dsa_marked_solved', {problem_id:'two-sum'}, '/dsa/google/'],
+    ['dsa_leetcode_click', {problem_id:'two-sum'}, '/dsa/google/'],
+  ]);
+  assert.equal(events.slice(actionStart).filter(({payload}) => !payload.name).length, 1, 'Only the reload adds a pageview');
+  assert.ok(!JSON.stringify(events).includes('private@example.com'));
+
+  await page.goto(base + '/dsa/');
+  await settle(page);
+  const middleStart = events.length;
+  const newTab = context.waitForEvent('page');
+  await problemLink.click({button:'middle'});
+  await (await newTab).close();
+  await settle(page);
+  assert.deepEqual(events.slice(middleStart).map(({payload}) => [payload.name, payload.data, payload.url]), [
+    ['dsa_leetcode_click', {problem_id:'two-sum'}, '/dsa/'],
+  ]);
   await context.close();
 
   const initialCount = events.length;
@@ -101,6 +149,10 @@ try {
   await blockedPage.locator('#location').selectOption(sampleLocation.id);
   assert.equal(await blockedPage.locator('.job-card:visible').count(),Math.min(20,sampleLocation.count));
   await blockedPage.locator('.job-card:visible [data-save-id]').first().click();
+  await blockedPage.goto(base + '/dsa/meta/');
+  await blockedPage.getByRole('checkbox', {name:'Mark Two Sum as solved'}).check();
+  await blockedPage.getByRole('link', {name:'Two Sum on LeetCode'}).click();
+  await blockedPage.waitForURL('https://leetcode.com/problems/two-sum/');
   await settle(blockedPage); assert.equal(events.length,initialCount);
   await blocked.close();
 
@@ -108,11 +160,16 @@ try {
   const delayedPage = await delayed.newPage(); await delayedPage.goto(base,{waitUntil:'commit'});
   await delayedPage.locator('#search-form:visible').waitFor();
   await delayedPage.locator('.job-card:visible [data-save-id]').first().click();
+  const earlyPractice = await delayed.newPage();
+  await earlyPractice.goto(base + '/dsa/amazon/', {waitUntil:'commit'});
+  await earlyPractice.getByRole('checkbox', {name:'Mark Two Sum as solved'}).check();
   assert.equal(events.length,initialCount,'The app works while the tracker is still loading');
-  releaseTracker(); await delayedPage.waitForLoadState('load'); await settle(delayedPage);
-  assert.equal(events.length,initialCount+2,'Delayed load sends one pageview and one queued save');
+  releaseTracker(); await Promise.all([delayedPage.waitForLoadState('load'), earlyPractice.waitForLoadState('load')]);
+  await settle(delayedPage);
+  assert.equal(events.length,initialCount+4,'Each delayed tracker sends its pageview and queued action');
+  assert.equal(events.filter(({payload}) => payload.name === 'dsa_marked_solved' && payload.url === '/dsa/amazon/').length, 1);
   assert.deepEqual(errors,[]);
-  console.log('Analytics QA passed: real tracker payloads, only pageviews/apply/save, no filter spam, safe URLs, preview exclusion, blocked and delayed tracker behavior. No requests reached Umami.');
+  console.log('Analytics QA passed for job and DSA events, safe URLs, silent filters, previews, and blocked and delayed trackers. No requests reached Umami.');
 } finally {
   releaseTracker();
   await browser.close();
