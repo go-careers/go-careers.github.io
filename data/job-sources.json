@@ -19102,6 +19102,114 @@
       "expiry_date": "2027-04-30",
       "source_location": "Bengaluru",
       "id": "kodense-kdn-fde-ai-01"
+    },
+    {
+      "company": "JumpCloud",
+      "title": "Staff Software Engineer, Identity & AI Platform- India",
+      "source_job_id": "b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+      "source_url": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+      "application_url": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2/apply",
+      "source_api": "https://api.lever.co/v0/postings/jumpcloud?mode=json",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-02",
+      "posted_date": "2026-12-02",
+      "source_kind": "lever",
+      "checked_at": "2026-12-06T12:01:59.497231+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "04361746d3f1614e00a1360a11834691215eca5247072c5339f3093c5b71f7b4",
+      "source_location": "Bangalore, India - Remote",
+      "id": "jumpcloud-b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2"
+    },
+    {
+      "company": "LH2 AI Labs",
+      "title": "Founding Member of Technical Staff - RL Environment (Coding)",
+      "source_job_id": "5143211",
+      "source_url": "https://wellfound.com/jobs/5143211-founding-member-of-technical-staff-rl-environment-coding",
+      "application_url": "https://wellfound.com/jobs/5143211-founding-member-of-technical-staff-rl-environment-coding",
+      "source_api": "https://in.linkedin.com/jobs/view/founding-member-of-technical-staff-rl-environment-coding-at-lh2-ai-labs-4494703359",
+      "source_publication_field": "LinkedIn JobPosting.datePosted",
+      "source_published_at": "2026-11-24T17:44:35.000Z",
+      "posted_date": "2026-11-24",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-06T12:08:25.044457+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "4c24a174aeba467a78f0461d5e41bbaac0cbee87eb29c6cb7cc7caec5202f8a1",
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 1500000.0,
+          "maxValue": 3000000.0
+        }
+      },
+      "wellfound_published_at": "2026-11-27T07:22:14Z",
+      "publication_note": "The employer also advertised this vacancy on LinkedIn on November 24. The later Wellfound listing supplies the active application and base salary.",
+      "id": "lh2-ai-labs-5143211"
+    },
+    {
+      "company": "LH2 AI Labs",
+      "title": "Founding Member of Technical Staff - RL Environment & Infrastructure",
+      "source_job_id": "5143219",
+      "source_url": "https://wellfound.com/jobs/5143219-founding-member-of-technical-staff-rl-environment-infrastructure",
+      "application_url": "https://wellfound.com/jobs/5143219-founding-member-of-technical-staff-rl-environment-infrastructure",
+      "source_api": "https://in.linkedin.com/jobs/view/founding-member-of-technical-staff-rl-environment-infrastructure-at-lh2-ai-labs-4494340429",
+      "source_publication_field": "LinkedIn JobPosting.datePosted",
+      "source_published_at": "2026-11-24T17:07:41.000Z",
+      "posted_date": "2026-11-24",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-06T12:08:24.911369+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "dabe7ca565dbc53dc3e6a67885c45939a043a57cb44fe913c0bc679232d7e389",
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 5000000.0,
+          "maxValue": 7000000.0
+        }
+      },
+      "wellfound_published_at": "2026-11-27T07:56:10Z",
+      "publication_note": "The employer also advertised this vacancy on LinkedIn on November 24. The later Wellfound listing supplies the active application and base salary.",
+      "id": "lh2-ai-labs-5143219"
+    },
+    {
+      "company": "LH2 AI Labs",
+      "title": "Founding Member of Technical Staff - RL Tasks & Benchmarks",
+      "source_job_id": "5143218",
+      "source_url": "https://wellfound.com/jobs/5143218-founding-member-of-technical-staff-rl-tasks-benchmarks",
+      "application_url": "https://wellfound.com/jobs/5143218-founding-member-of-technical-staff-rl-tasks-benchmarks",
+      "source_api": "https://in.linkedin.com/jobs/view/founding-member-of-technical-staff-rl-tasks-benchmarks-at-lh2-ai-labs-4494700311",
+      "source_publication_field": "LinkedIn JobPosting.datePosted",
+      "source_published_at": "2026-11-24T17:19:02.000Z",
+      "posted_date": "2026-11-24",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-06T12:08:24.857441+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "081eec15a6b2ce919bc1b1c7f03e61ee19a7a0b020400d9de127f8c739179104",
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 5000000.0,
+          "maxValue": 7000000.0
+        }
+      },
+      "wellfound_published_at": "2026-11-27T07:47:49Z",
+      "publication_note": "The employer also advertised this vacancy on LinkedIn on November 24. The later Wellfound listing supplies the active application and base salary.",
+      "id": "lh2-ai-labs-5143218"
     }
   ],
   "checked_at": "2026-11-23",

@@ -2362,6 +2362,22 @@
       "url": "https://media.licdn.com/dms/image/v2/D560BAQHGSmEPxSC5nw/company-logo_200_200/B56aG6oxKWKkAE-/0/1794132611956/kodense_logo?e=2147483647&v=beta&t=Pm41wt9Sh9beKHa9_8djsVBNdr3eby996wd1usDtHyI",
       "checked_at": "2026-12-05",
       "source_sha256": "a64563dfea9a3fe6be4687dec1b4750f28199d220405efbcc19bcb2abb0b1adb"
+    },
+    {
+      "company": "LH2 AI Labs",
+      "file": "lh2-ai-labs.png",
+      "page": "https://www.linkedin.com/company/lh2-ai-labs",
+      "url": "https://media.licdn.com/dms/image/v2/D4D0BAQHQemwF880mmw/company-logo_200_200/B4DZ8c0AtbJQAE-/0/1782894824647/lh2_ai_labs_logo?e=2147483647&v=beta&t=_LYB5AWakv92Bm1-ei_DFjb1p9lQVgAyp87UeKdAX98",
+      "checked_at": "2026-12-06",
+      "source_sha256": "8dd2b4e7a30a0bed7ac9803a5093d8326318cbe105659dda2b08a18341184a75"
+    },
+    {
+      "company": "HUD",
+      "file": "hud.png",
+      "page": "https://www.linkedin.com/company/hud-evals",
+      "url": "https://media.licdn.com/dms/image/v2/D4D0BAQHwt-S4_s5CxQ/company-logo_200_200/B4DZbVGVHqGwAI-/0/1747331928903/hud_ai_logo?e=2147483647&v=beta&t=IrMtRrJ9xuvjVH0v0RB4s9b9nBEDGJ4z6fU7rKB8Sfk",
+      "checked_at": "2026-12-06",
+      "source_sha256": "8abfce4f77747cb8c0a8c78720ea754d5804b2c1245923778606d562064560e1"
     }
   ]
 }

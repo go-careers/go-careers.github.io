@@ -32,12 +32,12 @@
       "additional_sources": [
         "https://jumpcloud.com/company"
       ],
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-06",
       "note": "Independent cloud directory vendor backed by the participants in its Series F financing.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-12-06",
         "sources": [
           "https://www.linkedin.com/company/jumpcloud",
           "https://jumpcloud.com/press/seriesfclose",
@@ -5707,6 +5707,28 @@
         ],
         "checked_at": "2026-12-05",
         "note": "The founder-led company identifies its operating entity as Kodense Private Limited. No named financing round was established."
+      }
+    },
+    {
+      "company": "LH2 AI Labs",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.lh2.ai/about",
+      "homepage": "https://www.lh2.ai/",
+      "category": "AI training and evaluation infrastructure",
+      "checked_at": "2026-12-06",
+      "note": "The company identifies its founders and describes its training data and evaluation products. No named financing round was established.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/lh2-ai-labs",
+          "https://www.lh2.ai/about",
+          "https://www.linkedin.com/company/lh2-holdings",
+          "https://www.thecompanycheck.com/company/lh2-ai-labs-private-limited/U62099KA2026FTC226311"
+        ],
+        "note": "The employer and the founders’ US holding company identify themselves as privately held. The Indian operating entity is registered as a private company. The product and hiring pages describe a business built by its founders."
       }
     }
   ]

@@ -1808,6 +1808,18 @@
       "company_id": "145365350",
       "source_url": "https://www.linkedin.com/company/kodense/",
       "checked_at": "2026-12-05"
+    },
+    {
+      "company": "LH2 AI Labs",
+      "company_id": "122874025",
+      "source_url": "https://www.linkedin.com/company/lh2-ai-labs",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "company": "HUD",
+      "company_id": "105951974",
+      "source_url": "https://www.linkedin.com/company/hud-evals",
+      "checked_at": "2026-12-06"
     }
   ]
 }

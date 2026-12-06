@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **6 December 2026 refresh** added **five openings across three companies**. Four are in India, ranging from a coding role that counts internship experience to a staff backend role. HUD offers relocation and visa support for selected simulation engineers moving to Singapore. After 17 India listings aged out, the boards have 357 active India roles and 42 active relocation roles. [Refresh audit](data/job-runs/2026-12-06T11-58-33Z.json)
+
 The **5 December 2026 refresh** added **18 openings across 14 companies**. Fifteen are in India, including an engineering internship and a junior AI engineering role in Bengaluru. Three offer relocation to Berlin, London or Tokyo. The active boards have 370 India roles and 42 relocation roles. [Refresh audit](data/job-runs/2026-12-05T07-42-49Z.json)
 
 The **3 December 2026 refresh** added **9 openings across 6 companies**. Six are in India, including a three-month engineering internship in Bengaluru. Three offer relocation to London, Cologne or Tokyo. The boards have 403 active India roles and 48 active relocation roles. [Refresh audit](data/job-runs/2026-12-02T19-45-10Z.json)
