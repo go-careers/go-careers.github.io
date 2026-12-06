@@ -1,0 +1,3238 @@
+{
+  "status": "complete",
+  "run_date": "2026-12-06",
+  "started_at": "2026-12-06T12:36:42.512405+00:00",
+  "target": 50,
+  "additional_requested": 10,
+  "previous_run": "data/job-runs/2026-12-06T11-58-33Z.json",
+  "search_window": {
+    "initial_start": "2026-12-06T12:17:34.641971+00:00",
+    "expanded_start": "2026-11-06",
+    "end": "2026-12-06",
+    "publication_cutoff_at_ingestion": "2026-11-07"
+  },
+  "retention": {
+    "initial": {
+      "run_date": "2026-12-06",
+      "cutoff": "2026-11-06",
+      "before": 357,
+      "remaining": 357,
+      "removed": [],
+      "dry_run": false
+    },
+    "at_ingestion": {
+      "run_date": "2026-12-07",
+      "cutoff": "2026-11-07",
+      "before": 357,
+      "remaining": 330,
+      "removed": [
+        {
+          "id": "skanai-94710",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cyberhaven-edbe73bf-8eb4-4f1b-b9d5-e13353038de5",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "fivetran-8046982003",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "edmo-5008559",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "edmo-5008558",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "octavolab-5008587",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "octavolab-5008560",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "tide-8197482003",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "tide-8197416003",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "project44-8345245",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cohesity-r02376",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "fortanix-99549ef3c5",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "octavolab-5008585",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "techjays-6aed8269f54efca4d345f287",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "jash-data-sciences-4995481",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-56a6206ab1",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-db79068e4f",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-ca3e5012bd",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-0b72d09a1b",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-bc4c2f066b",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-3dc4e89b57",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-3a307c4453",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-b0d43ea6b2",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-2ed1002b68",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "proximity-works-6db08e6d71",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "techjays-6aed9089f54efca4d3c126e9",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "phenom-p-104838",
+          "reason": "older-than-one-month"
+        }
+      ],
+      "dry_run": false,
+      "archive": "data/job-archive/2026-12-06T19-03-47.452Z-063cb77e.json"
+    },
+    "final": {
+      "run_date": "2026-12-07",
+      "cutoff": "2026-11-07",
+      "before": 339,
+      "remaining": 339,
+      "removed": [],
+      "dry_run": false
+    }
+  },
+  "added_ids": [
+    "elip-ai-124308",
+    "lab0-125711",
+    "lab0-125712",
+    "cityfurnish-126107",
+    "storylane-124787",
+    "getcrux-124325",
+    "parspec-33854703-7d89-4bf1-9a08-9555f22cd21b",
+    "parspec-55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+    "apexx-global-9558a99b-7d97-497a-aad9-cfae03540866"
+  ],
+  "relocation_additions": [
+    {
+      "company": "Doctolib",
+      "title": "Engineering Manager, Data Transformation",
+      "source_job_id": "1843d845-2ad5-4dec-b455-3eebf105eccb",
+      "source_url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
+      "application_url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-03T12:25:59.589+00:00",
+      "posted_date": "2026-12-03",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.631262+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "7f6b8b9fb4ba63cac0875ff120f505735f92646f1a558da951f5abb32fafb114",
+      "source_location": "Paris",
+      "source_title": "Engineering Manager – Data Transformation (x/f/m)",
+      "id": "doctolib-1843d845",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/doctolib",
+        "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
+        "https://careers.doctolib.com/tech-doctolib/getting-hired/"
+      ],
+      "relocation_support": "Doctolib offers relocation support for an international move to Paris. The recruiter can confirm which moving costs or services are included.",
+      "visa_support": "Doctolib sponsors visas for specific roles. Ask the recruiter whether this opening qualifies for sponsorship.",
+      "source_experience": "Engineering management and data platform experience. No minimum years specified."
+    },
+    {
+      "company": "Doctolib",
+      "title": "Staff Data Engineer",
+      "source_job_id": "6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+      "source_url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+      "application_url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-28T16:08:37.079+00:00",
+      "posted_date": "2026-11-28",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.727546+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "b15f9c9c86c7f06c1e226c3993bc731448c56caf3781e41db258ec11da889d63",
+      "source_location": "Paris",
+      "source_title": "Staff Data Engineer (x/f/m)",
+      "id": "doctolib-6b1f13a0",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/doctolib",
+        "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+        "https://careers.doctolib.com/tech-doctolib/getting-hired/"
+      ],
+      "relocation_support": "Doctolib offers relocation support for an international move to Paris. The recruiter can confirm which moving costs or services are included.",
+      "visa_support": "Doctolib sponsors visas for specific roles. Ask the recruiter whether this opening qualifies for sponsorship.",
+      "source_experience": "Typically 5+ years building and running production data systems at scale."
+    },
+    {
+      "company": "Doctolib",
+      "title": "Principal AI Engineer",
+      "source_job_id": "91210409-2aaa-4eec-9f14-c32b18fbc10c",
+      "source_url": "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c",
+      "application_url": "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-20T14:25:18.709+00:00",
+      "posted_date": "2026-11-20",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.678628+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "a1578ccf5c290293f649ca3140f78d6353bc1a2ad83c8cf0101047d19e3547b0",
+      "source_location": "Berlin",
+      "source_title": "Principal AI Engineer (x/f/m)",
+      "id": "doctolib-91210409",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/doctolib",
+        "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c",
+        "https://careers.doctolib.com/tech-doctolib/getting-hired/"
+      ],
+      "relocation_support": "Doctolib offers relocation support for an international move to Berlin. The recruiter can confirm which moving costs or services are included.",
+      "visa_support": "Doctolib sponsors visas for specific roles. Ask the recruiter whether this opening qualifies for sponsorship.",
+      "source_experience": "10+ years in software engineering, including at least 5 years building AI products."
+    },
+    {
+      "company": "Doctolib",
+      "title": "Engineering Manager, Design System",
+      "source_job_id": "8cee0da5-9b1a-464f-8065-b3e5f39016cd",
+      "source_url": "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd",
+      "application_url": "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-10T17:30:50.532+00:00",
+      "posted_date": "2026-11-10",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.746850+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "1b384fcc5c7f81a3071f283dabcc14856cc20c635eadde758869330dcd66a8f4",
+      "source_location": "Berlin",
+      "source_title": "Engineering Manager - Design System (x/f/m)",
+      "id": "doctolib-8cee0da5",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/doctolib",
+        "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd",
+        "https://careers.doctolib.com/tech-doctolib/getting-hired/"
+      ],
+      "relocation_support": "Doctolib offers relocation support for an international move to Berlin. The recruiter can confirm which moving costs or services are included.",
+      "visa_support": "Doctolib sponsors visas for specific roles. Ask the recruiter whether this opening qualifies for sponsorship.",
+      "source_experience": "8+ years in software engineering, including 2–3+ years in management."
+    },
+    {
+      "company": "Preply",
+      "title": "Senior II Forward Deployed Engineer",
+      "source_job_id": "377cd523-2b23-43d2-80fc-1f495235c746",
+      "source_url": "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746",
+      "application_url": "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/preply?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-03T11:43:15.548+00:00",
+      "posted_date": "2026-12-03",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.163901+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "a565f160eb2d95ef41c431269fd3b8972352aebb31973861c998c044e2a016a2",
+      "source_location": "Barcelona",
+      "source_title": "Senior II Forward Deployed Engineer",
+      "id": "preply-377cd523",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/preply/",
+        "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746",
+        "https://preply.com/en/blog/b2b-employee-relocation/"
+      ],
+      "relocation_support": "Preply offers a relocation package to hires moving to its Barcelona hub. The listing does not specify an allowance.",
+      "visa_support": "Confirm Spanish work permit sponsorship with the recruiter. The vacancy specifies a moving package but gives no visa terms.",
+      "source_experience": "9+ years of production software engineering experience, with strong Python skills."
+    },
+    {
+      "company": "Preply",
+      "title": "Senior Engineering Manager, Learning Progress",
+      "source_job_id": "e732616e-a3ef-4306-b134-49245fa5a75c",
+      "source_url": "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c",
+      "application_url": "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/preply?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-01T16:39:46.215+00:00",
+      "posted_date": "2026-12-01",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.144694+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "5b367ae847efbce998b842d66bd0ea05285f78397349e507df792bfed1f30257",
+      "source_location": "Barcelona",
+      "source_title": "Senior Engineering Manager",
+      "id": "preply-e732616e",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/preply/",
+        "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c",
+        "https://preply.com/en/blog/b2b-employee-relocation/"
+      ],
+      "relocation_support": "Preply offers a relocation package to hires moving to its Barcelona hub. The listing does not specify an allowance.",
+      "visa_support": "Confirm Spanish work permit sponsorship with the recruiter. The vacancy specifies a moving package but gives no visa terms.",
+      "source_experience": "5+ years building, leading and developing software engineering teams."
+    },
+    {
+      "company": "Preply",
+      "title": "Engineering Manager, Developer Experience and Backend Platform",
+      "source_job_id": "53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+      "source_url": "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+      "application_url": "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/preply?includeCompensation=true",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-20T17:21:52.828+00:00",
+      "posted_date": "2026-11-20",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-06T19:03:56.539217+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "fa936289fa96bcd93c425afc4b22c2da3cf8fda2cf5d100fff2f0ecf0780665e",
+      "source_location": "Barcelona",
+      "source_title": "Engineering Manager (DevX/Backend Platform)",
+      "id": "preply-53af5576",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/preply/",
+        "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/"
+      ],
+      "ownership_note": "Company identifies as privately held. Its funding announcement identifies external investors in the operating company.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+        "https://preply.com/en/blog/b2b-employee-relocation/"
+      ],
+      "relocation_support": "Preply offers a relocation package to hires moving to its Barcelona hub. The listing does not specify an allowance.",
+      "visa_support": "Confirm Spanish work permit sponsorship with the recruiter. The vacancy specifies a moving package but gives no visa terms.",
+      "source_experience": "Experience managing engineers and building developer platforms. No minimum years specified."
+    }
+  ],
+  "ingested_at": "2026-12-06T19:06:13.661581+00:00",
+  "ingestion_date_india": "2026-12-07",
+  "updated_ids": [],
+  "combined_added_count": 16,
+  "added_count": 9,
+  "relocation_added_count": 7,
+  "companies_represented": [
+    "APEXX Global",
+    "Cityfurnish",
+    "Doctolib",
+    "Elip AI",
+    "GetCrux",
+    "Lab0",
+    "Parspec",
+    "Preply",
+    "Storylane"
+  ],
+  "added_company_count": 9,
+  "new_companies": [
+    "APEXX Global",
+    "Cityfurnish",
+    "Doctolib",
+    "Elip AI",
+    "Lab0",
+    "Parspec",
+    "Preply",
+    "Storylane"
+  ],
+  "additional_requested_met": true,
+  "dated_recent_ids": [
+    "elip-ai-124308",
+    "lab0-125711",
+    "lab0-125712",
+    "cityfurnish-126107",
+    "storylane-124787",
+    "getcrux-124325",
+    "parspec-33854703-7d89-4bf1-9a08-9555f22cd21b",
+    "parspec-55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+    "apexx-global-9558a99b-7d97-497a-aad9-cfae03540866",
+    "doctolib-1843d845",
+    "doctolib-6b1f13a0",
+    "doctolib-91210409",
+    "doctolib-8cee0da5",
+    "preply-377cd523",
+    "preply-e732616e",
+    "preply-53af5576"
+  ],
+  "undated_discovery_ids": [],
+  "relocation_destinations": {
+    "FR": 2,
+    "DE": 2,
+    "ES": 3
+  },
+  "experience_coverage": {
+    "internships": [
+      "elip-ai-124308"
+    ],
+    "india_stated_years": {
+      "elip-ai-124308": [
+        "",
+        ""
+      ],
+      "lab0-125711": [
+        "3",
+        ""
+      ],
+      "lab0-125712": [
+        "3",
+        ""
+      ],
+      "cityfurnish-126107": [
+        "3",
+        "7"
+      ],
+      "storylane-124787": [
+        "4",
+        ""
+      ],
+      "getcrux-124325": [
+        "",
+        ""
+      ],
+      "parspec-33854703-7d89-4bf1-9a08-9555f22cd21b": [
+        "1",
+        ""
+      ],
+      "parspec-55ae4708-5bca-4b9f-b3d4-c9f75ca288d5": [
+        "3",
+        ""
+      ],
+      "apexx-global-9558a99b-7d97-497a-aad9-cfae03540866": [
+        "",
+        ""
+      ]
+    },
+    "relocation": {
+      "doctolib-1843d845": "Engineering management and data platform experience. No minimum years specified.",
+      "doctolib-6b1f13a0": "Typically 5+ years building and running production data systems at scale.",
+      "doctolib-91210409": "10+ years in software engineering, including at least 5 years building AI products.",
+      "doctolib-8cee0da5": "8+ years in software engineering, including 2–3+ years in management.",
+      "preply-377cd523": "9+ years of production software engineering experience, with strong Python skills.",
+      "preply-e732616e": "5+ years building, leading and developing software engineering teams.",
+      "preply-53af5576": "Experience managing engineers and building developer platforms. No minimum years specified."
+    }
+  },
+  "target_met": false,
+  "shortfall_reason": "Selected 16 additional verified openings. Other candidates included prior requisitions, older postings or roles without evidence of international moving support.",
+  "source_limitations": "The additional verified relocation openings are in Europe. No further qualifying openings were verified for Singapore, Australia or New Zealand in this search. Some Workday endpoints rate-limited location searches. YC account sign-in is required to submit on four of the employer-hosted YC postings.",
+  "sources": [
+    {
+      "type": "Firecrawl Search and Map",
+      "scope": "Employer-authored postings, YC and international relocation discovery across India, Singapore, Europe, Australia and New Zealand."
+    },
+    {
+      "type": "Firecrawl Scrape",
+      "urls": [
+        "https://www.ycombinator.com/companies/lab0/jobs/kXEBDal-member-of-technical-staff-mts-agent-harness",
+        "https://www.ycombinator.com/companies/lab0/jobs/cKpMEsc-forward-deployed-engineer-fde-enterprise-implementations",
+        "https://www.ycombinator.com/companies/cityfurnish/jobs/m1NPlhu-full-stack-engineer",
+        "https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity",
+        "https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer",
+        "https://www.ycombinator.com/companies/getcrux/jobs/A2paQyo-founding-engineer-backend-competitor-analysis-getcrux",
+        "https://jobs.ashbyhq.com/APEXX/9558a99b-7d97-497a-aad9-cfae03540866",
+        "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+        "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
+        "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746",
+        "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c",
+        "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+        "https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b",
+        "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
+        "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+        "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c",
+        "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd",
+        "https://app.tryelip.ai/jobs/PsnWr",
+        "https://app.fabrichq.ai/jobs/47645a0e-134c-4ab0-8fbf-ee196c1ba1d8",
+        "https://careers.doctolib.com/tech-doctolib/getting-hired/",
+        "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/"
+      ]
+    },
+    {
+      "type": "Employer ATS and Workday",
+      "scope": "Checked public listings, publication fields, application pages and eligibility."
+    }
+  ],
+  "excluded": [
+    {
+      "company": "Doctolib",
+      "reason": "Counted the same design system team vacancy in Paris and Berlin once. Excluded the director of developer experience role that also appeared before the cutoff."
+    },
+    {
+      "company": "Parspec",
+      "reason": "The new senior machine learning posting duplicated an earlier employer requisition and description. Retained two distinct backend engineering levels."
+    }
+  ],
+  "source_coverage": [
+    {
+      "url": "https://www.ycombinator.com/jobs/location/india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:22.791413+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/bangalore",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:22.923868+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/bengaluru",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:23.840174+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/delhi",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:23.653212+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/mumbai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:22.576684+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/hyderabad",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:23.572841+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/pune",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:23.827898+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/gurugram",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:23.886693+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/singapore",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:24.765623+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/sydney",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:25.034813+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/auckland",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:24.805718+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clinikally/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:24.514469+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/internships/location/india",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://jobs.bendingspoons.com",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:26.409196+00:00"
+    },
+    {
+      "url": "https://www.revolut.com/careers/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ats.rippling.com/rippling/jobs",
+      "status": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://relocate.me/international-jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:26.379971+00:00"
+    },
+    {
+      "url": "https://careers.getyourguide.com/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:25.882746+00:00"
+    },
+    {
+      "url": "https://relomote.com/relocation-jobs/engineering-development-in-singapore",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://relomote.com/relocation-jobs/engineering-development-in-australia",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://relomote.com/relocation-jobs/engineering-development-in-new-zealand",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/postman/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/postmanlabs/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/moengage/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/clevertap/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/clever-tap/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/chargebeechargebee/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/chargebee/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/freshworks/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/whatfix/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/eightfoldai/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/eightfold/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/alphagrep/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gravitonresearch/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dream11/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dreamgames/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:44.404232+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/greenhouse/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:44.867507+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gupshup/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:45.132666+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/inmo/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/media-net/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/mediaocean/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sophos/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/arcesium/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:46.059935+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/arista/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/arnetwork/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:48.207049+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cloudflareindia/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/highspot/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/highspotinc/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/icertis/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flexera/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/avalara/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/blackline/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/infoblox/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/netskope/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:47.440658+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/veniam/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/corelight/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:47.849030+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/axonius/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:48.544503+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/exabeam/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:48.084073+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sentry/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sentryio/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/launchdarkly/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:49.035899+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/vercel/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:49.392219+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/hashicorp/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/elasticpath/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/redis/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/redislabs/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/confluent/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/confluentinc/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/confluentcareers/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/couchbase/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/thoughtspot/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/thoughtspotinc/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cohesity/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/lenskart/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dream-sports/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zenoti/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:50.668852+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zenotirecruitment/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/salsify/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:50.908846+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/commercetools/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:50.897771+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/commercetoolsgmbh/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/elasticrun/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/meilisearch/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gyg/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/miro/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/mirocareers/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/aircall/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/smartly/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/smartlyio/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:52.094522+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/supercell/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/wolt/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:52.444979+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bolt/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bolteu/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bolttechnology/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flix/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:52.919093+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flixbus/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/omio/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/deepl/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/deeplse/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/n8n/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/datadome/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/wundermart/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/mistral/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/ai21labs/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/groq/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/livekit/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:55.300213+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/scale/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/quora/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/webflow/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:54.510552+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/automattic/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:55.063580+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/checkr/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:54.957898+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/algolia/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:55.379041+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/wooga/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:55.073783+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/king/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sennder/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/truelayer/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/tradeshift/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/braze/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:56.867335+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/keeptruckin/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/whatnot/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/fmi/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/hyperexponential/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/hawk/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/hawk-ai/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/chess/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/chesscom/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/unicornpay/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/lakera/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/o9solutions/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/ninjarmm/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/ninjaone/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:58.254583+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/rubrikindia/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/egnyte/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zycus/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zycusinc/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/applovin/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:58.733112+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dataminr/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/appdynamics/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/posthog/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/pocketpills/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/brightchamps/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/delphix/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zeta/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zapier/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/weworkremotely/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:00.095205+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deelcareers",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mercury",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:59.527515+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ramp",
+      "status": 200,
+      "checked_at": "2026-12-06T12:36:59.889082+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/retool",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/notionlabs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/openphone",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/calcom",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/railway",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:00.577568+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/render",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:00.695273+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/planetscale",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/neon",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:00.968443+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flyio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sift",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:01.223824+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tamara",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tabby",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/noon",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/talabat",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/talabattech",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mammothbrands",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/turinglabs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/dream11",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/faradayfuture",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/numerai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/chesscom",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/jetbrains",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/miro",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:02.558467+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mirocareers",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/veriff",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/starshiptechnologies",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/pipedrive",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bolt",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:03.056161+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bolt-eu",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ovoko",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:03.457433+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airalo",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airbyte",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:03.493555+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/polyai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cognism",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/globalrelay",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/doctolib",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.581400+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/contentsquare",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepmind",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fireblocks",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fonoa",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:04.474638+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ravelin",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/payrails",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:04.521136+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/finom",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/solarisbank",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deliveroo",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:05.057871+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/wolt",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flixbus",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flix",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/relex",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/smartlyio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tandemcare",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/harmonya",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/credgenics",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cashfree",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/setu",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/zetwerk",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/leena",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ai-prime",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/claw",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/artha",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fyle",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hyperverge",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/facilio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/facctum",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/yellowai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/akiflow",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/browserbase",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/groq",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cartesia",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:07.826877+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blacksmith",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:07.757963+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/magic",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:07.709592+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/newrelic",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sentryio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/chainalysis",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ElevenLabs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:08.582691+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/shapemaker",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kablamo",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/propelleraero",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/athena",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ubtide",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blackbird",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/xero",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:08.878001+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/vend",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/serko",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/rokt",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mantelogroup",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/customerio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kit",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:09.683212+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/searce",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/moengage",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/chargebee",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/eightfold",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/zoho",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/ineedfinancial",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/peakon",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/sennder",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/sumup",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/smartlyio",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/miro",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/veriff",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/flixbus",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/accuenergy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/hotelengine",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/coda",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/qonto",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:17.038935+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/pyypl",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/targetedvictory",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/highspot",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:14.856513+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/acuityads",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/hatchways",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/transfermate",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/backmarket",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/Alan",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/talentful",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/skit",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/aiqfome",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/vn",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/capitalone",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/tekion",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/aerospike",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/aerospikeinc",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/pubmatic",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/postman",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/contenful",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/unifonic",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/blackbuck",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/arcesium",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/spinny",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/upstox",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/sliceindia",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/dunzo",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/disprz",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/zolve",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/kueski",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/carto",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/bunq",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/zalora",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/ecovadis",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/rakuten",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/traderepublic",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/flix",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/doordash",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/hatch",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/blockdaemon",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/komoot",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/truelayer",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/convelio",
+      "status": 200,
+      "checked_at": "2026-12-06T12:37:30.298364+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/flowtraders",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/emergent/jobs/aequl9f-staff-engineer-backend",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:01.424993+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/discovered-materials/jobs/NmvMEyg-founding-research-engineer-evals",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:01.319143+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/discovered-materials/jobs/wbpPnFw-founding-organic-chemist",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:01.512999+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/cKpMEsc-forward-deployed-engineer-fde-enterprise-implementations",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.385972+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lab0/jobs/kXEBDal-member-of-technical-staff-mts-agent-harness",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.386346+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cekura-ai/jobs/P3biQqW-member-of-technical-staff-cekura-bangalore-in-person",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.111262+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/instawork/jobs/fiQWJnC-staff-software-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.079345+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/akai-space-labs/jobs/PserJ8W-firmware-engineer-embedded-linux-and-cameras",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/getcrux/jobs/A2paQyo-founding-engineer-backend-competitor-analysis-getcrux",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.591834+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/getcrux/jobs/Q7UBlgM-founding-engineer-backend-analytics-getcrux",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.262458+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/abundant/jobs/T1WBAf7-member-of-technical-staff-applied-research",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.021005+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/codingal/jobs/ahrk2Ao-seo-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.782566+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/frontpage/jobs/0vuyaqX-engineering-intern-testing-automation-development",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.794289+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aiprise/jobs/j70051D-software-engineer-i-full-stack-frontend-focused-bangalore-india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:02.896922+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aiprise/jobs/YS8oLHI-software-engineer-i-frontend-bangalore-india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.035371+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/instawork/jobs/n2jiHBT-engineering-manager-senior-engineering-manager",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.443909+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/kalpa-labs/jobs/0f7ceoC-founding-ml-infrastructure-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.404630+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aiprise/jobs/Mqtfw9O-staff-software-engineer-bangalore-india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.567828+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cyble/jobs/FNrxNtJ-data-engineer-senior-data-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.619847+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clinikally/jobs/mxDZKBV-consultant-dermatologist",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:03.655795+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cityfurnish/jobs/m1NPlhu-full-stack-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.115237+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.584459+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs/UWrQHDY-founding-engineer-founder-s-office",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.415456+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs/zzhX0Kl-data-infrastructure-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.342760+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs/t3z4REq-robotics-field-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.415091+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/acciojob/jobs/gC0gwwc-senior-ai-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.904136+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/acciojob/jobs/OMBahfy-junior-ai-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.979676+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:04.996201+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/encord/jobs/eO9Z4w5-devops-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.106687+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/inferedge/jobs/cnf3ckF-software-engineer-ai-platform",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.086918+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/hud/jobs/Zdk9kNl-design-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.525246+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/hud/jobs/rzkJge1-senior-research-infrastructure-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.628834+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/bluumbio/jobs/wRvZoia-senior-scientist",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.613543+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/brumby/jobs/zaO3tEG-machine-learning-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T12:38:05.736576+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:31.991948+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/bangalore",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:31.478881+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/bengaluru",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.048158+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/delhi",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:31.280644+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/gurugram",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:31.242717+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/hyderabad",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.191215+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/mumbai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.076278+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/pune",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.180207+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/singapore",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.811791+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/sydney",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.737186+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/auckland",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:32.795586+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lab0",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:33.142780+00:00"
+    },
+    {
+      "url": "https://lab0.ai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:33.217646+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/instawork",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:33.779121+00:00"
+    },
+    {
+      "url": "https://instawork.com",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:34.354161+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/getcrux",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:35.002785+00:00"
+    },
+    {
+      "url": "https://getcrux.ai/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:35.859448+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/elip-ai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:35.676350+00:00"
+    },
+    {
+      "url": "https://tryelip.ai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:36.147699+00:00"
+    },
+    {
+      "url": "https://app.tryelip.ai/jobs/PsnWr",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.977780+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cityfurnish",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:36.469386+00:00"
+    },
+    {
+      "url": "https://cityfurnish.com/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:36.793906+00:00"
+    },
+    {
+      "url": "https://app.fabrichq.ai/jobs/47645a0e-134c-4ab0-8fbf-ee196c1ba1d8",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.864324+00:00"
+    },
+    {
+      "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103808",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:37.634440+00:00"
+    },
+    {
+      "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103808/apply",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:37.461487+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/f69f0a4e-ffb8-4b64-96f9-e1a30bb4c27b/application",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:37.519362+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.631262+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/1843d845-2ad5-4dec-b455-3eebf105eccb/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:58.963157+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cartesia/127949b6-7809-4b46-a223-f74f3973b605",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:38.588206+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/cartesia/127949b6-7809-4b46-a223-f74f3973b605/application",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:38.258580+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.727546+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.199441+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.678628+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/91210409-2aaa-4eec-9f14-c32b18fbc10c/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.272059+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/aa1a1cac-6470-4334-99c8-3c95b37fad76",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:39.306632+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/aa1a1cac-6470-4334-99c8-3c95b37fad76/application",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:39.509183+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.746850+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/8cee0da5-9b1a-464f-8065-b3e5f39016cd/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.250372+00:00"
+    },
+    {
+      "url": "https://www.doctolib.com",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://careers.doctolib.com",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/akai-space-labs/jobs/PserJ8W-firmware-engineer-embedded-linux-and-cameras",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://getcrux.ai/blog/seed-round-announcement",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:41.106523+00:00"
+    },
+    {
+      "url": "https://www.instawork.com/blog/new-markets-and-new-investors-in-pursuit-of-our-vision",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:40.759398+00:00"
+    },
+    {
+      "url": "https://www.browserstack.com/press/browserstack-closes-200-million-in-series-b-funding-at-a-4-billion-valuation",
+      "status": 200,
+      "checked_at": "2026-12-06T12:39:41.136650+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.574487+00:00"
+    },
+    {
+      "url": "https://about.doctolib.com/news/doctolib-accelerates-in-healthcare-ai-with-a-new-planned-investment-from-nvidia/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/location/india",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:00.348522+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cityfurnish",
+      "status": 200,
+      "checked_at": "2026-12-06T12:40:59.893274+00:00"
+    },
+    {
+      "url": "https://dashboard.tryelip.ai/jobs/PsnWr",
+      "status": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/peakflo/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:40:59.333830+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/coulomb-ai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:40:59.351786+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/superkalam/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:40:59.642410+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/smallcase/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/razorpay/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:00.071566+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/groww/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:00.366841+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/meesh/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/o/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/pratilipi/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cashfree/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:01.576399+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/paytm/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/hyperface/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/leapfinance/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/slice/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/jumbotail/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/drivezy/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:01.504963+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clear/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:01.562574+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cleartax/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:01.709850+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/khatabook/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:01.962073+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/betterhalf/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:02.291781+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/zuddl/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:02.338062+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/mezink/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/zetwerk/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/zepto/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:02.919565+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/bimaplan/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:02.906206+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/okcredit/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:02.863678+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/khyati/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/leena-ai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:03.008213+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/skydo/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/orange-health/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:04.210712+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/finca/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lio/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:03.652669+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/invoid/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:03.643251+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/upstox/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/inai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:04.205229+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/yulu/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/plum/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clearfeed/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/signoz/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:04.879588+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/springworks/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/sapiens/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/moveinsync/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/osfin/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/finarkein/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/doctor-droid/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:05.861831+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/bharatx/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:05.544588+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/newton-school/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/bluelearn/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/pepper-content/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/growthschool/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/acceldata/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/workduck/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/toplyne/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/airmeet/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/juspay/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/100ms/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/public-health/jobs",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/colearn/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/pepper-sqaud/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/carespace/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/detect-technologies/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cashfree-payments/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/kisah/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clipkart/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/truemeds/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/csirlabs/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/leap-club/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/instahyre/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/inito/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/logibricks/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/APEXX",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.297292+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/parspec",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.480195+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kara",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/saturn",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/spellbook",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sipstack",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/startree",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airbase",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/leapsome",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/choco",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/qonto",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:09.401513+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/zooplus",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/qogita",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fierce",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flatpay",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/factorial",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/payfit",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sennder",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/piggy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/vestiaire-collective",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/preply",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.659764+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airhelp",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tink",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/druidai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sumup",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bolttech",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/dreamdata",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/scout24",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/carwow",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:11.399819+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sentry",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:11.527887+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepl",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:11.881275+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/rootly",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/gravitywrite",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/metabase",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/chromatic",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:12.023597+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/localyze",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/brightchamps",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/leena-ai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blockhouse",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:12.409288+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/payu",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/procuzy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/zenoti",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/peakflo",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8938524002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.298678+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8966820002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.273915+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8821323002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.266444+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8959714002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.016152+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8958363002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.326354+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs/8842348002",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.426312+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs/8392368",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.982378+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs/8392754",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.864661+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs/8392560",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:30.068655+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/teampicnic/jobs/8416820",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.899192+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/teampicnic/jobs/8410912",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:29.932546+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/n26/jobs/8378357",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:30.318072+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/APEXX/9558a99b-7d97-497a-aad9-cfae03540866",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:55.937640+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/APEXX/9558a99b-7d97-497a-aad9-cfae03540866/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:57.841115+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.153847+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:58.290075+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.032643+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:58.327633+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/6a101383-0a18-4a2e-8a39-71687ed34bec",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:31.198267+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/parspec/6a101383-0a18-4a2e-8a39-71687ed34bec/application",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:31.240026+00:00"
+    },
+    {
+      "url": "https://www.parspec.io",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:31.769093+00:00"
+    },
+    {
+      "url": "https://apexx.global",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:33.234666+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/storylane",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:32.202565+00:00"
+    },
+    {
+      "url": "https://www.storylane.io",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:32.248725+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/elip-ai",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:32.389716+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lab0",
+      "status": 200,
+      "checked_at": "2026-12-06T12:41:32.772528+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/gullak-money/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:35.767980+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/superapi/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:35.817612+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/flux-auto/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:35.817364+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/100x/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.378379+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/ressl-ai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.388118+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/shortloop/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.461084+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/algotest/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.910451+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/optifye-ai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.946303+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/waybill/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:36.956057+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/yenmo/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:37.048645+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/slidely-ai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:37.515943+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cone/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:37.547386+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clinikally/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:37.604592+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/sculpt/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:37.686960+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/retape/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:38.146653+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/infinity/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:38.105381+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/compup/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:38.142060+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/rowboat-labs/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:38.173366+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/heysol/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/paasa/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/efficient-computation-inc/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/landeed/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/adalat-ai/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/ramain/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/floworks/jobs",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:39.339955+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/coupl/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/craze/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/redapto/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/result/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/kailash-labs/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/flatx/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/drdroid/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/maya-labs/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clickpe/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/frekil/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/primevault/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/bolna-ai/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/meesho/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/xpay/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/lab0/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/cardboard/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/raven/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/peoplebox/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/surebright/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clueso/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/solari-ai/jobs",
+      "status": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:40.902239+00:00"
+    },
+    {
+      "url": "https://apexx.global/blog/apexx-global-raises-usd25m-to-expand-its-presence-in-north-america-and/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:42.558697+00:00"
+    },
+    {
+      "url": "https://apexx.global/news",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:42.951857+00:00"
+    },
+    {
+      "url": "https://about.doctolib.com/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pitchbook.com/profiles/company/150151-69",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/storylane",
+      "status": 200,
+      "checked_at": "2026-12-06T12:42:41.713142+00:00"
+    },
+    {
+      "url": "https://www.storylane.io/blog/yc-s21-storylane",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:57.952101+00:00"
+    },
+    {
+      "url": "https://inc42.com/buzz/cityfurnish-series-a-funding/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:57.987906+00:00"
+    },
+    {
+      "url": "https://www.brilliantread.com/interview-with-neerav-jain-co-founder-and-ceo-at-cityfurnish/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:58.649731+00:00"
+    },
+    {
+      "url": "https://tryelip.ai/about",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:58.389865+00:00"
+    },
+    {
+      "url": "https://app.dealroom.co/companies/elip",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://lab0.ai/about",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:58.737740+00:00"
+    },
+    {
+      "url": "https://apexx.global/blog/apexx-global-announces-usd10-million-investment-from-finch-capital-to/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:44:00.717306+00:00"
+    },
+    {
+      "url": "https://preply.com/en/careers",
+      "status": 200,
+      "checked_at": "2026-12-06T12:43:59.635070+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/getcruxai/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:44:00.010848+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.163901+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/377cd523-2b23-43d2-80fc-1f495235c746/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:59.114018+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.144694+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:58.643637+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:56.539217+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d/application",
+      "status": 200,
+      "checked_at": "2026-12-06T19:03:58.627841+00:00"
+    },
+    {
+      "url": "https://careers.doctolib.com/tech-doctolib/getting-hired/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://preply.com/en/blog/b2b-employee-relocation/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:45:03.389212+00:00"
+    },
+    {
+      "url": "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/",
+      "status": 200,
+      "checked_at": "2026-12-06T12:45:03.403036+00:00"
+    },
+    {
+      "url": "https://www.eurazeo.com/en/investments/doctolib",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.finchcapital.com/news/apexx-investment",
+      "status": 200,
+      "checked_at": "2026-12-06T12:45:05.729943+00:00"
+    }
+  ],
+  "active_listings": 339,
+  "total_listings": 339,
+  "active_companies": 169,
+  "relocation_active": 49,
+  "relocation_total": 61,
+  "workday_search": [
+    {
+      "endpoint": "https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External",
+      "locations": {
+        "India": "HTTP Error 429: Too Many Requests",
+        "Bangalore": "HTTP Error 429: Too Many Requests",
+        "Bengaluru": "HTTP Error 429: Too Many Requests"
+      }
+    },
+    {
+      "endpoint": "https://automationanywhere.wd5.myworkdayjobs.com/wday/cxs/automationanywhere/AutomationAnywhereJobs",
+      "locations": {
+        "India": 6,
+        "Bangalore": "HTTP Error 429: Too Many Requests",
+        "Bengaluru": "HTTP Error 429: Too Many Requests"
+      }
+    },
+    {
+      "endpoint": "https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External",
+      "locations": {
+        "India": 20,
+        "Bangalore": "HTTP Error 429: Too Many Requests",
+        "Bengaluru": 0
+      }
+    },
+    {
+      "endpoint": "https://cohesity.wd5.myworkdayjobs.com/wday/cxs/cohesity/cohesity_careers",
+      "locations": {
+        "India": 20,
+        "Bangalore": "HTTP Error 429: Too Many Requests",
+        "Bengaluru": "HTTP Error 429: Too Many Requests"
+      }
+    },
+    {
+      "endpoint": "https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems",
+      "locations": {
+        "India": 20,
+        "Bangalore": 5,
+        "Bengaluru": 0
+      }
+    },
+    {
+      "endpoint": "https://quantiphi.wd1.myworkdayjobs.com/wday/cxs/quantiphi/Careers_at_Quantiphi",
+      "locations": {
+        "India": "HTTP Error 429: Too Many Requests",
+        "Bangalore": "HTTP Error 429: Too Many Requests",
+        "Bengaluru": "HTTP Error 429: Too Many Requests"
+      }
+    },
+    {
+      "endpoint": "https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers",
+      "locations": {
+        "India": "HTTP Error 429: Too Many Requests",
+        "Bangalore": 1,
+        "Bengaluru": "HTTP Error 429: Too Many Requests"
+      }
+    }
+  ],
+  "flagged_existing_ids": [],
+  "validation": {
+    "npm run check": "36 tests passed. CSV validation and site generation passed.",
+    "git diff --check": "Passed.",
+    "data_checks": "All 16 new listings match their posting evidence and rendered application links. Compared all retained India records to the prior commit and all 27 aged-out rows to the archive. Verified that existing relocation rows and job-source records were preserved.",
+    "desktop_and_mobile": "Checked all 16 cards and detail pages at 390px and 1440px, including company logos, links and overflow.",
+    "browser_suites": "Passed India and relocation Chromium browser checks with the Axe adapter enabled."
+  },
+  "completed_at": "2026-12-06T19:07:34.972655+00:00",
+  "finished_at": "2026-12-06T19:07:34.972655+00:00",
+  "publication_status": "Validated for the GitHub Pages release from this commit."
+}

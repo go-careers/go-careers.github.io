@@ -3599,12 +3599,12 @@
       "additional_sources": [
         "https://www.ycombinator.com/companies/getcrux"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-06",
       "note": "Founder-led YC startup. The company announced a seed round for its data and analytics business.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-06",
         "sources": [
           "https://www.linkedin.com/company/getcruxai",
           "https://getcrux.ai/blog/seed-round-announcement",
@@ -5729,6 +5729,160 @@
           "https://www.thecompanycheck.com/company/lh2-ai-labs-private-limited/U62099KA2026FTC226311"
         ],
         "note": "The employer and the founders’ US holding company identify themselves as privately held. The Indian operating entity is registered as a private company. The product and hiring pages describe a business built by its founders."
+      }
+    },
+    {
+      "company": "Elip AI",
+      "stage": "Seed",
+      "eligible": true,
+      "checked_at": "2026-12-07",
+      "source_url": "https://app.dealroom.co/companies/elip",
+      "homepage": "https://tryelip.ai",
+      "category": "AI career matching",
+      "additional_sources": [
+        "https://www.ycombinator.com/companies/elip-ai",
+        "https://tryelip.ai"
+      ],
+      "note": "Y Combinator lists Elip in W25. Dealroom identifies its financing as seed.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/elipai/",
+          "https://www.ycombinator.com/companies/elip-ai",
+          "https://tryelip.ai"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
+      }
+    },
+    {
+      "company": "Lab0",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "checked_at": "2026-12-06",
+      "source_url": "https://www.ycombinator.com/companies/lab0",
+      "homepage": "https://lab0.ai",
+      "category": "ERP implementation software",
+      "additional_sources": [
+        "https://www.ycombinator.com/companies/lab0",
+        "https://lab0.ai"
+      ],
+      "note": "Its founders and Y Combinator describe the enterprise software product. YC identifies its P26 investment, without naming a financing round.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/lab0-hq",
+          "https://www.ycombinator.com/companies/lab0",
+          "https://lab0.ai"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
+      }
+    },
+    {
+      "company": "Cityfurnish",
+      "stage": "Series A",
+      "eligible": true,
+      "checked_at": "2026-12-06",
+      "source_url": "https://inc42.com/buzz/cityfurnish-series-a-funding/",
+      "homepage": "https://cityfurnish.com/",
+      "category": "Furniture rental technology",
+      "additional_sources": [
+        "https://www.ycombinator.com/companies/cityfurnish",
+        "https://cityfurnish.com/"
+      ],
+      "note": "Inc42 reports the Series A. YC and the founder identify the company and its rental operations.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/cityfurnish",
+          "https://www.ycombinator.com/companies/cityfurnish",
+          "https://cityfurnish.com/"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
+      }
+    },
+    {
+      "company": "Storylane",
+      "stage": "Seed",
+      "eligible": true,
+      "checked_at": "2026-12-07",
+      "source_url": "https://www.inspiredinsider.com/nalin-senthamil-interview/2/",
+      "homepage": "https://www.storylane.io",
+      "category": "Interactive product demos",
+      "additional_sources": [
+        "https://www.ycombinator.com/companies/storylane",
+        "https://www.storylane.io",
+        "https://www.storylane.io/blog/yc-s21-storylane"
+      ],
+      "note": "The cofounder describes raising seed capital after YC Demo Day. The company also confirms its YC investment.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/storylane-io/",
+          "https://www.ycombinator.com/companies/storylane",
+          "https://www.storylane.io",
+          "https://www.storylane.io/blog/yc-s21-storylane"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
+      }
+    },
+    {
+      "company": "Parspec",
+      "stage": "Series A",
+      "eligible": true,
+      "checked_at": "2026-12-06",
+      "source_url": "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
+      "homepage": "https://www.parspec.io",
+      "category": "Construction procurement software",
+      "additional_sources": [
+        "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
+        "https://www.parspec.io"
+      ],
+      "note": "Parspec announced its $20 million Series A and identifies its founders and product.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/parspec",
+          "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
+          "https://www.parspec.io"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
+      }
+    },
+    {
+      "company": "APEXX Global",
+      "stage": "Series B",
+      "eligible": true,
+      "checked_at": "2026-12-06",
+      "source_url": "https://apexx.global/blog/apexx-global-raises-usd25m-to-expand-its-presence-in-north-america-and/",
+      "homepage": "https://apexx.global",
+      "category": "Payments orchestration",
+      "additional_sources": [
+        "https://www.finchcapital.com/news/apexx-investment",
+        "https://apexx.global",
+        "https://apexx.global/blog/apexx-global-announces-usd10-million-investment-from-finch-capital-to/"
+      ],
+      "note": "The company announced its Series B. Its subsequent Finch Capital investment announcement does not name a new series.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-06",
+        "sources": [
+          "https://www.linkedin.com/company/apexxglobal/",
+          "https://www.finchcapital.com/news/apexx-investment",
+          "https://apexx.global",
+          "https://apexx.global/blog/apexx-global-announces-usd10-million-investment-from-finch-capital-to/"
+        ],
+        "note": "The company profile identifies the business as privately held. Its product and financing or founder records identify the operating company."
       }
     }
   ]
