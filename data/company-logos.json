@@ -2442,6 +2442,22 @@
       "url": "https://media.licdn.com/dms/image/v2/D4D0BAQFW-E6FYkTtzQ/company-logo_200_200/company-logo_200_200/0/1698235073236/preply_logo?e=2147483647&v=beta&t=Ujq6TNoDZ-b5iVyJST4rNzO7xeQDxPN8tiKOUWOFNrI",
       "checked_at": "2026-12-06",
       "source_sha256": "5c048bdacecf68b61c860fa1dae681238e8bbbdf212fc12ba96f73e518e0a11e"
+    },
+    {
+      "company": "VisChess",
+      "file": "vischess.png",
+      "page": "https://wellfound.com/jobs/5061261-product-engineering-intern-ai-native",
+      "url": "https://photos.wellfound.com/startups/i/11406391-bf009f29550b4e675943653fa79cd66e-medium_jpg.jpg?buster=1794470257",
+      "checked_at": "2026-12-09",
+      "source_sha256": "18b0674f196fd4fc5609d46f3660f5cb24f4e4787c04d6cb71b5837e48de01c8"
+    },
+    {
+      "company": "Wayground",
+      "file": "wayground.png",
+      "page": "https://www.linkedin.com/company/quizizz/",
+      "url": "https://media.licdn.com/dms/image/v2/D560BAQHYqUey5-zJBg/company-logo_200_200/B56aH6McFFHwAE-/0/1795198927527/quizizz_logo?e=2147483647&v=beta&t=53xVnQqPzr0j_H77bzfzy6KhQw1NBSg5_vw6D6BsvEY",
+      "checked_at": "2026-12-09",
+      "source_sha256": "bf7e6dd497ca88f91492e3841d3ff6407a762a397b909efc72b4231fb07dc158"
     }
   ]
 }

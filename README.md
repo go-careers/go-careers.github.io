@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **9 December 2026 refresh** added **20 openings across 15 companies**. The 16 India roles include engineering internships at Wayground and VisChess. Four roles offer relocation, with two in London, one in Barcelona and one in Auckland. After two India listings aged out, the boards have 353 active India jobs and 51 active relocation jobs. [Refresh audit](data/job-runs/2026-12-09T12-59-31Z.json)
+
 The **7 December 2026 follow-up** added **16 more openings across nine companies**. Nine are in India, including Elip AI’s ₹75,000/month internship and two backend roles at Parspec. Seven offer international relocation, with three in Barcelona, two in Berlin and two in Paris. The boards have 339 active India jobs and 49 active relocation jobs after 27 India listings aged out. [Refresh audit](data/job-runs/2026-12-06T12-36-42Z.json)
 
 The **6 December 2026 refresh** added **five openings across three companies**. Four are in India, ranging from a coding role that counts internship experience to a staff backend role. HUD offers relocation and visa support for selected simulation engineers moving to Singapore. After 17 India listings aged out, the boards have 357 active India roles and 42 active relocation roles. [Refresh audit](data/job-runs/2026-12-06T11-58-33Z.json)

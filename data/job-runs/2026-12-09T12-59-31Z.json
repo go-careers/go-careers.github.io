@@ -1,0 +1,3421 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-09T12:59:31.736099+00:00",
+  "run_date": "2026-12-09",
+  "target": 50,
+  "previous_run": "data/job-runs/2026-12-06T12-36-42Z.json",
+  "search_window": {
+    "initial_start": "2026-12-06T19:07:34.972655+00:00",
+    "end": "2026-12-09",
+    "expanded_start": "2026-11-09"
+  },
+  "added_ids": [
+    "bolna-5224acad-a878-41ae-88da-b2be6678b3d0",
+    "sarvam-ai-86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+    "nurix-ai-85aac403-7aef-4018-9773-cb1e776c71d1",
+    "certify-f915b5b4-0755-4644-8995-e7ae78f03849",
+    "certify-d7bf49e4-ec74-48f1-a1d4-57f3825235ff",
+    "jove-01389ff06a",
+    "jove-ed0dbd4b6e",
+    "youtrip-328291c966",
+    "zocdoc-8447452",
+    "zocdoc-8435210",
+    "sigmoid-8936067002",
+    "sigmoid-8936127002",
+    "outreach-9ca749e2-dff6-462a-a723-efd0b8652193",
+    "gokwik-173062",
+    "wayground-bceb284f-56bd-48a1-9c46-dec05d28dc18",
+    "vischess-5061261"
+  ],
+  "relocation_additions": [
+    {
+      "company": "Callosum",
+      "title": "Site Reliability Engineer, Member of Technical Staff",
+      "source_job_id": "6fa6e6cd-f7be-4853-9cb5-18856d510565",
+      "source_url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+      "application_url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/callosum?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-08T10:22:35.032+00:00",
+      "posted_date": "2026-12-08",
+      "source_location": "London",
+      "checked_at": "2026-12-09T13:01:52.608012+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "ec7c93e66e6aa3f108913f45eb38273844f659e55a984b1cb1f0983ba06cdc5a",
+      "source_title": "Site Reliability - Member of Technical Staff",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime",
+      "id": "callosum-6fa6e6cd",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/callosumtechnologies",
+        "https://www.callosum.com/blog/seed-round"
+      ],
+      "ownership_note": "The employer identifies as privately held and its founder or financing announcement identifies the operating business and its investors.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+        "https://www.callosum.com/join-us"
+      ],
+      "relocation_support": "Callosum offers relocation benefits to international hires moving to its London office. The employer does not state an allowance.",
+      "visa_support": "Callosum offers visa sponsorship for this London role.",
+      "source_experience": "Experience running production infrastructure and managing incidents. No minimum years specified."
+    },
+    {
+      "company": "Callosum",
+      "title": "Senior Software Engineer, Member of Technical Staff",
+      "source_job_id": "5e2da532-ee3a-4eda-8b62-28fa452470a9",
+      "source_url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+      "application_url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/callosum?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-08T10:21:20.122+00:00",
+      "posted_date": "2026-12-08",
+      "source_location": "London",
+      "checked_at": "2026-12-09T13:01:52.458173+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "2a7418a2fcdfea4c925a2995db51b8521af3638d7766164255eaed15028220d0",
+      "source_title": "Senior Software Engineer - Member of Technical Staff",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime",
+      "id": "callosum-5e2da532",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/callosumtechnologies",
+        "https://www.callosum.com/blog/seed-round"
+      ],
+      "ownership_note": "The employer identifies as privately held and its founder or financing announcement identifies the operating business and its investors.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+        "https://www.callosum.com/join-us"
+      ],
+      "relocation_support": "Callosum offers relocation benefits to international hires moving to its London office. The employer does not state an allowance.",
+      "visa_support": "Callosum offers visa sponsorship for this London role.",
+      "source_experience": "Experience designing and operating production software systems. No minimum years specified."
+    },
+    {
+      "company": "Preply",
+      "title": "Senior II Platform Cloud Engineer",
+      "source_job_id": "6501f9a8-17ba-4455-950d-23c4b1f2ff7f",
+      "source_url": "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f",
+      "application_url": "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/preply?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-08T16:30:15.804+00:00",
+      "posted_date": "2026-12-08",
+      "source_location": "Barcelona",
+      "checked_at": "2026-12-09T13:02:03.426846+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "5a7a6af89e7833465be34a79c90442caac0e7818655ce43e6f7382194352c515",
+      "source_title": "Senior II Platform Cloud Engineer",
+      "source_workplace": "Hybrid",
+      "source_commitment": "FullTime",
+      "id": "preply-6501f9a8",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/preply/",
+        "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/"
+      ],
+      "ownership_note": "The employer identifies as privately held and its founder or financing announcement identifies the operating business and its investors.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f",
+        "https://preply.com/en/blog/b2b-employee-relocation/"
+      ],
+      "relocation_support": "Preply offers a relocation package to people moving to its Barcelona hub. The company describes prior international moves to that hub.",
+      "visa_support": "Ask the recruiter about Spanish work permit sponsorship for this opening.",
+      "source_experience": "Experience operating AWS infrastructure in production and using Terraform. No minimum years specified."
+    },
+    {
+      "company": "Halter",
+      "title": "Systems Engineer, Power and Fleet Performance",
+      "source_job_id": "39b8b9a5-35e5-428f-812e-12cd9decd23d",
+      "source_url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d",
+      "application_url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/halter",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-11-10T00:36:35.566+00:00",
+      "posted_date": "2026-11-10",
+      "source_location": "Auckland",
+      "checked_at": "2026-12-09T13:09:15.298148+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "source_sha256": "fdf20d117595b7bd809b4c115cd0487069bbafefd26b146ee862321c037594d3",
+      "source_title": "Systems Engineer, Power and Fleet Performance",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime",
+      "id": "halter-39b8b9a5",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/halter-limited",
+        "https://www.halterhq.com/en-nz/news/halter-accelerates-international-expansion-following-seriese-fundraising-round"
+      ],
+      "ownership_note": "The employer identifies as privately held and its founder or financing announcement identifies the operating business and its investors.",
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d",
+        "https://www.halterhq.com/en-nz/careers"
+      ],
+      "relocation_support": "Halter offers relocation assistance to the successful candidate, subject to New Zealand labour market testing.",
+      "visa_support": "Halter offers conditional visa sponsorship, subject to New Zealand labour market testing.",
+      "source_experience": "Typically 3+ years working on physical systems in industry or postgraduate research."
+    }
+  ],
+  "added_count": 16,
+  "combined_added_count": 20,
+  "ingested_at": "2026-12-09T13:17:14.667707+00:00",
+  "relocation_added_count": 4,
+  "updated_ids": [],
+  "new_companies": [
+    "VisChess",
+    "Wayground"
+  ],
+  "companies_represented": [
+    "Bolna",
+    "Callosum",
+    "Certify",
+    "GoKwik",
+    "Halter",
+    "JoVE",
+    "Nurix AI",
+    "Outreach",
+    "Preply",
+    "Sarvam AI",
+    "Sigmoid",
+    "VisChess",
+    "Wayground",
+    "YouTrip",
+    "Zocdoc"
+  ],
+  "added_company_count": 15,
+  "dated_recent_ids": [
+    "bolna-5224acad-a878-41ae-88da-b2be6678b3d0",
+    "sarvam-ai-86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+    "nurix-ai-85aac403-7aef-4018-9773-cb1e776c71d1",
+    "certify-f915b5b4-0755-4644-8995-e7ae78f03849",
+    "certify-d7bf49e4-ec74-48f1-a1d4-57f3825235ff",
+    "jove-01389ff06a",
+    "jove-ed0dbd4b6e",
+    "youtrip-328291c966",
+    "zocdoc-8447452",
+    "zocdoc-8435210",
+    "sigmoid-8936067002",
+    "sigmoid-8936127002",
+    "outreach-9ca749e2-dff6-462a-a723-efd0b8652193",
+    "gokwik-173062",
+    "wayground-bceb284f-56bd-48a1-9c46-dec05d28dc18",
+    "vischess-5061261",
+    "callosum-6fa6e6cd",
+    "callosum-5e2da532",
+    "preply-6501f9a8",
+    "halter-39b8b9a5"
+  ],
+  "undated_discovery_ids": [],
+  "target_met": false,
+  "flagged_existing_ids": [],
+  "retention": {
+    "initial": {
+      "run_date": "2026-12-09",
+      "cutoff": "2026-11-09",
+      "before": 339,
+      "remaining": 337,
+      "removed": [
+        {
+          "id": "databricks-7647294002",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "secfix-583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+          "reason": "older-than-one-month"
+        }
+      ],
+      "dry_run": false,
+      "archive": "data/job-archive/2026-12-09T12-59-42.546Z-d7339978.json"
+    },
+    "final": {
+      "run_date": "2026-12-09",
+      "cutoff": "2026-11-09",
+      "before": 353,
+      "remaining": 353,
+      "removed": [],
+      "dry_run": false
+    },
+    "archived_by_reason": {
+      "older-than-one-month": 2
+    }
+  },
+  "experience_coverage": {
+    "internships": [
+      "wayground-bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "vischess-5061261"
+    ],
+    "india_stated_years": {
+      "sarvam-ai-86ae80f8-b7eb-43a4-afde-fef58e77e23e": [
+        "3",
+        "6"
+      ],
+      "nurix-ai-85aac403-7aef-4018-9773-cb1e776c71d1": [
+        "4",
+        ""
+      ],
+      "certify-f915b5b4-0755-4644-8995-e7ae78f03849": [
+        "5",
+        "8"
+      ],
+      "certify-d7bf49e4-ec74-48f1-a1d4-57f3825235ff": [
+        "5",
+        ""
+      ],
+      "jove-01389ff06a": [
+        "3",
+        "4"
+      ],
+      "jove-ed0dbd4b6e": [
+        "3",
+        ""
+      ],
+      "youtrip-328291c966": [
+        "4",
+        ""
+      ],
+      "zocdoc-8447452": [
+        "7",
+        ""
+      ],
+      "zocdoc-8435210": [
+        "2",
+        "4"
+      ],
+      "sigmoid-8936067002": [
+        "2",
+        "4"
+      ],
+      "sigmoid-8936127002": [
+        "4",
+        "5"
+      ],
+      "outreach-9ca749e2-dff6-462a-a723-efd0b8652193": [
+        "2",
+        "4"
+      ],
+      "gokwik-173062": [
+        "2",
+        "3"
+      ]
+    },
+    "india_unstated": [
+      "bolna-5224acad-a878-41ae-88da-b2be6678b3d0",
+      "wayground-bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "vischess-5061261"
+    ],
+    "relocation": {
+      "callosum-6fa6e6cd": "Experience running production infrastructure and managing incidents. No minimum years specified.",
+      "callosum-5e2da532": "Experience designing and operating production software systems. No minimum years specified.",
+      "preply-6501f9a8": "Experience operating AWS infrastructure in production and using Terraform. No minimum years specified.",
+      "halter-39b8b9a5": "Typically 3+ years working on physical systems in industry or postgraduate research."
+    }
+  },
+  "relocation_destinations": {
+    "ES": 1,
+    "GB": 2,
+    "NZ": 1
+  },
+  "excluded": [
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166204509--senior-cloud-site-reliability-engineer-platform-m-f-x-",
+      "reason": "Scalable Capital’s platform SRE posting has the same position and responsibilities as the employer posting tracked since July. The current SmartRecruiters release date is a repost."
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166215869--senior-software-engineer-application-framework-m-f-d-",
+      "reason": "Application Framework is also advertised in Berlin under the same REF732P. Older versions of this position prevented verifying a new original opening."
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000157981999--senior-full-stack-engineer-typescript-kotlin-java-client-alliance-m-f-x-",
+      "reason": "The earlier SmartRecruiters listing describes the same Client Alliance opening and predates the cutoff."
+    },
+    {
+      "url": "https://skanai.keka.com/careers/jobdetails/99902",
+      "reason": "Skan’s lead role entails owning accounts, revenue and margin and mainly governs consulting delivery."
+    },
+    {
+      "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
+      "reason": "Comparable Zeta SRE II listings already existed on Lever and the board. The new city did not establish a separate job."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5153862-quality-assurance-engineer",
+      "reason": "Klarixa’s posting explicitly identifies the employer as a subsidiary of Pharma Tek Solutions."
+    },
+    {
+      "url": "https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1",
+      "reason": "The internship was originally posted on August 19, outside the window."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Clera/69cdf91a-888a-4808-9868-dae8fb321e6d",
+      "reason": "Clera’s recruitment listing did not identify the end employer needed to verify private ownership."
+    },
+    {
+      "url": "https://kronus.io/careers/",
+      "reason": "Kronus confirms assistance moving to Melbourne. The five vacancies do not establish that international applicants moving from India qualify."
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer?includeCompensation=true",
+      "reason": "Multiple December 7 India postings repeat identical descriptions published under earlier requisitions."
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "reason": "The Paris principal AI listing matches the Berlin vacancy from the preceding refresh."
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hud?includeCompensation=true",
+      "reason": "The verified Singapore simulation role was already published. Other fresh listings were outside engineering."
+    }
+  ],
+  "shortfall_reason": "Selected verified, distinct requisitions after checking employer publication dates, prior versions, work location and relocation eligibility. Several apparently new jobs repeated earlier advertisements.",
+  "source_limitations": "One employer feed timed out. Some corporate sites returned access errors. Independent public ATS records and rendered employer pages were used where available. No new Singapore or Australian role with confirmed international moving support qualified.",
+  "sources": [
+    {
+      "type": "Firecrawl Search",
+      "markets": [
+        "India",
+        "Singapore",
+        "Australia",
+        "New Zealand",
+        "Europe"
+      ],
+      "searches": [
+        {
+          "group": "fc0",
+          "urls": [
+            "https://www.ycombinator.com/jobs/role/software-engineer",
+            "https://hiredoor.in/jobs/internships",
+            "https://www.ycombinator.com/jobs/role/software-engineer/india",
+            "https://techreferrals.in/freshers/batch-2026",
+            "https://www.instagram.com/reel/DXZl5ibD7V2/",
+            "https://www.glassdoor.com/Job/startup-backend-internship-jobs-SRCH_IN115_KO0,26.htm"
+          ],
+          "topic": "India startup software engineering intern graduate junior backend December 2026 Bengaluru Pune employer YC jobs"
+        },
+        {
+          "group": "fc1",
+          "urls": [
+            "https://www.cakeresume.com/jobs/in-India?remote=partial_remote_work",
+            "https://in.indeed.com/q-visa-data-engineer-jobs.html",
+            "https://in.linkedin.com/jobs/senior-data-platform-engineer-jobs",
+            "https://www.naukri.com/data-engineering-jobs",
+            "https://cutshort.io/jobs/data-engineering-jobs",
+            "https://topstartups.io/jobs/?job_location=India"
+          ],
+          "topic": "December 2026 India product startups senior staff data platform engineering openings India remote Hyderabad Bangalore December 7 8"
+        },
+        {
+          "group": "fc2",
+          "urls": [
+            "https://relocateme.substack.com/p/weekly-hand-curated-tech-jobs-with-4b2",
+            "https://nz.indeed.com/q-relocation-package-software-engineer-jobs.html",
+            "https://www.databricks.com/company/careers/open-positions",
+            "https://www.linkedin.com/jobs/developer-relocation-jobs-worldwide",
+            "https://au.seek.com/software-engineer-relocation-jobs",
+            "https://www.ycombinator.com/jobs/role/software-engineer/amsterdam"
+          ],
+          "topic": "startup software engineer relocation package Singapore Australia New Zealand London Berlin Amsterdam December 2026 software developer jobs"
+        },
+        {
+          "group": "reg0",
+          "urls": [],
+          "topic": "New Zealand startup engineering positions with relocation assistance"
+        },
+        {
+          "group": "reg1",
+          "urls": [
+            "https://nz.indeed.com/q-relocation-package-software-engineer-jobs.html",
+            "https://relocate.me/new-zealand/auckland/lightspeed/senior-staff-software-developer-10169",
+            "https://relocate.me/new-zealand/auckland/lightspeed/senior-staff-software-developer-10169",
+            "https://nz.linkedin.com/jobs/relocation-package-jobs"
+          ],
+          "topic": "Australia software engineer with employer-provided relocation and visa support"
+        },
+        {
+          "group": "reg2",
+          "urls": [
+            "https://au.indeed.com/q-visa-sponsorship-fintech-software-engineer-jobs.html",
+            "https://au.seek.com/software-engineer-relocation-jobs",
+            "https://ca.prosple.com/software-engineering-graduate-jobs-programs-australia?start=20",
+            "https://haystackapp.io/jobs/0819cf4b-1264-4b47-8e37-39ab7c89ffb2",
+            "https://www.reddit.com/r/PinoyProgrammer/comments/194v86f/software_engineers_who_landed_roles_in_au_remote/",
+            "https://www.facebook.com/bincomdevcenter/videos/criteria-to-qualify-for-the-eb2-niw-visa-an-advanced-degree-minimum-of-5-years-w/1881697348941686/"
+          ],
+          "topic": "Singapore software engineer international relocation"
+        },
+        {
+          "group": "reg3",
+          "urls": [
+            "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/india",
+            "https://www.instagram.com/reel/Df9NJ0uxL-y/",
+            "https://www.atlassian.com/company/careers/earlycareers",
+            "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-summer",
+            "https://hiredoor.in/internships/this-week",
+            "https://www.reddit.com/r/developersIndia/comments/1tthhfg/whos_looking_for_work_monthly_megathread_june_2026/"
+          ],
+          "topic": "Graduate and internship product engineering roles in India"
+        }
+      ]
+    },
+    {
+      "type": "Firecrawl Map",
+      "url": "https://www.you.co",
+      "search": "careers"
+    },
+    {
+      "type": "Employer ATS feeds",
+      "attempted": 342,
+      "successful": 341,
+      "platforms": [
+        "Ashby",
+        "Lever",
+        "Greenhouse",
+        "Workable",
+        "Keka",
+        "SmartRecruiters"
+      ]
+    },
+    {
+      "type": "Firecrawl Scrape",
+      "pages": [
+        {
+          "key": "wayground",
+          "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
+          "status": 200,
+          "title": "Wayground (formerly Quizizz) - Software Engineer, Intern"
+        },
+        {
+          "key": "vis-careers",
+          "url": "https://www.vischess.com/careers/",
+          "status": 200,
+          "title": "Careers · VisChess"
+        },
+        {
+          "key": "role-01389FF06A",
+          "url": "https://apply.workable.com/j/01389FF06A",
+          "status": 200,
+          "title": "QA Automation Engineer - JoVE"
+        },
+        {
+          "key": "role-ED0DBD4B6E",
+          "url": "https://apply.workable.com/j/ED0DBD4B6E",
+          "status": 200,
+          "title": "AI Engineer - JoVE"
+        },
+        {
+          "key": "role-328291C966",
+          "url": "https://apply.workable.com/j/328291C966",
+          "status": 200,
+          "title": "SDET/Automation Engineer II - YouTrip"
+        },
+        {
+          "key": "role-9ca749e2",
+          "url": "https://jobs.lever.co/outreach/9ca749e2-dff6-462a-a723-efd0b8652193",
+          "status": 200,
+          "title": "Outreach - Senior Software Engineer (Backend)"
+        },
+        {
+          "key": "role-5224acad",
+          "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
+          "status": 200,
+          "title": "Data Scientist @ Bolna AI"
+        },
+        {
+          "key": "role-86ae80f8",
+          "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+          "status": 200,
+          "title": "Software Development Engineer 2 @ Sarvam"
+        },
+        {
+          "key": "role-173062",
+          "url": "https://gokwik.keka.com/careers/jobdetails/173062",
+          "status": 200,
+          "title": "Application Engineer"
+        },
+        {
+          "key": "role-f915b5b4",
+          "url": "https://jobs.ashbyhq.com/certifyos/f915b5b4-0755-4644-8995-e7ae78f03849",
+          "status": 200,
+          "title": "Software Engineer III @ CertifyOS"
+        },
+        {
+          "key": "role-d7bf49e4",
+          "url": "https://jobs.ashbyhq.com/certifyos/d7bf49e4-ec74-48f1-a1d4-57f3825235ff",
+          "status": 200,
+          "title": "Senior Applied AI Engineer, Voice Agents @ CertifyOS"
+        },
+        {
+          "key": "role-85aac403",
+          "url": "https://jobs.ashbyhq.com/Meraki-Labs/85aac403-7aef-4018-9773-cb1e776c71d1",
+          "status": 200,
+          "title": "Software Engineer - NuPlay (Nurix) @ Meraki-Labs"
+        },
+        {
+          "key": "role-8447452",
+          "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
+          "status": 200,
+          "title": "Job Application for Staff Analytics Engineer at Zocdoc"
+        },
+        {
+          "key": "role-8435210",
+          "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8435210",
+          "status": 200,
+          "title": "Job Application for SDET at Zocdoc"
+        },
+        {
+          "key": "role-8936127002",
+          "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936127002",
+          "status": 200,
+          "title": "Job Application for DataOps / MLOps Engineer II at Sigmoid"
+        },
+        {
+          "key": "role-8936067002",
+          "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
+          "status": 200,
+          "title": "Job Application for DataOps Engineer I  at Sigmoid"
+        },
+        {
+          "key": "role-6fa6e6cd",
+          "url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+          "status": 200,
+          "title": "Site Reliability - Member of Technical Staff @ Callosum "
+        },
+        {
+          "key": "role-5e2da532",
+          "url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+          "status": 200,
+          "title": "Senior Software Engineer - Member of Technical Staff @ Callosum "
+        },
+        {
+          "key": "role-6501f9a8",
+          "url": "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f",
+          "status": 200,
+          "title": "Senior II Platform Cloud Engineer @ Preply"
+        },
+        {
+          "key": "role-744000166215869",
+          "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166215869--senior-software-engineer-application-framework-m-f-d-",
+          "status": 200,
+          "title": "Scalable GmbH (Senior) Software Engineer – Application Framework (m/f/d) | SmartRecruiters"
+        },
+        {
+          "key": "role-744000166204509",
+          "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166204509--senior-cloud-site-reliability-engineer-platform-m-f-x-",
+          "status": 200,
+          "title": "Scalable GmbH (Senior) Cloud Site Reliability Engineer (Platform) (m/f/x) | SmartRecruiters"
+        },
+        {
+          "key": "role-4761168005",
+          "url": "https://job-boards.greenhouse.io/falconx/jobs/4761168005",
+          "status": 200,
+          "title": "Job Application for Senior Software Engineer at FalconX"
+        },
+        {
+          "key": "fund-outreach",
+          "url": "https://www.fenwick.com/insights/experience/fenwick-represents-outreach-in-200-million-series-g-financing",
+          "status": 200,
+          "title": "Fenwick Represents Outreach in $200M Series G Financing | Fenwick"
+        },
+        {
+          "key": "fund-zocdoc",
+          "url": "https://www.zocdoc.com/about/news/zocdoc-announces-150-million-in-growth-financing-from-francisco-partners/",
+          "status": 200,
+          "title": "Zocdoc Announces $150 Million in Growth Financing from Francisco Partners | Zocdoc"
+        },
+        {
+          "key": "halter",
+          "url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d",
+          "status": 200,
+          "title": "Systems Engineer, Power and Fleet Performance @ Halter"
+        },
+        {
+          "key": "vischess",
+          "url": "https://wellfound.com/jobs/5061261-product-engineering-intern-ai-native",
+          "status": 200,
+          "title": "Product Engineering Intern (AI-native) at VisChess • Hosur • Bangalore Urban | Wellfound"
+        },
+        {
+          "key": "sigmoid",
+          "url": "https://www.sigmoid.com/",
+          "status": 200,
+          "title": "AI Consulting Company | AI-First Data & Analytics + Agentic AI Services - Sigmoid"
+        },
+        {
+          "key": "call-funding",
+          "url": "https://www.callosum.com/blog/seed-round",
+          "status": 200,
+          "title": "Callosum"
+        },
+        {
+          "key": "vis-source",
+          "url": "https://www.vischess.com/careers/",
+          "status": 200,
+          "title": "Careers · VisChess"
+        },
+        {
+          "key": "way-fund",
+          "url": "https://techcrunch.com/2021/06/29/tiger-global-leads-31-5-million-investment-in-interactive-edtech-quizizz/",
+          "status": 200,
+          "title": "Tiger Global leads $31.5M investment in interactive edtech Quizizz | TechCrunch"
+        }
+      ]
+    },
+    {
+      "type": "Google Forms sign-in",
+      "url": "https://www.vischess.com/apply",
+      "status": 200,
+      "note": "Reached from VisChess’s official careers page. The application itself requires sign-in."
+    }
+  ],
+  "source_coverage": [
+    {
+      "url": "https://www.ycombinator.com/jobs/location/india",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.118283+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/bangalore",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.271773+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/bengaluru",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.321319+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/delhi",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.245591+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/mumbai",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.972948+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/hyderabad",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.389767+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/pune",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.557149+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/gurugram",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.893465+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/singapore",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.654536+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/sydney",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.690064+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/location/auckland",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.939672+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/clinikally/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.087665+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/internships",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.126978+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/india",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:39.022137+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/bangalore",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.433976+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.462404+00:00"
+    },
+    {
+      "url": "https://www.ycombinator.com/internships/location/india",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/Meraki-Labs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:22.989678+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/aiprise?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.022191+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airwallex?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.345767+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/anyscale?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.014827+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/atlan?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.014650+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/atlys?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.385703+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.111904+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blitzy?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.410209+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bolna?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.161148+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bunch?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.776976+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bureau?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.515353+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/certa?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:23.948557+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/certifyos?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.032056+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/clickhouse?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.199508+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cloudbees?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.322373+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/coderabbit?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.244502+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/composio?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.231620+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cyberhaven?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.273697+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ddn?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.582597+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepjudge?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.594979+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/diagrid?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.601128+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.709463+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ema?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.721994+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/firstwork?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.942797+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/halter",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:28.820050+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/harvey?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.892505+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/headout?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.072639+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/interview-kickstart?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.089651+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:24.994931+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kantiv?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.307434+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kong?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.126657+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/langfuse?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.441148+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/legora?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.522947+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.266917+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/litmus?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.680050+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.468961+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/lyzr?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.886948+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mercor?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.941802+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/metaforms?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.850972+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/n8n?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:25.865143+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/outmarket?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.202225+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.028967+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/plane?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.040764+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/poolside?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.299761+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/posthog?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.106993+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/qonto?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.152308+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/rearc?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.493188+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/refoldai?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.518997+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.282856+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/secfix?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.620655+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/smallest?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.375711+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sycamore?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.822659+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/synthesia?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.851046+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tekion?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.693836+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/uptimeai?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:26.940375+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/wayve?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:27.131260+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/Onehouse?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:28.755072+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/Sprinto?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:28.978018+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/acceldata?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:30.792187+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/cred?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:28.689613+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/doxel?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:33.810205+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/dozee?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:35.699268+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/drivetrain?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:30.992010+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/fampay?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:31.472455+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/gohighlevel?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:35.066067+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/hevodata?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:35.583294+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/jumpcloud?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:33.841959+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/mindtickle?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.150432+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/neuron7?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:36.398432+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/nium?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:39.116412+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/outreach?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:37.983086+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/saviynt?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.460334+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/shyftlabs?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:38.236019+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/trackmind?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:39.886248+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/zeta?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:40.947526+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/mujininc?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.112435+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/careers-at-sleek?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:39.935942+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/covergo?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:40.342983+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/jove?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.025299+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/leucine?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:40.389190+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/rapyuta-robotics?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.416422+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/updraft?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:40.888416+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/youtrip?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.044884+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v1/widget/accounts/smartnews?details=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.953996+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/partly.com?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.377586+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/callosum?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.443875+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blocktech?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.735012+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/supabase?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.576658+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/neara",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:28.712251+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/relevanceai?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.928286+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/leap?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.841247+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/omnea?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.947889+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mollie?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:41.960952+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/incident?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.314375+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/motorway?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.321658+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sunday?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.302968+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/gigs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.354951+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/taktile?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.137851+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/paddle?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.214233+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/pleo?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.334751+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/auror?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.814533+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tracksuit?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.679178+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/decagon?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.442887+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/granola?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.731374+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.689345+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/harnessinc/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:42.749613+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/coherehealth/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.014937+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dataiku/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.024819+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/pendo/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.088295+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/druva/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.067570+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gocardless/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.104109+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.331617+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/earnin/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.343595+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/slice/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.377902+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/freshprints/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.360625+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.015557+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/6sense/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.637125+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/abacusinsights/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.629646+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.654145+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/alphasense/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.672714+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/alphasenseindia/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.944594+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.966600+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/aviatrix/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.937915+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bayasystems/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:43.954667+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bitwarden/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.229281+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/blinkhealth/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.242856+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/bloomreach/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.251484+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.279439+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/celonis/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.517646+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cloudsek/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.538855+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/commerceiq/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.549590+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/contentful/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.661175+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/contentstack/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.558602+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.884613+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/devrev/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.820277+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/emergenceai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.862791+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/emergentlabsinc/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.871849+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/enchargeai36/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:44.936574+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/endorlabs/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.141723+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/enterpret/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.160835+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/equalexperts/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.151841+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/fanaticscommerce/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.178189+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/fivetran/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.230869+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/globalizationpartners/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.430391+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.486282+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.430071+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/hackerrank/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.446425+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/highradius/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.518187+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/imc/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.725441+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/instawork/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.711783+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/legion/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.735514+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/lynxanalytics/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.760077+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/metropolis/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:45.805663+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.000999+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/n26/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.051483+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/neo4j/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.014346+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.065632+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/observeai/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.089874+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/okx/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.336417+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/onetrust/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.365943+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/platformscience/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.355417+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/prodigal/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.355926+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/project44/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.371192+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.655053+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sahajsoftware/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.635372+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.647217+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/singlestore/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.691714+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/skildai-careers/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.659824+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.040312+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/suki/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.946051+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumologic/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.939514+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/tide/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.006601+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/truefoundry/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:46.977368+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/truveta/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.238356+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/turing/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.223507+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/verkada/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.292926+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/workatbackbase/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.303053+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/yugabyte/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.374333+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zocdoc/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.520177+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.573634+00:00"
+    },
+    {
+      "url": "https://skanai.keka.com/careers/api/embedjobs/default/active/d83629ac-cbae-4575-a5b0-a6e0e556f459",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.726865+00:00"
+    },
+    {
+      "url": "https://testsigma.keka.com/careers/api/embedjobs/default/active/4e8f6394-1f78-476b-ada2-4543960ece05",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.621517+00:00"
+    },
+    {
+      "url": "https://gokwik.keka.com/careers/api/embedjobs/default/active/19d678f6-8b79-4532-a5f0-d57b593a822e",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.793659+00:00"
+    },
+    {
+      "url": "https://entropik.keka.com/careers/api/embedjobs/default/active/72f54fa8-901f-4481-b3ed-8cbaaa838d80",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.041130+00:00"
+    },
+    {
+      "url": "https://techdome.keka.com/careers/api/embedjobs/default/active/db914ff9-927c-40ee-8942-23c09ee515ce",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.943755+00:00"
+    },
+    {
+      "url": "https://intangles.keka.com/careers/api/embedjobs/default/active/b961bbca-9cf1-427f-b08d-abc6bb7ef793",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:47.957767+00:00"
+    },
+    {
+      "url": "https://montycloud.keka.com/careers/api/embedjobs/default/active/6d1bee4e-cf8c-4cd3-a477-d8afa17f1a87",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.322946+00:00"
+    },
+    {
+      "url": "https://cloudthat.keka.com/careers/api/embedjobs/default/active/0f81f802-65fe-44de-96af-5e42436d1e3c",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.230026+00:00"
+    },
+    {
+      "url": "https://amantya.keka.com/careers/api/embedjobs/default/active/693903ba-df9d-44a2-90fe-999337b9260d",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.247268+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings?limit=100",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.315678+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/Clera?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.458686+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/plasma?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.557182+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/dualentry?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.403139+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/tracebit?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.707236+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/seamflow?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.715620+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/keyrock?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.776155+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/quantexa?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.897391+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/elliptic?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.695072+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/teampicnic/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.019817+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/plotlineso?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.036519+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/Wisdom-AI?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.831221+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepsource?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:48.886996+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sumup/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.205272+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/duolingo/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.204755+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/trivago/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.194199+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flexport/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.347996+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flex/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.319206+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/falconx/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.488362+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/carta/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.506745+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cockroachlabs/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.500499+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/yext/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.611064+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/ethoslife/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.630375+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/jumio/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.819374+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/acuitymd/jobs",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.790516+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/prefect?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.808323+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/getyourguide?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.974902+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/gorgias?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.703266+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deel?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.007819+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepgram?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:49.891094+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/voodoo?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.162278+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/krea?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.287064+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.251304+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hightouch?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.298529+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/amplitude?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.128419+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/vapi?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.196192+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/whop?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.492636+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.532318+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/primer?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.675573+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/alasco?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.648129+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/localstack?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.606667+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/llamaindex?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.558075+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/pigment?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:53.317108+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/dust",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.927588+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/granola",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:50.954927+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/physicsx/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.166975+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/catawiki/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.006282+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/quantco-?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:52.659572+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/morse-micro?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.301931+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/black-forest-labs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.359273+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/gradient-labs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.529414+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/alan?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.565485+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/medallion?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.792999+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/up?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.858270+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/spotdraft?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:51.924733+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/notion?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:52.130880+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/reonic?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:52.259756+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/camunda?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:52.190704+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/recraft?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:52.472735+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/ninjavan?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:55.867063+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/contentsquare?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:55.275065+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/meesho?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:54.966260+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:53.745186+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/quintoandar/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:54.049997+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/lucidmotors/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.146611+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:54.634794+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/optiver/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:54.929221+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/coreweave/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.196612+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/janestreet/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:55.679111+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.023445+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/jetbrains/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.087014+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.339315+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.839260+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/diligent/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.443210+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.849052+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fidamy?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.691090+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/stream?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.848443+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/plumerai?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.054966+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hud?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:56.982725+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/parloa?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.210262+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sanity?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.219153+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/modal?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.353773+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/voize?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.401097+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/photoroom?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.422355+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/weaviate?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.275857+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/luminovo?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.611048+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.147246+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.066873+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/pennylane?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.560879+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/eucalyptus?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.840789+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/skyflow?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:57.854826+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sentry?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.140137+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/plain?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.041787+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/toku?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.176416+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/zoox?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.220702+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/pocketfm?mode=json",
+      "status": "The read operation timed out"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/dreamgames/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.439904+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/greenhouse/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.497470+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:59.093774+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/towerresearchcapital/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:58.842753+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.290461+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/netskope/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:59.274304+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/corelight/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:59.418381+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/axonius/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:59.597714+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/exabeam/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:00:59.701089+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/launchdarkly/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.120252+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/vercel/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.111672+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zenoti/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.569867+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/salsify/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.427819+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/commercetools/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.600305+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/smartlyio/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:00.777745+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/wolt/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.220261+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/flix/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.353936+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.299614+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/webflow/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.523971+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.804695+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/checkr/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.706109+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/algolia/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.719169+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/wooga/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:01.812074+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/braze/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.582783+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/ninjaone/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:02.607911+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/applovin/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:02.290518+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs?content=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:02.856677+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/mercury?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:02.801610+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.009945+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/railway?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.279365+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/render?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.194102+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/neon?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.425572+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/sift?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.643777+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/miro?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.496269+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/bolt?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.747513+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ovoko?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.180075+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/airbyte?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:03.671948+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/doctolib?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.213399+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/fonoa?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.074282+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/payrails?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.149101+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deliveroo?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.458753+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/cartesia?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.497264+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blacksmith?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.311558+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/magic?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.597178+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ElevenLabs?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.700908+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/xero?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.636473+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kit?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:04.625978+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/qonto?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.611641+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/highspot?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.670278+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/convelio?mode=json",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:12.784931+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/APEXX?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.010024+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/parspec?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.345152+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/preply?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.837524+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/carwow?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.974561+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/deepl?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:05.805704+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/chromatic?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:06.157126+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/blockhouse?includeCompensation=true",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:06.156703+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/j/01389FF06A",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.328159+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/jove/j/01389FF06A/apply/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:50.613741+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:50.427508+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935/apply",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.601380+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/outreach/9ca749e2-dff6-462a-a723-efd0b8652193",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:50.450064+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/outreach/9ca749e2-dff6-462a-a723-efd0b8652193/apply",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:50.866121+00:00"
+    },
+    {
+      "url": "https://skanai.keka.com/careers/jobdetails/99902",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:50.689707+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8977826002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.041121+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs/8977826002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.029382+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.297750+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.499094+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936127002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.642663+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs/8936127002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.588086+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936113002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.710649+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs/8936113002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.790215+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.983955+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs/8936067002",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:51.877094+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/falconx/jobs/4761168005",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.001165+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/falconx/jobs/4761168005",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.022813+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.832991+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.298979+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.608012+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.468703+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.458173+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.741411+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Meraki-Labs/85aac403-7aef-4018-9773-cb1e776c71d1",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.897505+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Meraki-Labs/85aac403-7aef-4018-9773-cb1e776c71d1/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:52.524219+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/j/328291C966",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.583599+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/youtrip/j/328291C966/apply/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.087550+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/j/ED0DBD4B6E",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.995037+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/jove/j/ED0DBD4B6E/apply/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.299945+00:00"
+    },
+    {
+      "url": "https://gokwik.keka.com/careers/jobdetails/173062",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.182056+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.633739+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zocdoc/jobs/8447452",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.461691+00:00"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8435210",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.855805+00:00"
+    },
+    {
+      "url": "https://boards-api.greenhouse.io/v1/boards/zocdoc/jobs/8435210",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:53.742203+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/certifyos/f915b5b4-0755-4644-8995-e7ae78f03849",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.084274+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/certifyos/f915b5b4-0755-4644-8995-e7ae78f03849/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.132780+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/certifyos/d7bf49e4-ec74-48f1-a1d4-57f3825235ff",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.237079+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/certifyos/d7bf49e4-ec74-48f1-a1d4-57f3825235ff/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.280418+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Clera/69cdf91a-888a-4808-9868-dae8fb321e6d",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.423098+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Clera/69cdf91a-888a-4808-9868-dae8fb321e6d/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.559619+00:00"
+    },
+    {
+      "url": "https://www.jove.com/about/leadership",
+      "status": 202,
+      "checked_at": "2026-12-09T13:01:54.299178+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/jove",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.327518+00:00"
+    },
+    {
+      "url": "https://www.jove.com/about/leadership",
+      "status": 202,
+      "checked_at": "2026-12-09T13:01:54.324678+00:00"
+    },
+    {
+      "url": "https://www.crunchbase.com/organization/jove-journal-of-visualized-experiments",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.linkedin.com/company/jove",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.475131+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/skan-ai-raises-63-million-to-give-enterprise-ai-the-context-its-missing-how-work-actually-gets-done-302849114.html",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:54.537682+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/skan-ai/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.267342+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/skan-ai",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.718743+00:00"
+    },
+    {
+      "url": "https://www.zeta.tech/in/press/zeta-funding-omni-stack",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.212824+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/zetasuite",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.318719+00:00"
+    },
+    {
+      "url": "https://www.zeta.tech/in/press/zeta-funding-omni-stack",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.383597+00:00"
+    },
+    {
+      "url": "https://www.zeta.tech/in/press/zeta-valued-at-2b-in-new-strategic-fundraise",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.488623+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/zetasuite",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.288165+00:00"
+    },
+    {
+      "url": "https://www.fenwick.com/insights/experience/fenwick-represents-outreach-in-200-million-series-g-financing",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.linkedin.com/company/outreach-saas",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.393322+00:00"
+    },
+    {
+      "url": "https://www.fenwick.com/insights/experience/fenwick-represents-outreach-in-200-million-series-g-financing",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/outreach-closes-200-million-round-4-4-billion-valuation-for-sales-engagement-category-leader-301304239.html",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:55.945900+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/outreach-saas",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.851349+00:00"
+    },
+    {
+      "url": "https://www.bolna.ai/newsroom/bolna-bags-63-million-seed-funding-led-by-general-catalyst-to-build-indias-voice-ai-platform",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.476152+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/bolna-ai",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:57.326925+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/bolna-ai",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:57.489875+00:00"
+    },
+    {
+      "url": "https://www.sarvam.ai/announcing-series-b",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.564717+00:00"
+    },
+    {
+      "url": "https://www.barandbench.com/dealstreet/trilegal-tta-cyril-amarchand-mangaldas-act-on-sarvam-ai-300-million-series-b-fundraise",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.981870+00:00"
+    },
+    {
+      "url": "https://www.sarvam.ai/announcing-series-b",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:56.716006+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/sarvam-ai",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:57.814489+00:00"
+    },
+    {
+      "url": "https://www.zocdoc.com/about/news/zocdoc-announces-150-million-in-growth-financing-from-francisco-partners/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.zocdoc.com/about/news/zocdoc-announces-150-million-in-growth-financing-from-francisco-partners/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.cbinsights.com/company/zocdoc/financials",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:58.677349+00:00"
+    },
+    {
+      "url": "https://www.zocdoc.com/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.linkedin.com/company/zocdoc",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:58.396033+00:00"
+    },
+    {
+      "url": "https://www.certifyos.com/company/news/series-b-announcement",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:58.562749+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/certifyos",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:58.739237+00:00"
+    },
+    {
+      "url": "https://www.generalcatalyst.com/stories/our-investment-in-certifyos-unlocking-the-power-of-provider-intelligence",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:58.428001+00:00"
+    },
+    {
+      "url": "https://www.certifyos.com/company/news",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.139400+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/certifyos",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.459021+00:00"
+    },
+    {
+      "url": "https://www.you.co/sg/blog/youtrip-series-b-fundraise/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.040900+00:00"
+    },
+    {
+      "url": "https://www.you.co/sg/blog/youtrip-series-b-fundraise/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.044381+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/youtrip",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.723661+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/youtrip",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:00.004653+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/youtrip",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.918734+00:00"
+    },
+    {
+      "url": "https://rtp.vc/gokwik-series-growth-round-raise-2025/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.530789+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/gokwik",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:00.566187+00:00"
+    },
+    {
+      "url": "https://rtp.vc/gokwik-series-growth-round-raise-2025/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.720869+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2025/06/24/indias-gokwik-raised-a-small-13m-round-for-a-hefty-leap-in-valuation/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:01:59.847984+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/gokwik",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:00.731543+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:01.029680+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/sigmoid-analytics",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:01.043348+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:01.499761+00:00"
+    },
+    {
+      "url": "https://www.sigmoid.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.410893+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/sigmoid-analytics",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.056740+00:00"
+    },
+    {
+      "url": "https://www.merakilabs.com/about-us",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:01.963493+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/merakilabsindia",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.118330+00:00"
+    },
+    {
+      "url": "https://www.merakilabs.com/about-us",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.013751+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/merakilabsindia",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.796795+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/merakilabsindia",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:02.845885+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/callosumtechnologies",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.093067+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/preply/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.196248+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.426846+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/preply/6501f9a8-17ba-4455-950d-23c4b1f2ff7f/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.338771+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/preply/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.781846+00:00"
+    },
+    {
+      "url": "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.398197+00:00"
+    },
+    {
+      "url": "https://preply.com/en/blog/b2b-employee-relocation/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:03.471010+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v2/accounts/jove/jobs/01389FF06A",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:04.315696+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v2/accounts/jove/jobs/ED0DBD4B6E",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:04.315927+00:00"
+    },
+    {
+      "url": "https://apply.workable.com/api/v2/accounts/youtrip/jobs/328291C966",
+      "status": 200,
+      "checked_at": "2026-12-09T13:02:04.385627+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings/744000166216429",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:16.814608+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings/744000166215869",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:16.879641+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings/744000166204509",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:16.859239+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/doctolib/2b9248e8-cd35-42ff-840d-dc61adcca9a4",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:17.173532+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings/744000165996839",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:16.867887+00:00"
+    },
+    {
+      "url": "https://api.smartrecruiters.com/v1/companies/ScalableGmbH/postings/744000160616480",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:17.169924+00:00"
+    },
+    {
+      "url": "https://inc42.com/buzz/prosus-joins-mukesh-bansal-led-nurix-ais-cap-table-with-fresh-capital-infusion/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:17.292317+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:16.989791+00:00"
+    },
+    {
+      "url": "https://www.sarvam.ai/announcing-series-b",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:17.033802+00:00"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/skan-ai-raises-63-million-to-give-enterprise-ai-the-context-its-missing-how-work-actually-gets-done-302849114.html",
+      "status": 200,
+      "checked_at": "2026-12-09T13:03:17.117077+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:48.679940+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:46.931245+00:00"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5153862-quality-assurance-engineer",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:46.274696+00:00"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5061261-product-engineering-intern-ai-native",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:46.548750+00:00"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5147777-open-source-community-developer-advocate-intern",
+      "status": "HTTP Error 410: Gone"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5153831-forward-deployed-engineer-solutions-engineer-clone",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5153827-ai-engineer-llm-engineer",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://wellfound.com/jobs/4126022-full-stack-ai-engineer-intern",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.091787+00:00"
+    },
+    {
+      "url": "https://www.callosum.com/join-us",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.571914+00:00"
+    },
+    {
+      "url": "https://www.callosum.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.181257+00:00"
+    },
+    {
+      "url": "https://preply.com/en/blog/preply-raises-150-million-to-shape-the-future-of-education-through-human-led-ai-enhanced-learning/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.210494+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166215869--senior-software-engineer-application-framework-m-f-d-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.439545+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166215869--senior-software-engineer-application-framework-m-f-d-?oga=true",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000165996839--senior-full-stack-engineer-typescript-kotlin-java-client-alliance-m-f-x-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.638839+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000165996839--senior-full-stack-engineer-typescript-kotlin-java-client-alliance-m-f-x-?oga=true",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000160616480--junior-frontend-engineer-broker-m-f-x-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.870029+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000160616480--junior-frontend-engineer-broker-m-f-x-?oga=true",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166216429--senior-software-engineer-application-framework-m-f-d-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:47.944980+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166216429--senior-software-engineer-application-framework-m-f-d-?oga=true",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166204509--senior-cloud-site-reliability-engineer-platform-m-f-x-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:04:48.193715+00:00"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000166204509--senior-cloud-site-reliability-engineer-platform-m-f-x-?oga=true",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.vischess.com/careers/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:06:59.738687+00:00"
+    },
+    {
+      "url": "https://www.vischess.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:07:01.022389+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/vischess/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:07:00.041123+00:00"
+    },
+    {
+      "url": "https://www.companyseekers.com/company/vischess-private-limited/U62011TZ2026PTC039817",
+      "status": 200,
+      "checked_at": "2026-12-09T13:06:59.683346+00:00"
+    },
+    {
+      "url": "https://wellfound.com/company/vischess",
+      "status": 200,
+      "checked_at": "2026-12-09T13:06:59.748702+00:00"
+    },
+    {
+      "url": "https://wayground.com/home/about",
+      "status": 200,
+      "checked_at": "2026-12-09T13:06:59.816135+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/quizizz/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:07:00.802629+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2021/06/29/tiger-global-leads-31-5-million-investment-in-interactive-edtech-quizizz/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:06:59.873118+00:00"
+    },
+    {
+      "url": "https://forgeglobal.com/quizizz_ipo/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18/apply",
+      "status": 200,
+      "checked_at": "2026-12-09T13:07:02.350771+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1",
+      "status": 200,
+      "checked_at": "2026-12-09T13:07:00.713671+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/nuplayai",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/coreflow",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kronus",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:28.765776+00:00"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/flagright.com",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:28.696013+00:00"
+    },
+    {
+      "url": "https://www.vischess.com/apply",
+      "status": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "url": "https://www.callosum.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:28.893272+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/falconxnetwork/",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.falconx.io/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:29.000462+00:00"
+    },
+    {
+      "url": "https://www.falconx.io/newsroom/falconx-raises-150m-series-d-round-at-8b-valuation",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.zocdoc.com/about/news/zocdoc-enters-its-next-chapter-to-power-access-to-care-everywhere/",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.nurix.ai/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:29.707273+00:00"
+    },
+    {
+      "url": "https://jobs.lever.co/Wayground",
+      "status": 200,
+      "checked_at": "2026-12-09T13:08:29.549368+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/cbcfb916-7add-4abc-bbc9-125f772f46c6",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.328032+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/cbcfb916-7add-4abc-bbc9-125f772f46c6/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.303937+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/d77a5cfe-3833-420a-af41-a70c0ea1a086",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.362707+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/d77a5cfe-3833-420a-af41-a70c0ea1a086/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.317992+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/f60fde57-7da5-4d61-b5c9-01d9f27999f4",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.344596+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/f60fde57-7da5-4d61-b5c9-01d9f27999f4/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.835192+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/ff163426-1a5d-42fd-870a-d1cbb7c016d8",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.809621+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/ff163426-1a5d-42fd-870a-d1cbb7c016d8/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:15.318138+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/6a0d05bb-a1fc-4b6f-80ea-a2326cb70c22",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.809919+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/kronus/6a0d05bb-a1fc-4b6f-80ea-a2326cb70c22/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.826712+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:15.298148+00:00"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d/application",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:15.266468+00:00"
+    },
+    {
+      "url": "https://www.halterhq.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:14.971185+00:00"
+    },
+    {
+      "url": "https://www.halterhq.com/en-nz/careers",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:15.051863+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/halterhq/",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://kronus.io",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:15.742650+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/kronus-io/",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://scalable.capital/en",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:17.293635+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/scalable-capital/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:09:16.297015+00:00"
+    },
+    {
+      "url": "https://www.callosum.com/news",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.halterhq.com/en-nz/news/halter-accelerates-international-expansion-following-seriese-fundraising-round",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:15.627084+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/halter-limited",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:16.390000+00:00"
+    },
+    {
+      "url": "https://www.callosum.com/blog/seed-round",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:15.838114+00:00"
+    },
+    {
+      "url": "https://www.linkedin.com/company/kronus-corp",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:16.030480+00:00"
+    },
+    {
+      "url": "https://preply.com/en/blog/b2b-employee-relocation/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:15.731970+00:00"
+    },
+    {
+      "url": "https://startup.jobs/senior-kotlin-java-software-engineer-application-framework-m-f-x-scalable-gmbh-7885381",
+      "status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://applyall.com/jobs/us/senior-cloud-site-reliability-engineer-platform-m-f-x-at-scalable-jc_f23895c4162b27b7cdb6497b",
+      "status": "HTTP Error 410: Gone"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000157981999--senior-full-stack-engineer-typescript-kotlin-java-client-alliance-m-f-x-",
+      "status": 200,
+      "checked_at": "2026-12-09T13:11:16.046174+00:00"
+    },
+    {
+      "url": "https://kronus.io/careers/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:14:03.973245+00:00"
+    },
+    {
+      "url": "https://www.sigmoid.com/",
+      "status": 200,
+      "checked_at": "2026-12-09T13:15:21.104923+00:00"
+    },
+    {
+      "url": "https://api.lever.co/v0/postings/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "status": 200,
+      "checked_at": "2026-12-09T13:14:04.989649+00:00"
+    },
+    {
+      "url": "https://www.vischess.com/apply/",
+      "status": "HTTP Error 404: Not Found"
+    }
+  ],
+  "active_listings": 353,
+  "active_companies": 173,
+  "total_listings": 353,
+  "relocation_active": 51,
+  "relocation_total": 65,
+  "validation": {
+    "npm run check": "All 36 tests, CSV validation and the static build passed.",
+    "git diff --check": "Passed.",
+    "data_checks": "Confirmed distinct new requisitions, matching evidence and outgoing links for all 20 rendered jobs. The 337 retained India listings and existing relocation and source records are unchanged. The two archived rows match their original CSV data.",
+    "desktop_and_mobile": "All new listings appeared first on their boards and all 20 details, logos and Apply links rendered at 390px and 1440px.",
+    "browser_suites": "The India and relocation Chromium suites passed, including filters, navigation and accessibility checks."
+  },
+  "completed_at": "2026-12-09T13:18:56.299671+00:00",
+  "publication_status": "Validated for publication through the GitHub Pages workflow for this commit.",
+  "finished_at": "2026-12-09T13:18:56.299671+00:00"
+}

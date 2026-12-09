@@ -1868,6 +1868,18 @@
       "company_id": "2762432",
       "source_url": "https://www.linkedin.com/company/preply/",
       "checked_at": "2026-12-06"
+    },
+    {
+      "company": "VisChess",
+      "company_id": "144077763",
+      "source_url": "https://www.linkedin.com/company/vischess/",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "company": "Wayground",
+      "company_id": "10238074",
+      "source_url": "https://www.linkedin.com/company/quizizz/",
+      "checked_at": "2026-12-09"
     }
   ]
 }
