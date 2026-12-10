@@ -2458,6 +2458,14 @@
       "url": "https://media.licdn.com/dms/image/v2/D560BAQHYqUey5-zJBg/company-logo_200_200/B56aH6McFFHwAE-/0/1795198927527/quizizz_logo?e=2147483647&v=beta&t=53xVnQqPzr0j_H77bzfzy6KhQw1NBSg5_vw6D6BsvEY",
       "checked_at": "2026-12-09",
       "source_sha256": "bf7e6dd497ca88f91492e3841d3ff6407a762a397b909efc72b4231fb07dc158"
+    },
+    {
+      "company": "Discovered Materials",
+      "file": "discovered-materials.png",
+      "page": "https://www.ycombinator.com/companies/discovered-materials",
+      "url": "https://bookface-images.s3.amazonaws.com/small_logos/8369f21b7293d92e30b956a07f47bda16f550d10.png",
+      "checked_at": "2026-12-10",
+      "source_sha256": "293e7c602c17c6963ceafb518535a25ca942a680f2262c99e69504098e66cf4b"
     }
   ]
 }

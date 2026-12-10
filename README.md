@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **10 December 2026 refresh** added **seven jobs across seven companies**. Six are in India, including a Bengaluru research role open to new graduates. Wayve’s engineering manager role in London offers conditional relocation and visa support. After the December 11 cutoff, the boards held 337 active India jobs and 46 active relocation jobs. This run archived 22 older India listings. [Refresh audit](data/job-runs/2026-12-10T18-17-13Z.json)
+
 The **9 December 2026 refresh** added **20 openings across 15 companies**. The 16 India roles include engineering internships at Wayground and VisChess. Four roles offer relocation, with two in London, one in Barcelona and one in Auckland. After two India listings aged out, the boards have 353 active India jobs and 51 active relocation jobs. [Refresh audit](data/job-runs/2026-12-09T12-59-31Z.json)
 
 The **7 December 2026 follow-up** added **16 more openings across nine companies**. Nine are in India, including Elip AI’s ₹75,000/month internship and two backend roles at Parspec. Seven offer international relocation, with three in Barcelona, two in Berlin and two in Paris. The boards have 339 active India jobs and 49 active relocation jobs after 27 India listings aged out. [Refresh audit](data/job-runs/2026-12-06T12-36-42Z.json)

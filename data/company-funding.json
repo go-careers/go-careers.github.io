@@ -1070,12 +1070,12 @@
       "round_date": "2025-04-02",
       "source_url": "https://www.cyberhaven.com/press-releases/cyberhaven-raises-100-million-series-d-at-1-billion-valuation",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-10",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-10",
         "sources": [
           "https://www.linkedin.com/company/cyberhaven"
         ],
@@ -1149,12 +1149,12 @@
       "round_date": "",
       "source_url": "https://www.linkedin.com/company/druva",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-10",
       "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-10",
         "sources": [
           "https://www.linkedin.com/company/druva"
         ],
@@ -2691,12 +2691,12 @@
       "additional_sources": [
         "https://plane.so/about"
       ],
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-10",
       "note": "Funding stage recorded from the financing evidence, independently of the private-company eligibility check.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-10",
         "sources": [
           "https://www.linkedin.com/company/planepowers",
           "https://plane.so/blog/plane-raises-4m-seed",
@@ -3346,12 +3346,12 @@
       "additional_sources": [
         "https://techcrunch.com/2025/06/24/indias-gokwik-raised-a-small-13m-round-for-a-hefty-leap-in-valuation/"
       ],
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-10",
       "note": "Independent commerce software startup. Its investor describes the later financing as a growth round following Series B.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-09",
+        "checked_at": "2026-12-10",
         "sources": [
           "https://www.linkedin.com/company/gokwik",
           "https://rtp.vc/gokwik-series-growth-round-raise-2025/",
@@ -5196,9 +5196,9 @@
           "https://www.linkedin.com/company/amantyatech"
         ],
         "note": "The privately held Indian telecom software business develops and licenses its own technology. The company and its announcements did not identify a named financing round.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-10"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-10"
     },
     {
       "company": "Aviatrix",
@@ -5925,6 +5925,27 @@
           "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18"
         ],
         "note": "The company, formerly Quizizz, identifies its institutional backers in the current vacancy. Its Series B funding was reported under the Quizizz name."
+      }
+    },
+    {
+      "company": "Discovered Materials",
+      "stage": "Seed",
+      "eligible": true,
+      "source_url": "https://lsip.com/company/discovered-materials/",
+      "homepage": "https://discoveredmaterials.com",
+      "category": "Materials research software",
+      "checked_at": "2026-12-10",
+      "note": "Lightspeed identifies its seed investment. Y Combinator lists the founder-led company as active, and its employer profile identifies it as privately held.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-10",
+        "sources": [
+          "https://lsip.com/company/discovered-materials/",
+          "https://www.linkedin.com/company/discoveredmaterials/",
+          "https://www.ycombinator.com/companies/discovered-materials"
+        ],
+        "note": "Lightspeed identifies its seed investment. Y Combinator lists the founder-led company as active, and its employer profile identifies it as privately held."
       }
     }
   ]
