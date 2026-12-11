@@ -1070,12 +1070,12 @@
       "round_date": "2025-04-02",
       "source_url": "https://www.cyberhaven.com/press-releases/cyberhaven-raises-100-million-series-d-at-1-billion-valuation",
       "additional_sources": [],
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-11",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "sources": [
           "https://www.linkedin.com/company/cyberhaven"
         ],
@@ -3346,12 +3346,12 @@
       "additional_sources": [
         "https://techcrunch.com/2025/06/24/indias-gokwik-raised-a-small-13m-round-for-a-hefty-leap-in-valuation/"
       ],
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-11",
       "note": "Independent commerce software startup. Its investor describes the later financing as a growth round following Series B.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-11",
         "sources": [
           "https://www.linkedin.com/company/gokwik",
           "https://rtp.vc/gokwik-series-growth-round-raise-2025/",
@@ -4155,12 +4155,12 @@
       "additional_sources": [
         "https://covergo.com/about-us/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-11",
       "note": "CoverGo identifies its most recent disclosed round as Series B1. The board groups this under Series B.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-11",
         "sources": [
           "https://www.linkedin.com/company/covergo",
           "https://covergo.com/news/covergo-raises-us6-million-in-series-b1-funding-to-accelerate-global-adoption-of-its-ai-insurance-platform/",
@@ -4664,9 +4664,9 @@
           "https://doxel.ai/"
         ],
         "note": "Company counsel identifies the Insight Partners-led Series B for the construction technology business.",
-        "checked_at": "2026-11-25"
+        "checked_at": "2026-12-11"
       },
-      "checked_at": "2026-11-25"
+      "checked_at": "2026-12-11"
     },
     {
       "company": "Diagrid",
@@ -5946,6 +5946,27 @@
           "https://www.ycombinator.com/companies/discovered-materials"
         ],
         "note": "Lightspeed identifies its seed investment. Y Combinator lists the founder-led company as active, and its employer profile identifies it as privately held."
+      }
+    },
+    {
+      "company": "Ariveguru Technology Solutions",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://ariveguru.com",
+      "homepage": "https://ariveguru.com",
+      "category": "Enterprise AI software",
+      "checked_at": "2026-12-11",
+      "note": "The employer identifies as privately held and operates an agent software business in Bengaluru. Its Indian company registration is U72900KA2012PTC062219. No named funding round was established.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-11",
+        "sources": [
+          "https://www.linkedin.com/company/ariveguru-technology-solutions",
+          "https://ariveguru.com",
+          "https://www.zaubacorp.com/ARIVEGURU-TECHNOLOGY-SOLUTIONS-PRIVATE-LIMITED-U72900KA2012PTC062219"
+        ],
+        "note": "The employer identifies as privately held and operates an agent software business in Bengaluru. Its Indian company registration is U72900KA2012PTC062219. No named funding round was established."
       }
     }
   ]

@@ -2466,6 +2466,22 @@
       "url": "https://bookface-images.s3.amazonaws.com/small_logos/8369f21b7293d92e30b956a07f47bda16f550d10.png",
       "checked_at": "2026-12-10",
       "source_sha256": "293e7c602c17c6963ceafb518535a25ca942a680f2262c99e69504098e66cf4b"
+    },
+    {
+      "company": "Ariveguru Technology Solutions",
+      "file": "ariveguru-technology-solutions.png",
+      "page": "https://wellfound.com/jobs/5153785-full-stack-developer-qa-intern",
+      "url": "https://photos.wellfound.com/startups/i/821636-f24e385de479c2634eef77d3e60832ee-medium_jpg.jpg?buster=1465913218",
+      "checked_at": "2026-12-11",
+      "source_sha256": "35fff97126b7f20498e451515962673f0bfba393796397a28334c521b6e54729"
+    },
+    {
+      "company": "Vinted",
+      "file": "vinted.png",
+      "page": "https://careers.vinted.com",
+      "url": "https://careers.vinted.com/icons/favicon.ico",
+      "checked_at": "2026-12-11",
+      "source_sha256": "9c4b3df134b4cad47023c0717e14fcfdd5116d9b3a9089ea404551dd57b54c8f"
     }
   ]
 }
