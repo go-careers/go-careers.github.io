@@ -296,6 +296,25 @@ try {
     assert.equal(await page.getByRole('heading', {name:'Key skills',exact:true}).count(), job.skills.length ? 1 : 0);
     assert.equal(await page.locator('dt').filter({hasText:/^Posted$/}).count(), job.posted_date ? 1 : 0);
   }
+  await page.goto(base + '/internships/');
+  const internshipCards = page.locator('[data-internships] .job-card:visible');
+  const regions = page.getByRole('group', {name: 'Internship location'});
+  await regions.getByRole('button', {name: 'India', exact: true}).click();
+  const indiaInterns = jobs.filter(job => job.employment_type === 'Internship');
+  assert.equal(await internshipCards.count(), indiaInterns.length);
+  if (indiaInterns.length) {
+    const employer = indiaInterns[0].company;
+    await page.getByRole('searchbox').fill(employer);
+    const resultsURL = page.url();
+    await internshipCards.first().locator('h3 a').click();
+    await page.getByRole('link', {name: '← Back to internships'}).click();
+    assert.equal(page.url(), resultsURL);
+    assert.equal(await page.getByRole('searchbox').inputValue(), employer);
+    await page.getByRole('searchbox').fill('no-such-internship-0000');
+    assert.equal(await internshipCards.count(), 0);
+    await page.getByRole('button', {name: 'Clear filters'}).click();
+    assert.ok(await internshipCards.count() >= indiaInterns.length);
+  }
   await noJS.goto(base);
   assert.equal(await noJS.locator('.job-card:visible').count(),jobs.length);
   assert.equal(await noJS.locator('#filters').isVisible(),false);

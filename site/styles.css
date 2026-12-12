@@ -218,6 +218,14 @@ button:disabled { opacity: .45; cursor: default; }
 #mark-applied[aria-pressed="true"] { background: var(--selected); border-color: #a88a23; }
 .collection-page h1, .guide-page h1 { margin: 0; font-size: clamp(30px, 4vw, 46px); line-height: 1.12; letter-spacing: -.045em; }
 .collection-summary { margin: 10px 0 22px; color: var(--muted); }
+.internship-results { padding-block: 24px 48px; }
+.internship-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 16px; }
+.internship-toolbar h2 { margin: 0; font-size: 22px; letter-spacing: -.04em; }
+.internship-toolbar p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+.internship-regions { display: flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.internship-regions button { min-height: 44px; padding-inline: 16px; border: 0; border-radius: 7px; background: transparent; font-weight: 600; }
+.internship-regions button:hover { background: var(--hover); }
+.internship-regions button[aria-pressed="true"] { color: white; background: var(--brand-ink); }
 .relocation-page { padding-block: 24px 48px; }
 .relocation-hero { display: grid; grid-template-columns: 1.16fr 1fr; overflow: hidden; background: #fff3cb; border-radius: 16px; }
 .relocation-intro { align-self: center; padding: clamp(24px, 2.8vw, 42px); }
@@ -435,6 +443,8 @@ button:disabled { opacity: .45; cursor: default; }
 @media (max-width: 720px) {
   .hero-inner { grid-template-columns: minmax(0, 1fr); }
   .intro h1 em { display: inline; white-space: nowrap; }
+}
+@media (max-width: 800px) {
   .nav { min-height: 68px; gap: 8px; }
   .nav nav { flex: 1; }
   .nav .nav-item { flex: 1; flex-direction: column; gap: 3px; padding: 4px 5px; font-size: 12px; line-height: 1.15; }
@@ -450,6 +460,7 @@ button:disabled { opacity: .45; cursor: default; }
   .relocation-search .ui-icon { display: none; }
 }
 @media (max-width: 480px) {
+  .board-label-suffix { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .board-tabs { gap: 8px; }
   .view-bar { column-gap: 6px; }
   .nav-suffix { display: none; }
@@ -471,11 +482,13 @@ button:disabled { opacity: .45; cursor: default; }
 @media (max-width: 420px) {
   .brand-copy { display: none; }
 }
+@media (max-width: 400px) {
+  #filter-toggle svg { display: none; }
+}
 @media (max-width: 360px) {
   .board-tabs { gap: 6px; }
   .board-tabs :is(a, button) { padding-inline: 0; }
   #saved-count { position: absolute; clip-path: inset(50%); }
-  #filter-toggle svg { display: none; }
   .search-bar .button { padding-inline: 8px; }
   .search-icon { display: none; }
   .quick-searches { gap: 4px; }
@@ -493,17 +506,26 @@ button:disabled { opacity: .45; cursor: default; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 
-@media (min-width: 901px) and (max-width: 1024px) {
+@media (min-width: 901px) and (max-width: 1100px) {
   .nav .nav-item { padding-inline: 12px; }
 }
-@media (min-width: 721px) and (max-width: 780px) {
+@media (min-width: 801px) and (max-width: 1000px) {
   .nav .brand-copy { display: none; }
 }
-@media (max-width: 420px) {
+@media (max-width: 576px) {
+  .nav-suffix { display: none; }
   .nav-full { display: none; }
   .nav-compact { display: inline; }
   .nav nav { gap: 0; padding: 2px; }
   .nav .nav-item { flex: 1 0 auto; min-width: 44px; padding-inline: 2px; }
+}
+@media (max-width: 389px) {
+  .nav { flex-wrap: wrap; padding-block: 4px; }
+  .nav .brand { min-height: 32px; }
+  .nav .brand-logo { width: 26px; height: 26px; }
+  .nav .brand-copy { display: inline; }
+  .nav nav { flex-basis: 100%; padding: 1px; }
+  .nav .nav-item { padding-inline: 1px; }
 }
 
 /* The practice list uses a neutral light surface and the board's warm yellow accent. */

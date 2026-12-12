@@ -52,6 +52,7 @@
     share.addEventListener("click", async () => {
       const sharedURL = new URL(location.href);
       sharedURL.searchParams.delete('return');
+      sharedURL.searchParams.delete('from');
       sharedURL.hash = '';
       try {
         await navigator.clipboard.writeText(sharedURL.href);
@@ -62,15 +63,23 @@
     });
   }
   const detail = document.querySelector(".detail-page");
-  function setReturnQuery(link) {
+  function setReturnQuery(link, source) {
     const url = new URL(link.href);
+    if (source) url.searchParams.set('from', source);
     if (location.search) url.searchParams.set('return', location.search);
     else url.searchParams.delete('return');
     if (link.href !== url.href) link.href = url.href;
   }
   if (detail) {
-    const returnQuery = new URLSearchParams(location.search).get("return");
-    if (returnQuery?.startsWith("?")) {
+    const params = new URLSearchParams(location.search);
+    const returnQuery = params.get("return");
+    if (params.get('from') === 'internships') {
+      const back = detail.querySelector('.back-link');
+      const url = new URL('../../internships/', location.href);
+      if (returnQuery?.startsWith('?')) url.search = returnQuery;
+      back.href = url.href;
+      back.textContent = '← Back to internships';
+    } else if (returnQuery?.startsWith("?")) {
       const back = detail.querySelector(".back-link");
       const fromSaved = new URLSearchParams(returnQuery).get('saved') === '1';
       const url = new URL(fromSaved ? document.querySelector('.saved-nav').href : back.href);
@@ -103,6 +112,62 @@
   const list = byId("job-list");
   if (!list) {
     if (detail) setInterval(checkDetail, 60000);
+    const internshipForm = byId('internship-search');
+    if (internshipForm) {
+      const cards = [...document.querySelectorAll('[data-internships] .job-card')];
+      const query = byId('internship-query');
+      const regions = byId('internship-regions');
+      const empty = byId('internship-empty');
+      const clear = empty.querySelector('button');
+      function showInternships() {
+        const params = new URLSearchParams(location.search);
+        const value = params.get('q') || '';
+        if (query.value !== value) query.value = value;
+        const words = value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+        const region = ['india', 'abroad'].includes(params.get('region')) ? params.get('region') : '';
+        const date = today();
+        let active = 0, visible = 0;
+        for (const card of cards) {
+          const open = activeOn(card, date);
+          if (open) active++;
+          const place = card.hasAttribute('data-abroad') ? 'abroad' : 'india';
+          card.hidden = !open || (region && region !== place) || !words.every(word => card.dataset.search.includes(word));
+          if (!card.hidden) {
+            visible++;
+            for (const link of card.querySelectorAll('a')) setReturnQuery(link, 'internships');
+          }
+        }
+        for (const button of regions.querySelectorAll('button')) button.setAttribute('aria-pressed', String(button.dataset.region === region));
+        byId('internship-count').textContent = visible + (visible === 1 ? ' opening' : ' openings') + ' · Newest added first';
+        empty.hidden = visible > 0;
+        empty.querySelector('p').textContent = active ? 'No internships match these filters.' : 'No open internships right now.';
+        clear.hidden = !active;
+        if (!active) markClosedPage();
+      }
+      function filterInternships(region) {
+        const url = new URL(location.href);
+        if (query.value) url.searchParams.set('q', query.value);
+        else url.searchParams.delete('q');
+        if (region !== undefined) {
+          if (region) url.searchParams.set('region', region);
+          else url.searchParams.delete('region');
+        }
+        if (url.href !== location.href) history.replaceState(null, '', url);
+        showInternships();
+      }
+      query.addEventListener('input', () => filterInternships());
+      internshipForm.addEventListener('submit', event => { event.preventDefault(); filterInternships(); });
+      regions.addEventListener('click', event => {
+        const button = event.target.closest('button');
+        if (button) filterInternships(button.dataset.region);
+      });
+      clear.addEventListener('click', () => { query.value = ''; filterInternships(''); query.focus(); });
+      internshipForm.hidden = regions.hidden = false;
+      showInternships();
+      window.addEventListener('pageshow', showInternships);
+      window.addEventListener('popstate', showInternships);
+      setInterval(showInternships, 60000);
+    }
     const destination = byId('destination');
     if (destination) {
       if (new URLSearchParams(location.search).get('saved') === '1') {

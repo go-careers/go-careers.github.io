@@ -117,6 +117,8 @@ The CSV is public repository content. Keep only information intended for job see
 
 ## Rolling one-month feed
 
+The [Internships section](https://go-careers.github.io/internships/) combines active India listings classified as internships with overseas internships that qualify for the relocation board. Both link to the original Go Careers detail page and use the same bookmarks and expiry dates.
+
 Only postings from one calendar month ago through today (inclusive, Asia/Kolkata) appear. For example, 16 November keeps 16 October onward. Month ends clamp to the previous month's last day; this is not a fixed 30-day window. Original publication dates determine age. Verification, collection and modification timestamps never extend it. Undated postings are excluded until a reliable in-window publication date is established. Employer closing dates can expire a role earlier; future postings stay hidden until their publication day.
 
 The daily-jobs skill runs these commands before sourcing and again before final validation:

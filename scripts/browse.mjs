@@ -11,6 +11,12 @@ export const roleTopics = [
 ];
 const metros = new Set(['bengaluru', 'chennai', 'delhi-ncr', 'hyderabad', 'mumbai', 'pune']);
 
+export function isInternship(job) {
+  if (job.employment_type) return job.employment_type === 'Internship';
+  // Overseas records historically describe the employment type in the title.
+  return Boolean(job.country && /\b(?:intern|internship)s?\b/i.test(job.title));
+}
+
 export function browseCollections(jobs, places) {
   const byLocation = new Map();
   for (const job of jobs) {
@@ -25,7 +31,7 @@ export function browseCollections(jobs, places) {
   }));
   collections.push({
     slug: 'engineering-internships-india', label: 'Engineering internships', heading: 'Startup engineering internships in India',
-    group: 'Role', jobs: jobs.filter(job => job.employment_type === 'Internship'),
+    group: 'Role', jobs: jobs.filter(isInternship),
   }, {
     slug: 'remote-startup-jobs-india', label: 'Remote in India', heading: 'Remote startup tech jobs in India',
     group: 'Location', jobs: byLocation.get('remote') || [],

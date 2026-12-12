@@ -17,7 +17,7 @@ try {
   const nav = page.getByRole('navigation', {name:'Main navigation'});
   for (const width of [1440, 390]) {
     await page.setViewportSize({width, height:812});
-    for (const name of ['Applications', 'Saved jobs', 'Browse jobs', 'Jobs abroad with relocation', 'Browse jobs']) {
+    for (const name of ['Applications', 'Saved jobs', 'Internships', 'Browse jobs', 'Jobs abroad with relocation', 'Browse jobs']) {
       const link = nav.getByRole('link', {name, exact:true});
       if (width === 390) {
         await link.focus();
@@ -200,7 +200,7 @@ try {
     assert.ok(await page.evaluate(() => {
       const header = document.querySelector('.brand').getBoundingClientRect();
       const nav = document.querySelector('.nav nav').getBoundingClientRect();
-      return document.documentElement.scrollWidth <= innerWidth && header.right <= nav.left && nav.right <= innerWidth;
+      return document.documentElement.scrollWidth <= innerWidth && (header.right <= nav.left || header.bottom <= nav.top) && nav.right <= innerWidth;
     }), 'Navigation or cards overflow at ' + width);
     if (jobs.length) assert.ok(await page.locator('#abroad-query').evaluate(input => {
       const ctx = document.createElement('canvas').getContext('2d');

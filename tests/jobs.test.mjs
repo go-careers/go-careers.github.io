@@ -206,6 +206,29 @@ test("real builds create static detail pages, canonical URLs and sitemap while e
     await rm(output, { recursive: true, force: true });
   }
 });
+test("Internships combines live India and relocation roles at their original detail URLs", async t => {
+  const output = await mkdtemp(join(tmpdir(), 'go-careers-internships-'));
+  t.after(() => rm(output, { recursive: true, force: true }));
+  const base = 'https://example.com/board/';
+  const india = { ...row, employment_type: 'Internship', ingested_at: '2026-11-15T09:00:00Z' };
+  const abroad = { id: 'example-intern', title: 'Intern, Platform', company: 'Example', city: 'Paris', country: 'FR',
+    description: 'Test platform changes.', relocation_support: 'Moving allowance.', visa_support: 'Visa assistance.',
+    posted_date: '2026-11-01', verified_date: '2026-11-16', ingested_at: '2026-11-16T09:00:00Z', source_url: 'https://example.com/intern' };
+  const options = { output, siteURL: base, today: '2026-11-16', csv: csv(india, { ...row, id: 'senior', apply_url: 'https://example.com/senior' }),
+    relocationJobs: [abroad, { ...abroad, id: 'lead', title: 'International Platform Lead', source_url: 'https://example.com/lead' }] };
+  const read = path => readFile(join(output, path), 'utf8');
+  await build(options);
+  const page = await read('internships/index.html');
+  assert.match(page, /rel="canonical" href="https:\/\/example.com\/board\/internships\/"/);
+  assert.deepEqual([...page.matchAll(/<article class="job-card"[^>]* data-id="([^"]+)"/g)].map(match => match[1]), ['relocation/example-intern', 'frontend-1']);
+  assert.ok(page.includes('href="../relocation/example-intern/"') && page.includes('href="../jobs/frontend-1/"'));
+  assert.ok((await read('sitemap.xml')).includes('<loc>' + base + 'internships/</loc>'));
+  await build({ ...options, today: '2026-12-02' });
+  const empty = await read('internships/index.html');
+  assert.ok(empty.includes('noindex') && !empty.includes('<article class="job-card"'));
+  assert.ok((await read('index.html')).includes('href="internships/"'));
+  assert.ok(!(await read('sitemap.xml')).includes('<loc>' + base + 'internships/</loc>'));
+});
 test("search destinations and breadcrumbs follow the live feed on project subpaths", async (t) => {
   const output = await mkdtemp(join(tmpdir(), "gocareers-discovery-"));
   t.after(() => rm(output, { recursive: true, force: true }));
