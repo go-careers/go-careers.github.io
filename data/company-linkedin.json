@@ -1910,6 +1910,36 @@
       "company_id": "82019287",
       "source_url": "https://www.linkedin.com/company/apnamart-hq",
       "checked_at": "2026-12-12"
+    },
+    {
+      "company": "Bluebex",
+      "company_id": "92598698",
+      "source_url": "https://www.linkedin.com/company/bluebex",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "company": "Surgy Health",
+      "company_id": "54290886",
+      "source_url": "https://www.linkedin.com/company/surgy-health",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "company": "ValidRaise Ventures",
+      "company_id": "144835918",
+      "source_url": "https://www.linkedin.com/company/validraise-ventures",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "company": "QualifyCode",
+      "company_id": "139484484",
+      "source_url": "https://www.linkedin.com/company/qualifycode",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "company": "TheMoonDevs",
+      "company_id": "98855221",
+      "source_url": "https://www.linkedin.com/company/themoondevs",
+      "checked_at": "2026-12-12"
     }
   ]
 }

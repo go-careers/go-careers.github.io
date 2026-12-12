@@ -1,0 +1,224 @@
+{
+  "status": "complete",
+  "run_date": "2026-12-12",
+  "started_at": "2026-12-12T16:58:10.947621+00:00",
+  "target": 50,
+  "scope": "Engineering internships only",
+  "previous_run": "data/job-runs/2026-12-12T08-50-08Z.json",
+  "search_window": {
+    "initial_start": "2026-12-12T09:09:06.149067+00:00",
+    "end": "2026-12-12",
+    "expanded_start": "2026-11-12"
+  },
+  "added_ids": [
+    "bluebex-software-engineer-intern-23153a",
+    "bluebex-ai-ml-intern-ed350b",
+    "surgy-health-sh-pei-2026-01",
+    "validraise-ventures-5153854",
+    "qualifycode-5094903",
+    "themoondevs-vibe-coder-intern-ui-ux-focus-d78cbf"
+  ],
+  "relocation_additions": [],
+  "added_count": 6,
+  "combined_added_count": 6,
+  "target_met": false,
+  "ingested_at": "2026-12-12T17:08:14.946869+00:00",
+  "relocation_added_count": 0,
+  "relocation_destinations": {},
+  "updated_ids": [],
+  "flagged_existing_ids": [],
+  "new_companies": [
+    "Bluebex",
+    "Surgy Health",
+    "ValidRaise Ventures",
+    "QualifyCode",
+    "TheMoonDevs"
+  ],
+  "companies_represented": [
+    "Bluebex",
+    "QualifyCode",
+    "Surgy Health",
+    "TheMoonDevs",
+    "ValidRaise Ventures"
+  ],
+  "added_company_count": 5,
+  "dated_recent_ids": [
+    "bluebex-software-engineer-intern-23153a",
+    "bluebex-ai-ml-intern-ed350b",
+    "surgy-health-sh-pei-2026-01",
+    "validraise-ventures-5153854",
+    "qualifycode-5094903",
+    "themoondevs-vibe-coder-intern-ui-ux-focus-d78cbf"
+  ],
+  "undated_discovery_ids": [],
+  "experience_coverage": {
+    "internships": [
+      "bluebex-software-engineer-intern-23153a",
+      "bluebex-ai-ml-intern-ed350b",
+      "surgy-health-sh-pei-2026-01",
+      "validraise-ventures-5153854",
+      "qualifycode-5094903",
+      "themoondevs-vibe-coder-intern-ui-ux-focus-d78cbf"
+    ],
+    "employer_specified_years": []
+  },
+  "retention": {
+    "initial": {
+      "run_date": "2026-12-12",
+      "cutoff": "2026-11-12",
+      "before": 346,
+      "remaining": 346,
+      "removed": [],
+      "dry_run": false
+    },
+    "final": {
+      "run_date": "2026-12-12",
+      "cutoff": "2026-11-12",
+      "before": 352,
+      "remaining": 352,
+      "removed": [],
+      "dry_run": false
+    },
+    "archived_by_reason": {}
+  },
+  "sources": [
+    {
+      "type": "Firecrawl Search",
+      "queries": [
+        {
+          "q": "site:wellfound.com/jobs Bengaluru India paid software engineering intern full-stack machine learning intern startup December 2026 posted December Hyderabad Pune India",
+          "urls": [
+            "https://wellfound.com/jobs/5137293-software-engineering-intern",
+            "https://wellfound.com/jobs/4985505-software-development-engineer-interns",
+            "https://wellfound.com/jobs/3347585-3-ml-intern",
+            "https://wellfound.com/jobs",
+            "https://wellfound.com/jobs/4675504-full-stack-developer-intern",
+            "https://wellfound.com/jobs/248309-ai-software-engineer",
+            "https://wellfound.com/jobs/4716475-ai-ml-engineer-intern",
+            "https://wellfound.com/jobs/4201372-ai-software-engineer-founding-team"
+          ]
+        },
+        {
+          "q": "site:wellfound.com/jobs December 2026 India founding engineer internship backend intern remote frontend mobile intern startup Mumbai Delhi Chennai",
+          "urls": [
+            "https://wellfound.com/jobs/4851892-full-stack-developer-intern-ai-frontend-backend",
+            "https://wellfound.com/jobs/3792825-backend-engineer-intern",
+            "https://wellfound.com/jobs/4897528-full-stack-developer-internship",
+            "https://wellfound.com/jobs/4443277-full-stack-developer-customer-success-associate-code-connect-conquer-clone",
+            "https://wellfound.com/jobs/2806719-product-engineer-internship",
+            "https://wellfound.com/jobs/3891116-backend-interns",
+            "https://wellfound.com/jobs/4218469-mobile-application-developer-intern-flutter-react-native",
+            "https://wellfound.com/jobs/2878516-backend-intern",
+            "https://wellfound.com/jobs/3627614-backend-developer-intern",
+            "https://wellfound.com/jobs/4696215-full-stack-software-engineer-ai-native-remote-full-time-3-yrs-12-14-lpa-base"
+          ]
+        },
+        {
+          "q": "engineering internship startups Netherlands UK Singapore New Zealand Australia Berlin Paris intern \"relocation\" housing stipend software engineering December 2026 careers paid international interns",
+          "urls": []
+        }
+      ]
+    },
+    {
+      "type": "Firecrawl Map",
+      "urls": [
+        "https://surgy.health/careers",
+        "https://careers.bluebex.com"
+      ]
+    },
+    {
+      "type": "Firecrawl Scrape",
+      "urls": [
+        "https://careers.bluebex.com/jobs/software-engineer-intern-23153a",
+        "https://surgy.health/careers/product-engineer-intern",
+        "https://wellfound.com/jobs/5094903-software-engineering-intern"
+      ]
+    },
+    {
+      "type": "Employer and ATS verification",
+      "urls": [
+        "https://careers.bluebex.com/jobs/software-engineer-intern-23153a",
+        "https://careers.bluebex.com/jobs/software-engineer-intern-23153a?tab=apply",
+        "https://careers.bluebex.com/jobs/ai-ml-intern-ed350b",
+        "https://careers.bluebex.com/jobs/ai-ml-intern-ed350b?tab=apply",
+        "https://surgy.health/careers/product-engineer-intern",
+        "https://wellfound.com/jobs/5153854-backend-developer-intern",
+        "https://wellfound.com/jobs/5094903-software-engineering-intern",
+        "https://wellfound.com/jobs/5256795-ui-ux-designer-intern-vibe-coding-experience-clone",
+        "https://portal.themoondevs.com/apply/vibe-coder-intern-ui-ux-focus-d78cbf",
+        "https://qualifycode.com/careers",
+        "https://www.skybornrobotics.com/careers/intern-or-co-op/",
+        "https://api.ashbyhq.com/posting-api/job-board/sentry"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://wellfound.com/jobs/5105620-jr-mern-developer-intern-react-native",
+      "reason": "Employer’s November application deadline has passed."
+    },
+    {
+      "url": "https://wellfound.com/jobs/3534348-software-developer-frontend-intern-1-b-tech-2027-28",
+      "reason": "Reposted vacancy. Original date not established."
+    },
+    {
+      "url": "https://wellfound.com/jobs/3627614-backend-developer-intern",
+      "reason": "Reposted vacancy. Original date not established."
+    },
+    {
+      "url": "https://wellfound.com/jobs/2855372-full-stack-developer-intern",
+      "reason": "Reposted vacancy. Original date not established."
+    },
+    {
+      "url": "https://wellfound.com/jobs/4443277-full-stack-developer-customer-success-associate-code-connect-conquer-clone",
+      "reason": "Reposted vacancy with no verified original date."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5137293-software-engineering-intern",
+      "reason": "Already curated."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5105919-robotics-engineering-intern",
+      "reason": "Robotics internship is already on the board."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5288084-next-js-developer-intern-clone",
+      "reason": "The posting names a different hiring entity."
+    },
+    {
+      "url": "https://www.skybornrobotics.com/careers/intern-or-co-op/",
+      "reason": "Move assistance mentioned, but no current original publication date."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5147924-software-engineer-intern",
+      "reason": "US-only hiring terms."
+    }
+  ],
+  "shortfall_reason": "Internship-only refresh. Six distinct openings met the freshness, eligibility and application checks.",
+  "source_limitations": [
+    "The relocation search across Singapore, Europe, New Zealand and Australia yielded no additional dated opening with verified international moving support."
+  ],
+  "active_listings": 352,
+  "total_listings": 352,
+  "active_companies": 170,
+  "relocation_active": 56,
+  "relocation_total": 80,
+  "completed_at": "2026-12-12T17:09:35.950336+00:00",
+  "publication_status": "Validated for publication through the GitHub Pages workflow for this commit.",
+  "finished_at": "2026-12-12T17:09:35.950336+00:00",
+  "validation": {
+    "npm run check": "Passed tests, CSV validation and static build.",
+    "git diff --check": "Passed.",
+    "data_checks": "Archived rows and all retained rows agree with the previous commit. New source records and job-specific application links agree with the rendered pages.",
+    "browser": "India and relocation Chromium suites passed. All six new internships rendered at 390px and 1440px, with working card navigation, logos and expected outgoing URLs."
+  },
+  "active_internships": {
+    "india": 25,
+    "relocation": 1,
+    "combined": 26
+  },
+  "source_coverage": {
+    "note": "Published source and application URLs are preserved per role in data/job-sources.json.",
+    "public_source_urls_retrieved": 97
+  }
+}

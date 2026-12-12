@@ -2498,6 +2498,46 @@
       "url": "https://photos.wellfound.com/startups/i/8289777-4ec7dfb7e83ba91e587db3315b29d781-medium_jpg.jpg?buster=1742707430",
       "checked_at": "2026-12-12",
       "source_sha256": "451cf3df68b11926e36fed5728818661c183a2db5ae2d00542bc2b27804defbd"
+    },
+    {
+      "company": "Bluebex",
+      "file": "bluebex.png",
+      "page": "https://www.bluebex.com/",
+      "url": "https://www.bluebex.com/bluebex-logo.png",
+      "checked_at": "2026-12-12",
+      "source_sha256": "4c9f3bc94f8f01f32c7c38ebe4e3e3fa5a105cf34c679e8bc90e7662721d77f6"
+    },
+    {
+      "company": "Surgy Health",
+      "file": "surgy-health.png",
+      "page": "https://surgy.health/careers/product-engineer-intern",
+      "url": "https://surgy.health/favicon.png",
+      "checked_at": "2026-12-12",
+      "source_sha256": "69ce3efa5269e55913e65716e270d9fcdef64a5c913c0af530c1c98205b5745e"
+    },
+    {
+      "company": "ValidRaise Ventures",
+      "file": "validraise-ventures.png",
+      "page": "https://wellfound.com/jobs/5153854-backend-developer-intern",
+      "url": "https://photos.wellfound.com/startups/i/11528227-6435a6ac056a0ae71d4489c51e3751ea-medium_jpg.jpg?buster=1796124851",
+      "checked_at": "2026-12-12",
+      "source_sha256": "6fc8fd5ecaea534e6d69310194df04a98b47e1db48636a20954bd87b220f2ff8"
+    },
+    {
+      "company": "QualifyCode",
+      "file": "qualifycode.png",
+      "page": "https://wellfound.com/jobs/5094903-software-engineering-intern",
+      "url": "https://photos.wellfound.com/startups/i/11425661-08f3fb0fb93bffd6c47269e4f3dbac6f-medium_jpg.jpg?buster=1794784000",
+      "checked_at": "2026-12-12",
+      "source_sha256": "9e6424570bce4db99a5969a863e475c1005bd5083ca50a3519e2705421ff61c4"
+    },
+    {
+      "company": "TheMoonDevs",
+      "file": "themoondevs.png",
+      "page": "https://wellfound.com/jobs/5256795-ui-ux-designer-intern-vibe-coding-experience-clone",
+      "url": "https://photos.wellfound.com/startups/i/9540189-bc6f9c9407865701631890b7744c4e35-medium_jpg.jpg?buster=1684171393",
+      "checked_at": "2026-12-12",
+      "source_sha256": "1afa5c9c347141a3038da0c9f8ca97939f6cd0f8e93954351093bc28bb751a08"
     }
   ]
 }

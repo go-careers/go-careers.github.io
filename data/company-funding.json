@@ -5989,6 +5989,112 @@
         ],
         "note": "The company operates its own retail platform. Its Series C financing included Accel, Fundamentum and Peak XV. Its company profile identifies a privately held business."
       }
+    },
+    {
+      "company": "Bluebex",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.linkedin.com/company/bluebex",
+      "homepage": "https://www.bluebex.com/",
+      "category": "Enterprise software",
+      "checked_at": "2026-12-12",
+      "note": "The Bengaluru product and engineering company operates as Bluebex Software Private Limited. Its company profile identifies a privately held business.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://www.linkedin.com/company/bluebex",
+          "https://www.bluebex.com/privacy-policy",
+          "https://www.indiafilings.com/search/bluebex-software-private-limited-cin-U62099KA2024PTC184630",
+          "https://www.bluebex.com/products"
+        ],
+        "note": "The Bengaluru product and engineering company operates as Bluebex Software Private Limited. Its company profile identifies a privately held business."
+      }
+    },
+    {
+      "company": "Surgy Health",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.linkedin.com/company/surgy-health",
+      "homepage": "https://surgy.health/about",
+      "category": "Hospital software",
+      "checked_at": "2026-12-12",
+      "note": "The founder-led product business operates as Surgy Innovation Labs Private Limited. The employer identifies the founding team and the entity behind its hospital software.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://www.linkedin.com/company/surgy-health",
+          "https://surgy.health/about",
+          "https://surgy.health/terms"
+        ],
+        "note": "The founder-led product business operates as Surgy Innovation Labs Private Limited. The employer identifies the founding team and the entity behind its hospital software."
+      }
+    },
+    {
+      "company": "ValidRaise Ventures",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.linkedin.com/company/validraise-ventures",
+      "homepage": "https://validraise.com",
+      "category": "Fundraising software",
+      "checked_at": "2026-12-12",
+      "note": "The privately held venture operates its own fundraising software for founders. The employer profile identifies its founder and founding year.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://www.linkedin.com/company/validraise-ventures",
+          "https://validraise.com",
+          "https://wellfound.com/company/validraise-ventures"
+        ],
+        "note": "The privately held venture operates its own fundraising software for founders. The employer profile identifies its founder and founding year."
+      }
+    },
+    {
+      "company": "QualifyCode",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.linkedin.com/company/qualifycode",
+      "homepage": "https://qualifycode.com",
+      "category": "Hiring software",
+      "checked_at": "2026-12-12",
+      "note": "The early-stage partnership operates the QualifyCode hiring platform and describes its product engineering as in-house.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://www.linkedin.com/company/qualifycode",
+          "https://wellfound.com/company/qualifycode",
+          "https://qualifycode.com/careers"
+        ],
+        "note": "The early-stage partnership operates the QualifyCode hiring platform and describes its product engineering as in-house."
+      }
+    },
+    {
+      "company": "TheMoonDevs",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "source_url": "https://www.linkedin.com/company/themoondevs",
+      "homepage": "https://themoondevs.com",
+      "category": "Software development studio",
+      "checked_at": "2026-12-12",
+      "note": "The company identifies itself as a partnership. Its application portal names the founder backing its own technology studio and products.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://www.linkedin.com/company/themoondevs",
+          "https://portal.themoondevs.com/apply/vibe-coder-intern-ui-ux-focus-d78cbf",
+          "https://themoondevs.com"
+        ],
+        "note": "The company identifies itself as a partnership. Its application portal names the founder backing its own technology studio and products."
+      }
     }
   ]
 }

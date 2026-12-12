@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **12 December 2026 internship refresh** added six India internships across five companies. The [internships board](https://go-careers.github.io/internships/) now lists 25 India openings and one overseas opening with relocation support. [Refresh audit](data/job-runs/2026-12-12T16-58-10Z.json)
+
 The **12 December 2026 refresh** added **33 engineering openings across 16 companies**. The 24 India additions include an Apna Mart backend internship and a separate role for developers with 1–2 years of experience. The nine international relocation roles are in Lithuania (six), France (two) and the UK (one). The boards now have 346 active India jobs and 56 active relocation jobs. Twenty India listings aged out. [Refresh audit](data/job-runs/2026-12-12T08-50-08Z.json)
 
 The **11 December 2026 refresh** added **ten engineering openings across six companies**. Five are in India, from a paid Bengaluru internship to senior and staff roles. The relocation board added five Vinted openings in Lithuania with documented relocation support for hires moving from outside Europe. The boards now hold 342 active India jobs and 51 active relocation jobs. No listings aged out during this run. [Refresh audit](data/job-runs/2026-12-11T12-13-33Z.json)
