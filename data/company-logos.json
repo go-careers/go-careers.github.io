@@ -2482,6 +2482,22 @@
       "url": "https://careers.vinted.com/icons/favicon.ico",
       "checked_at": "2026-12-11",
       "source_sha256": "9c4b3df134b4cad47023c0717e14fcfdd5116d9b3a9089ea404551dd57b54c8f"
+    },
+    {
+      "company": "Photoroom",
+      "file": "photoroom.png",
+      "page": "https://www.photoroom.com/company",
+      "url": "https://www.photoroom.com/favicons/favicon-32x32.png",
+      "checked_at": "2026-12-12",
+      "source_sha256": "9d33100368af163ad9923631811291a8292e564a23908242d2771454255e46db"
+    },
+    {
+      "company": "Apna Mart",
+      "file": "apna-mart.png",
+      "page": "https://wellfound.com/jobs/5127102-sde-intern-backend-gurgaon",
+      "url": "https://photos.wellfound.com/startups/i/8289777-4ec7dfb7e83ba91e587db3315b29d781-medium_jpg.jpg?buster=1742707430",
+      "checked_at": "2026-12-12",
+      "source_sha256": "451cf3df68b11926e36fed5728818661c183a2db5ae2d00542bc2b27804defbd"
     }
   ]
 }

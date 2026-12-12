@@ -101,12 +101,12 @@
         "https://jobs.lever.co/hevodata",
         "https://www.crunchbase.com/organization/hevodata"
       ],
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-12",
       "note": "Latest disclosed round found is Series B; checked for later rounds and acquisition. Refers to Hevo Data, not the unrelated HEVO electric vehicle company.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.nasdaqprivatemarket.com/company/hevo/",
           "https://hevodata.com/blog/series-b-funding/"
@@ -141,12 +141,12 @@
       "source_url": "https://www.coherehealth.com/news/cohere-health-90m-series-c-ai-platform-expansion",
       "homepage": "https://www.coherehealth.com",
       "category": "AI for healthcare authorization",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-12",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.nasdaqprivatemarket.com/company/cohere-health/"
         ],
@@ -2212,12 +2212,12 @@
       "round_date": "2025-05-09",
       "source_url": "https://www.rippling.com/blog/series-g-fundraising-tender-offer",
       "additional_sources": [],
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-12",
       "note": "Latest supported named round in reviewed company/funding evidence and subsequent-change searches. Undisclosed means no current named round was established, not that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/rippling"
         ],
@@ -3231,12 +3231,12 @@
       "additional_sources": [
         "https://www.sigmoid.com/"
       ],
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-12",
       "note": "Sequoia Capital India funded the independent data engineering and analytics business.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-09",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/sigmoid-analytics",
           "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/?rand=23331",
@@ -3254,12 +3254,12 @@
       "additional_sources": [
         "https://www.zaubacorp.com/TECHDOME-SOLUTIONS-PRIVATE-LIMITED-U72900MP2020PTC053008"
       ],
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-12",
       "note": "Founder-led Indian private software company established in 2020. A named financing round was not established.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/techdome-solutions",
           "https://techdome.io/about",
@@ -3691,12 +3691,12 @@
       "additional_sources": [
         "https://www.disseqt.ai/investor"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-12",
       "note": "The independent AI assurance company raised an $8 million seed round led by Gresham House Ventures. Sure Valley Ventures identifies the investee and round.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/disseqt-ai",
           "https://www.svv.ai/news/disseqt8mseedround",
@@ -3922,12 +3922,12 @@
       "additional_sources": [
         "https://www.esper.io/about-us"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-12",
       "note": "The private device infrastructure startup raised a Series C. Nasdaq Private Market identifies the company as privately held.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/esperdev",
           "https://www.nasdaqprivatemarket.com/company/esper/",
@@ -3991,12 +3991,12 @@
       "additional_sources": [
         "https://www.linkedin.com/company/sahajsoftware"
       ],
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-12",
       "note": "Independent privately held software engineering company established by its founding team. No published named funding round was established.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/sahajsoftware",
           "https://sahaj.ai/people/founders/",
@@ -4500,12 +4500,12 @@
       "additional_sources": [
         "https://whatfix.com/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-12",
       "note": "Whatfix announced its $125 million Series E and continues to operate its enterprise software products under its own leadership.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-12",
         "sources": [
           "https://www.linkedin.com/company/whatfix",
           "https://whatfix.com/newsroom/press-releases/whatfix-raises-125-million-series-e/",
@@ -5196,9 +5196,9 @@
           "https://www.linkedin.com/company/amantyatech"
         ],
         "note": "The privately held Indian telecom software business develops and licenses its own technology. The company and its announcements did not identify a named financing round.",
-        "checked_at": "2026-12-10"
+        "checked_at": "2026-12-12"
       },
-      "checked_at": "2026-12-10"
+      "checked_at": "2026-12-12"
     },
     {
       "company": "Aviatrix",
@@ -5287,9 +5287,9 @@
           "https://www.cloudthat.com/"
         ],
         "note": "Founder Bhavesh Goswami leads the privately held cloud services company. No named financing was substantiated.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-12"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-12"
     },
     {
       "company": "ElevenLabs",
@@ -5967,6 +5967,27 @@
           "https://www.zaubacorp.com/ARIVEGURU-TECHNOLOGY-SOLUTIONS-PRIVATE-LIMITED-U72900KA2012PTC062219"
         ],
         "note": "The employer identifies as privately held and operates an agent software business in Bengaluru. Its Indian company registration is U72900KA2012PTC062219. No named funding round was established."
+      }
+    },
+    {
+      "company": "Apna Mart",
+      "stage": "Series C",
+      "eligible": true,
+      "source_url": "https://entrackr.com/news/apna-mart-raises-rs-120-cr-in-series-c-round-led-by-accel-fundamentum-12211453",
+      "homepage": "https://apnamart.in",
+      "category": "Retail technology",
+      "checked_at": "2026-12-12",
+      "note": "The company operates its own retail platform. Its Series C financing included Accel, Fundamentum and Peak XV. Its company profile identifies a privately held business.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-12",
+        "sources": [
+          "https://entrackr.com/news/apna-mart-raises-rs-120-cr-in-series-c-round-led-by-accel-fundamentum-12211453",
+          "https://in.linkedin.com/company/apnamart-hq",
+          "https://wellfound.com/jobs/5127102-sde-intern-backend-gurgaon"
+        ],
+        "note": "The company operates its own retail platform. Its Series C financing included Accel, Fundamentum and Peak XV. Its company profile identifies a privately held business."
       }
     }
   ]
