@@ -185,7 +185,19 @@ The existing `gocareers.in` domain points to a separate Vercel site. Its DNS and
 
 To release changes, review the verified listings and application links, then merge or push to `development-2`. Real jobs must have `is_demo=false`; keep only the CSV header for an empty board. The **CSV job board** workflow can also be run manually on the default branch. Its daily schedule hides jobs outside the one-month window or past employer expiry and releases eligible future-dated jobs; it does not source new listings. Set `ENABLE_CSV_SITE` to `false` to pause future publishing without taking the existing deployment offline.
 
-The daily jobs skill uses a separate research checkout. To publish a completed run, bring its CSV, evidence, run record, archives and company logos into `development-2` together. After Pages deploys, compare the first Recently added results with the newest run’s active IDs.
+### Twice-daily cloud refresh
+
+The [repository skill](.agents/skills/go-careers-daily-jobs/SKILL.md) and [cloud run instructions](.github/cloud-jobs.md) travel with the board. Job research runs in Codex Cloud using ChatGPT sign-in. The Pages workflow handles deployment and Telegram after a verified push. It never calls the OpenAI API. The schedule must be saved separately in a cloud-capable scheduler.
+
+1. In [Codex Cloud](https://chatgpt.com/codex/cloud), create and publish an environment for this repository with Node.js 22, access to public job sites and permission to push to `development-2`. Test it with “Run only the environment check in .github/cloud-jobs.md.” A dry run checks connectivity. Verify write access on the first real release.
+2. Save the bot token in [Actions secrets](https://github.com/go-careers/go-careers.github.io/settings/secrets/actions) as `TELEGRAM_BOT_TOKEN`. Give `@go_careers_blr_bot` permission to post to `@gocareers`. Keep the token out of the Cloud environment. Test the connection from **CSV job board → Run workflow** on `development-2` with **Check Telegram access only** selected. This checks identity and posting permission without sending a message or deploying.
+3. Where [Scheduled](https://learn.chatgpt.com/docs/automations) supports choosing the published Cloud environment, use that environment and set the schedule to **09:00 and 19:00 Asia/Kolkata every day**. The custom rule is `RRULE:FREQ=DAILY;BYHOUR=9,19;BYMINUTE=0;BYSECOND=0`. If the environment cannot be selected, the unattended setup is incomplete. A regular web chat with read-only GitHub access cannot publish the feed.
+
+Use this task prompt:
+
+> In Codex Cloud, run the full scheduled refresh and release from .github/cloud-jobs.md in go-careers/go-careers.github.io on development-2. Follow the repository job skill. Report the batch counts, published commit, Pages and Telegram results, and any blockers.
+
+Only a single validated push with a `Go Careers refresh:` commit triggers the announcement. Ordinary changes, preview runs, retention-only builds and empty batches stay silent. The workflow verifies the live Apply link for each new listing and records a `go-careers/telegram` commit status before attempting delivery. If delivery is uncertain, inspect the channel before posting manually. A rerun will skip a confirmed post and refuse to repeat an unconfirmed attempt.
 
 The deployment passes the Pages base URL into the generator for canonical links and a sitemap, including project-site subpaths. Root and job assets use relative paths. Custom domains are managed in Pages settings; the old root `CNAME` is not copied automatically.
 

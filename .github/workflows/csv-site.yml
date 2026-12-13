@@ -4,6 +4,11 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+    inputs:
+      check_bot:
+        description: Check Telegram access only, without posting or deploying
+        type: boolean
+        default: false
   schedule:
     - cron: "17 0 * * *"
 
@@ -17,16 +22,38 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      additions: ${{ steps.refresh.outputs.count }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Validate a cloud refresh against the previous feeds
+        id: refresh
+        if: >-
+          github.event_name == 'push' && github.ref_name == github.event.repository.default_branch &&
+          startsWith(github.event.head_commit.message, 'Go Careers refresh:')
+        run: |
+          test "$(git rev-parse HEAD^)" = "$BEFORE"
+          node scripts/job-refresh.mjs committed
+        env:
+          BEFORE: ${{ github.event.before }}
       - run: npm run check
+      - name: Test Telegram access without sending
+        if: inputs.check_bot && github.ref_name == github.event.repository.default_branch
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: node scripts/announce-refresh.mjs check-bot
 
   build_pages:
     needs: check
-    if: vars.ENABLE_CSV_SITE == 'true' && github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    if: >-
+      !inputs.check_bot && vars.ENABLE_CSV_SITE == 'true' &&
+      github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -57,3 +84,53 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  announce:
+    needs: [check, deploy]
+    if: needs.deploy.result == 'success' && needs.check.outputs.additions > 0
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      statuses: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify public listings and prepare the Telegram update
+        run: node scripts/announce-refresh.mjs verify "$RUNNER_TEMP/message.txt"
+      - name: Check bot permissions before attempting delivery
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: node scripts/announce-refresh.mjs check-bot
+      # A timeout can mean Telegram delivered the message but lost the response.
+      # Claim delivery before sending to prevent duplicate posts on reruns.
+      - name: Check for an earlier delivery attempt
+        id: claim
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          state=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/status" --jq '.statuses[] | select(.context=="go-careers/telegram") | .state')
+          if [[ "$state" == success ]]; then
+            echo "Already announced."
+          elif [[ -n "$state" ]]; then
+            echo "::error::Delivery previously attempted. Check @gocareers before any manual retry."
+            exit 1
+          else
+            gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f context=go-careers/telegram -f state=pending --silent
+            echo "send=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Post new listings to @gocareers
+        if: steps.claim.outputs.send == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: node scripts/announce-refresh.mjs send "$RUNNER_TEMP/message.txt"
+      - name: Record confirmed delivery
+        if: steps.claim.outputs.send == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f context=go-careers/telegram -f state=success --silent
