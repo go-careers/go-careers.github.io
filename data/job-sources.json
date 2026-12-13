@@ -20945,6 +20945,65 @@
         }
       },
       "id": "oribah-5137475"
+    },
+    {
+      "source_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936113002",
+      "application_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936113002",
+      "source_kind": "greenhouse",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs?content=true",
+      "source_title": "DataOps Engineer II",
+      "source_job_id": "8936113002",
+      "source_requisition": "D_Ops2",
+      "greenhouse_internal_id": 6580852002,
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-08T04:25:59-05:00",
+      "posted_date": "2026-12-08",
+      "checked_at": "2026-12-13T13:54:12.321148+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_sources": [
+        "https://www.linkedin.com/company/sigmoid-analytics",
+        "https://www.peakxv.com/companies/sigmoid",
+        "https://www.sigmoid.com/press-release/fundraise-from-sequoia-capital-india/"
+      ],
+      "note": "Private profile and Series B confirmed by company and investor. D_Ops2 is separate from D_Ops1 and the ML deployment role DO2.",
+      "id": "sigmoid-8936113002",
+      "title": "DataOps Engineer II",
+      "company": "Sigmoid",
+      "ownership_checked_at": "2026-12-13",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs?content=true"
+      ]
+    },
+    {
+      "source_title": "Manager, Applied AI Architects (India)",
+      "source_url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "application_url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee/application",
+      "source_job_id": "66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-02T09:57:00.967+00:00",
+      "posted_date": "2026-12-02",
+      "source_location": "Delhi, India",
+      "source_workplace": "Hybrid",
+      "source_commitment": "FullTime",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T13:51:13.259011+00:00",
+      "ownership_sources": [
+        "https://openai.com/our-structure/",
+        "https://openai.com/index/openai-submits-confidential-s-1/"
+      ],
+      "note": "Foundation-controlled group. Confidential IPO filing does not establish a listing. Manager owns technical outcomes for enterprise implementations.",
+      "id": "openai-66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "title": "Manager, Applied AI Architects",
+      "company": "OpenAI",
+      "ownership_checked_at": "2026-12-13",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
+      ]
     }
   ],
   "checked_at": "2026-11-23",
