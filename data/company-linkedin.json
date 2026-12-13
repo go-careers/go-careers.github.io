@@ -1940,6 +1940,36 @@
       "company_id": "98855221",
       "source_url": "https://www.linkedin.com/company/themoondevs",
       "checked_at": "2026-12-12"
+    },
+    {
+      "company": "The Data Family",
+      "company_id": "104184950",
+      "source_url": "https://www.linkedin.com/company/datafamily",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "company": "Emplay",
+      "company_id": "2435670",
+      "source_url": "https://www.linkedin.com/company/emplay-inc-",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "company": "Oribah",
+      "company_id": "145395254",
+      "source_url": "https://www.linkedin.com/company/oribah-inc",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "company": "Mistral AI",
+      "company_id": "94273421",
+      "source_url": "https://www.linkedin.com/company/mistralai",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "company": "Lovable",
+      "company_id": "101649602",
+      "source_url": "https://www.linkedin.com/company/lovable-dev",
+      "checked_at": "2026-12-13"
     }
   ]
 }

@@ -20783,6 +20783,168 @@
       "application_http_status": 200,
       "source_sha256": "6377a73efdea69c844ac8fcb95831cc1120a90daff0988f79eb9c9d5605d1c73",
       "employer_pay": "₹10,000–15,000/month"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Applied AI Engineer",
+      "source_title": "Applied AI Engineer",
+      "source_job_id": "bf036b23-cd23-46d0-a02f-4b1483f4698a",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+      "application_url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-03T04:00:05.649+00:00",
+      "posted_date": "2026-12-03",
+      "source_location": "Delhi, India",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:16:33.284584+00:00",
+      "source_sha256": "addfc806d79f745e83325774ff1737683f4e2351497730fe4eb407c959b1fe46",
+      "source_commitment": "FullTime",
+      "source_workplace": "Hybrid",
+      "id": "openai-bf036b23-cd23-46d0-a02f-4b1483f4698a"
+    },
+    {
+      "company": "Parspec",
+      "title": "Senior Machine Learning Engineer I",
+      "source_title": "Senior Machine Learning Engineer - 1",
+      "source_job_id": "6a101383-0a18-4a2e-8a39-71687ed34bec",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/parspec/6a101383-0a18-4a2e-8a39-71687ed34bec",
+      "application_url": "https://jobs.ashbyhq.com/parspec/6a101383-0a18-4a2e-8a39-71687ed34bec/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/parspec?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-04T17:50:49.840+00:00",
+      "posted_date": "2026-12-04",
+      "source_location": "Hybrid - Bangalore, India",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:13:42.441246+00:00",
+      "source_sha256": "8b44adbfb538075f684e51c91eb17c2e7a60723a752d2919624140fdafd87a1d",
+      "source_commitment": "FullTime",
+      "source_workplace": null,
+      "id": "parspec-6a101383-0a18-4a2e-8a39-71687ed34bec"
+    },
+    {
+      "company": "The Data Family",
+      "title": "Full-Stack AI Engineer",
+      "source_title": "Full-Stack AI Engineer",
+      "source_job_id": "5240770",
+      "source_kind": "employer-authored Wellfound",
+      "source_url": "https://wellfound.com/jobs/5240770-full-stack-ai-engineer",
+      "application_url": "https://wellfound.com/jobs/5240770-full-stack-ai-engineer",
+      "source_api": "https://wellfound.com/jobs/5240770-full-stack-ai-engineer",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-06T22:40:38Z",
+      "posted_date": "2026-12-06",
+      "source_location": "Karnataka, Delhi",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:12:11.149706+00:00",
+      "source_sha256": "7810632e645174195433441b6ab07318c6b92330ecc7cbc65f427a10bf7a914f",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 800000.0,
+          "maxValue": 1000000.0
+        }
+      },
+      "id": "the-data-family-5240770"
+    },
+    {
+      "company": "Emplay",
+      "title": "Agentic AI Automation Engineer",
+      "source_title": "Agentic AI Automation Engineer (Exp-2-3 yrs)",
+      "source_job_id": "5138044",
+      "source_kind": "employer-authored Wellfound",
+      "source_url": "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+      "application_url": "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+      "source_api": "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-26T11:57:35Z",
+      "posted_date": "2026-11-26",
+      "source_location": "Bengaluru",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:12:11.489158+00:00",
+      "source_sha256": "7617da18c8c0fc8e393a3c87efdc5c8204a954ee933463b8e08547e086f867ec",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 1000000.0,
+          "maxValue": 1300000.0
+        }
+      },
+      "id": "emplay-5138044"
+    },
+    {
+      "company": "QualifyCode",
+      "title": "Software Engineer",
+      "source_title": "Software Engineer",
+      "source_job_id": "5081971",
+      "source_kind": "employer-authored Wellfound",
+      "source_url": "https://wellfound.com/jobs/5081971-software-engineer",
+      "application_url": "https://wellfound.com/jobs/5081971-software-engineer",
+      "source_api": "https://wellfound.com/jobs/5081971-software-engineer",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-16T00:34:04Z",
+      "posted_date": "2026-11-16",
+      "source_location": "Mumbai",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:16:31.218528+00:00",
+      "source_sha256": "21df9a61afaf893abb7888363d5248f509eea1dd9093048da49f3e2c6950d71f",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 1200000.0,
+          "maxValue": 2000000.0
+        }
+      },
+      "additional_sources": [
+        "https://qualifycode.com/careers"
+      ],
+      "employer_requisition": "software-engineer",
+      "id": "qualifycode-5081971"
+    },
+    {
+      "company": "Oribah",
+      "title": "Founding Backend Engineer",
+      "source_title": "Founding Backend Engineer – Node.js / TypeScript, AWS, AI Platform",
+      "source_job_id": "5137475",
+      "source_kind": "employer-authored Wellfound",
+      "source_url": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "application_url": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "source_api": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-25T00:08:55Z",
+      "posted_date": "2026-11-25",
+      "source_location": "Bengaluru, Hyderabad, Chennai",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:16:32.225738+00:00",
+      "source_sha256": "f4cbd3f51a32c6b8e762fe3911fd49cddb43eb1e13309ec00f7088385ac432f1",
+      "source_salary": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 2500000.0,
+          "maxValue": 3500000.0
+        }
+      },
+      "id": "oribah-5137475"
     }
   ],
   "checked_at": "2026-11-23",

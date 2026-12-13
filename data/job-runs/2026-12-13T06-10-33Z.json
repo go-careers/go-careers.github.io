@@ -1,0 +1,582 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-13T06:10:33.119814+00:00",
+  "run_date": "2026-12-13",
+  "target": 50,
+  "scope": "Full-time engineering at AI product startups",
+  "previous_run": "data/job-runs/2026-12-12T16-58-10Z.json",
+  "search_window": {
+    "initial_start": "2026-12-12T17:09:35.950336+00:00",
+    "end": "2026-12-13",
+    "expanded_start": "2026-11-13"
+  },
+  "added_ids": [
+    "openai-bf036b23-cd23-46d0-a02f-4b1483f4698a",
+    "parspec-6a101383-0a18-4a2e-8a39-71687ed34bec",
+    "the-data-family-5240770",
+    "emplay-5138044",
+    "qualifycode-5081971",
+    "oribah-5137475"
+  ],
+  "relocation_additions": [
+    {
+      "company": "Mistral AI",
+      "title": "Applied AI Engineer, Prototyping",
+      "source_title": "Applied AI Engineer, Prototyping, Singapore",
+      "source_job_id": "ec25a439-6ebf-418a-bde0-38df0061a897",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897",
+      "application_url": "https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-11-30T16:59:03.469+00:00",
+      "posted_date": "2026-11-30",
+      "source_location": "Singapore",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:13:44.381706+00:00",
+      "source_sha256": "59869b2ef5072769e4ed680c2b4909cb74a84c9ca2499d35bd200a06becd61e2",
+      "source_commitment": "FullTime",
+      "source_workplace": null,
+      "id": "mistral-ai-ec25a439",
+      "ownership_sources": [
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "https://www.linkedin.com/company/mistralai",
+        "https://mistral.ai/careers/"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897",
+        "https://mistral.ai/careers/"
+      ],
+      "relocation_support": "Mistral’s global relocation benefits include moving expenses and settling-in services for employees and their families. The package varies by location.",
+      "visa_support": "Mistral includes visa sponsorship in its global benefits. Confirm the terms for this office.",
+      "source_experience": "2+ years building and deploying production AI systems."
+    },
+    {
+      "company": "Mistral AI",
+      "title": "Forward Deployed Machine Learning Engineer",
+      "source_title": "Forward Deployed Engineer MLE",
+      "source_job_id": "a993bc42-b443-48f5-ae58-f949a751a728",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728",
+      "application_url": "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-01T13:33:05.655+00:00",
+      "posted_date": "2026-12-01",
+      "source_location": "Paris",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:13:43.922226+00:00",
+      "source_sha256": "4e9144f179d49c1e14d095be0025638f4e351607b0bdfada946301d9d5eca7ff",
+      "source_commitment": "FullTime",
+      "source_workplace": null,
+      "id": "mistral-ai-a993bc42",
+      "ownership_sources": [
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "https://www.linkedin.com/company/mistralai",
+        "https://mistral.ai/careers/"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728",
+        "https://mistral.ai/careers/"
+      ],
+      "relocation_support": "Mistral’s global relocation benefits include moving expenses and settling-in services for employees and their families. The package varies by location.",
+      "visa_support": "Mistral includes visa sponsorship in its global benefits. Confirm the terms for this office.",
+      "source_experience": "2+ years as a technical individual contributor in data science or software engineering."
+    },
+    {
+      "company": "Mistral AI",
+      "title": "Applied Scientist, Frontier Post-Training",
+      "source_title": "Applied Scientist - Frontier Post-Training",
+      "source_job_id": "86fbdb15-278e-4b3d-a332-27dd6c889ec4",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4",
+      "application_url": "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-04T07:15:21.628+00:00",
+      "posted_date": "2026-12-04",
+      "source_location": "Paris",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:13:42.971454+00:00",
+      "source_sha256": "14d5e5f58a51b4ca420bd6226a679c9ed3e514dc1ebb16d9f9df9211ac4f6546",
+      "source_commitment": "FullTime",
+      "source_workplace": null,
+      "id": "mistral-ai-86fbdb15",
+      "ownership_sources": [
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "https://www.linkedin.com/company/mistralai",
+        "https://mistral.ai/careers/"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4",
+        "https://mistral.ai/careers/"
+      ],
+      "relocation_support": "Mistral’s global relocation benefits include moving expenses and settling-in services for employees and their families. The package varies by location.",
+      "visa_support": "Mistral includes visa sponsorship in its global benefits. Confirm the terms for this office.",
+      "source_experience": "Master’s or PhD in a relevant field and research experience in reinforcement learning for language models. No minimum years stated."
+    },
+    {
+      "company": "Mistral AI",
+      "title": "Research Engineer, Reinforcement Learning Systems",
+      "source_title": "Research Engineer, Reinforcement Learning Systems",
+      "source_job_id": "dff09cb5-0c21-4bec-971b-297225d5fbcd",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd",
+      "application_url": "https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-11-17T12:22:47.782+00:00",
+      "posted_date": "2026-11-17",
+      "source_location": "Paris",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:13:45.211284+00:00",
+      "source_sha256": "11171893bdc3253d75d7165cb66c0912247ed9a90eaec37fb45fcbd8434486f5",
+      "source_commitment": "FullTime",
+      "source_workplace": null,
+      "id": "mistral-ai-dff09cb5",
+      "ownership_sources": [
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "https://www.linkedin.com/company/mistralai",
+        "https://mistral.ai/careers/"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd",
+        "https://mistral.ai/careers/"
+      ],
+      "relocation_support": "Mistral’s global relocation benefits include moving expenses and settling-in services for employees and their families. The package varies by location.",
+      "visa_support": "Mistral includes visa sponsorship in its global benefits. Confirm the terms for this office.",
+      "source_experience": "Experience building distributed software and working with Python. Prior ML or reinforcement learning experience is optional."
+    },
+    {
+      "company": "Lovable",
+      "title": "Software Engineer, Coding Agents",
+      "source_title": "Software Engineer, Coding Agents",
+      "source_job_id": "e4ae710a-db50-4165-a7c8-a6a6cff020c5",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5",
+      "application_url": "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-08T16:25:07.144+00:00",
+      "posted_date": "2026-12-08",
+      "source_location": "London",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:14:47.587989+00:00",
+      "source_sha256": "3a27049db08b181a47ecb8d6fea005fd6ffa894ebf7c5e1226dac4a4db51132a",
+      "source_commitment": "FullTime",
+      "source_workplace": "OnSite",
+      "id": "lovable-e4ae710a",
+      "ownership_sources": [
+        "https://lovable.dev/blog/series-c",
+        "https://www.linkedin.com/company/lovable-dev",
+        "https://lovable.dev/careers"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5",
+        "https://lovable.dev/careers"
+      ],
+      "relocation_support": "Lovable offers help with international moves as a global employee benefit. Confirm the package for this office.",
+      "visa_support": "Ask the recruiter about work-permit sponsorship for this position.",
+      "source_experience": "Experience building and operating production agents. No minimum years stated."
+    },
+    {
+      "company": "Lovable",
+      "title": "Payments Engineer",
+      "source_title": "Payments Engineer",
+      "source_job_id": "8d462bf0-81a4-41b8-adcb-e83181178604",
+      "source_kind": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604",
+      "application_url": "https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true",
+      "source_publication_field": "Ashby publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-07T08:54:29.540+00:00",
+      "posted_date": "2026-12-07",
+      "source_location": "Stockholm",
+      "http_status": 200,
+      "application_http_status": 200,
+      "checked_at": "2026-12-13T06:14:48.350988+00:00",
+      "source_sha256": "4a9fe5fc830dfa4f9ca18d4bf4ec3d80138dacbc1110d553e7c764f59099d099",
+      "source_commitment": "FullTime",
+      "source_workplace": "OnSite",
+      "id": "lovable-8d462bf0",
+      "ownership_sources": [
+        "https://lovable.dev/blog/series-c",
+        "https://www.linkedin.com/company/lovable-dev",
+        "https://lovable.dev/careers"
+      ],
+      "moving_evidence": [
+        "https://jobs.ashbyhq.com/lovable/8d462bf0-81a4-41b8-adcb-e83181178604",
+        "https://lovable.dev/careers"
+      ],
+      "relocation_support": "Lovable offers help with international moves as a global employee benefit. Confirm the package for this office.",
+      "visa_support": "Ask the recruiter about work-permit sponsorship for this position.",
+      "source_experience": "Experience building and operating payment systems. No minimum years stated."
+    }
+  ],
+  "added_count": 6,
+  "relocation_added_count": 6,
+  "combined_added_count": 12,
+  "ingested_at": "2026-12-13T06:21:32.027615+00:00",
+  "target_met": false,
+  "new_companies": [
+    "The Data Family",
+    "Emplay",
+    "Oribah",
+    "Mistral AI",
+    "Lovable"
+  ],
+  "companies_represented": [
+    "Emplay",
+    "Lovable",
+    "Mistral AI",
+    "OpenAI",
+    "Oribah",
+    "Parspec",
+    "QualifyCode",
+    "The Data Family"
+  ],
+  "added_company_count": 8,
+  "dated_recent_ids": [
+    "openai-bf036b23-cd23-46d0-a02f-4b1483f4698a",
+    "parspec-6a101383-0a18-4a2e-8a39-71687ed34bec",
+    "the-data-family-5240770",
+    "emplay-5138044",
+    "qualifycode-5081971",
+    "oribah-5137475",
+    "mistral-ai-ec25a439",
+    "mistral-ai-a993bc42",
+    "mistral-ai-86fbdb15",
+    "mistral-ai-dff09cb5",
+    "lovable-e4ae710a",
+    "lovable-8d462bf0"
+  ],
+  "undated_discovery_ids": [],
+  "updated_ids": [],
+  "flagged_existing_ids": [],
+  "retention": {
+    "initial": {
+      "run_date": "2026-12-13",
+      "cutoff": "2026-11-13",
+      "before": 352,
+      "remaining": 334,
+      "removed": [
+        {
+          "id": "coderabbit-fec447fd-e473-4aa9-8dc5-e93bc262bf27",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "drivetrain-c34d9b57-56ac-41e0-986c-ccdb88ea6a85",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "fivetran-8201478003",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "suki-8026661003",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "decentro-3265562",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cypherock-wallet-2351282",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cypherock-wallet-644641",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "unnat-ai-solutions-5035446",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "unisouk-5044730",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "zentrades-5044777",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "rippling-6f5bd2a1-8d00-42ca-95a8-1e88c82352ca",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "hackerrank-8358510",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cohesity-r04736",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "firstwork-5360347f-4e6b-4dfe-8332-f9a4c8a691eb",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "cekura-122345",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "whatfix-fk0zc89",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "emergence-ai-4485739009",
+          "reason": "older-than-one-month"
+        },
+        {
+          "id": "emergence-ai-4486188009",
+          "reason": "older-than-one-month"
+        }
+      ],
+      "dry_run": false,
+      "archive": "data/job-archive/2026-12-13T06-09-42.222Z-520c69f4.json"
+    },
+    "final": {
+      "run_date": "2026-12-13",
+      "cutoff": "2026-11-13",
+      "before": 340,
+      "remaining": 340,
+      "removed": [],
+      "dry_run": false
+    },
+    "archived_by_reason": {
+      "older-than-one-month": 18
+    }
+  },
+  "experience_coverage": {
+    "india_stated_years": {
+      "parspec-6a101383-0a18-4a2e-8a39-71687ed34bec": [
+        "5",
+        ""
+      ],
+      "the-data-family-5240770": [
+        "2",
+        "4"
+      ],
+      "emplay-5138044": [
+        "2",
+        "3"
+      ],
+      "qualifycode-5081971": [
+        "1",
+        "4"
+      ],
+      "oribah-5137475": [
+        "6",
+        ""
+      ]
+    },
+    "india_unspecified": [
+      "openai-bf036b23-cd23-46d0-a02f-4b1483f4698a"
+    ],
+    "relocation": {
+      "mistral-ai-ec25a439": "2+ years building and deploying production AI systems.",
+      "mistral-ai-a993bc42": "2+ years as a technical individual contributor in data science or software engineering.",
+      "mistral-ai-86fbdb15": "Master’s or PhD in a relevant field and research experience in reinforcement learning for language models. No minimum years stated.",
+      "mistral-ai-dff09cb5": "Experience building distributed software and working with Python. Prior ML or reinforcement learning experience is optional.",
+      "lovable-e4ae710a": "Experience building and operating production agents. No minimum years stated.",
+      "lovable-8d462bf0": "Experience building and operating payment systems. No minimum years stated."
+    }
+  },
+  "relocation_destinations": {
+    "FR": 3,
+    "GB": 1,
+    "SE": 1,
+    "SG": 1
+  },
+  "sources": [
+    {
+      "type": "Firecrawl Search",
+      "searches": [
+        {
+          "query": "AI product startups India Bengaluru junior software engineer backend machine learning new grad inference December 2026 careers Sarvam AI Decagon Glean ElevenLabs",
+          "urls": [
+            "https://www.sarvam.ai/careers",
+            "https://www.glean.com/careers",
+            "https://elevenlabs.io/careers",
+            "https://www.sarvam.ai/careers/jobs/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+            "https://jobs.lsvp.com/jobs/sarvam-ai?jobTypes=Software+Engineer",
+            "https://abacus.ai/jobs",
+            "https://www.linkedin.com/company/sarvam-ai/jobs",
+            "https://jobs.nvidia.com/careers/job/893394392298?ncid=prsy-896405"
+          ]
+        },
+        {
+          "query": "Paris London Singapore Auckland Australia AI startup machine learning engineer relocation assistance visa moving package engineering December 2026 Photoroom Wayve Mistral AI Synthesia",
+          "urls": [
+            "https://mistral.ai/careers/",
+            "https://aistartupjobs.com/jobs/ai-engineer",
+            "https://nextleveljobs.eu/hiring/ai-startups",
+            "https://www.instagram.com/p/DgRSy8GgOPd/",
+            "https://au.indeed.com/q-482-visa,-sponsorship-ai-engineer-jobs.html",
+            "https://ai.engineer/",
+            "https://jaabz.com/jobs/machine-learning/relocation",
+            "https://www.oneroadmap.io/funded-startups/mistral-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Firecrawl Map",
+      "url": "https://www.sarvam.ai/careers"
+    },
+    {
+      "type": "Firecrawl Scrape",
+      "urls": [
+        "https://wellfound.com/jobs/5245403-founding-backend-engineer",
+        "https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5",
+        "https://jobs.ashbyhq.com/parspec/6a101383-0a18-4a2e-8a39-71687ed34bec"
+      ]
+    },
+    {
+      "type": "Direct public ATS and company sites",
+      "verified_urls": [
+        "https://api.ashbyhq.com/posting-api/job-board/Clera?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/ElevenLabs?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/amplitude?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/avoca?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/baseten?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/black-forest-labs?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/bland?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/bolna",
+        "https://api.ashbyhq.com/posting-api/job-board/cartesia?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/cognition",
+        "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/decagon?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/deepgram?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/deepjudge?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/deepl",
+        "https://api.ashbyhq.com/posting-api/job-board/dottxt?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/dust",
+        "https://api.ashbyhq.com/posting-api/job-board/elevenlabs?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/fieldguide?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/granola?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/harvey?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/kronus",
+        "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/langdock?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/langfuse?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/legora?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/lorikeet?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/lyzr?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/mercor?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/mistral.ai?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/modal?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/n8n?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/nabla",
+        "https://api.ashbyhq.com/posting-api/job-board/neara?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/nucleus?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/parloa?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/parspec?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/photoroom?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/poolside?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/recraft?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/refoldai?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/relevanceai?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/replit?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/rime?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/runway?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/sierra",
+        "https://api.ashbyhq.com/posting-api/job-board/smallest?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/speechmatics?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/sycamore?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/synthesia?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/trailhq?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/voize?includeCompensation=true",
+        "https://api.ashbyhq.com/posting-api/job-board/wayve",
+        "https://api.lever.co/v0/postings/drivetrain?mode=json",
+        "https://api.lever.co/v0/postings/hevodata?mode=json",
+        "https://api.lever.co/v0/postings/neuron7?mode=json",
+        "https://boards-api.greenhouse.io/v1/boards/alphasense/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/alphasenseindia/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/coherehealth/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/devrev/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/emergenceai/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/emergentlabsinc/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/enterpret/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/gongio/jobs?content=true",
+        "https://boards-api.greenhouse.io/v1/boards/labelbox/jobs?content=true",
+        "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/observeai/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/suki/jobs"
+      ],
+      "checked_at": "2026-12-13T06:21:32.027615+00:00"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://wellfound.com/jobs/5137711-founding-backend-engineer-node-js-typescript-aws-ai-platform-clone",
+      "reason": "Different job title and pay but the same employer JobPosting identifier as the selected Oribah requisition."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/lyzr/3e846469-5fce-4897-9d39-76752cd3baab",
+      "reason": "Matches the duties, location and experience of an archived Lyzr applied-AI architect position."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/neara/f4a27471-b8c0-4331-ae01-aba5caab1703",
+      "reason": "Australian relocation package verified, but original July posting is outside the active window."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mistral.ai/e84a6a9e-1e0b-4e69-9a78-24211001cff9",
+      "reason": "Conference recruitment for an Australian technical lead role previously advertised outside the window."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5206205-junior-forward-deployed-engineer",
+      "reason": "Existing Kodense employer requisition."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5162143-software-engineer",
+      "reason": "This QualifyCode requisition is in the US; the Mumbai opening has a different ID and pay."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5245403-founding-backend-engineer",
+      "reason": "The employer profile describes a public company. Conflicting ownership signals could not be resolved."
+    },
+    {
+      "url": "https://wellfound.com/jobs/5243417-gen-ai-contractor",
+      "reason": "Contract rather than full-time employment."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184",
+      "reason": "Conference posting overlaps the prototyping team’s regular APAC hiring. The dedicated Singapore vacancy was selected."
+    }
+  ],
+  "shortfall_reason": "Focused on distinct full-time AI product engineering jobs with verified applications and current posting dates.",
+  "source_limitations": [
+    "No additional qualifying relocation vacancy in Australia or New Zealand was verified in the window. Employer visa terms for the two Lovable roles require confirmation by the applicant.",
+    "Two previously active overseas listings also reached the end of the rolling window since the last snapshot."
+  ],
+  "active_listings": 340,
+  "total_listings": 340,
+  "active_companies": 167,
+  "relocation_active": 60,
+  "relocation_total": 86,
+  "completed_at": "2026-12-13T06:22:48.814297+00:00",
+  "publication_status": "Validated for publication through the GitHub Pages workflow for this commit.",
+  "finished_at": "2026-12-13T06:22:48.814297+00:00",
+  "validation": {
+    "npm run check": "Passed tests, CSV validation and static build.",
+    "git diff --check": "Passed.",
+    "data_checks": "Archived rows and all retained rows agree with the previous commit. New source records and job-specific application links agree with the rendered pages.",
+    "browser": "India and relocation Chromium suites passed. All 12 new jobs rendered at 390px and 1440px, with working card navigation, logos and expected outgoing URLs.",
+    "application_destinations": "Eight employer-hosted Ashby applications displayed an email input in Chromium. Four employer-authored Wellfound pages displayed Apply Now and named the position. Emplay also specifies email instructions."
+  }
+}

@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **13 December 2026 AI startup refresh** added 12 full-time engineering roles across eight companies. Six are in India, including roles at OpenAI and Parspec. Six offer international relocation: Mistral AI in Paris and Singapore, and Lovable in London and Stockholm. The boards have 340 active India jobs and 60 active relocation jobs. 18 India listings aged out. [Refresh audit](data/job-runs/2026-12-13T06-10-33Z.json)
+
 The **12 December 2026 internship refresh** added six India internships across five companies. The [internships board](https://go-careers.github.io/internships/) now lists 25 India openings and one overseas opening with relocation support. [Refresh audit](data/job-runs/2026-12-12T16-58-10Z.json)
 
 The **12 December 2026 refresh** added **33 engineering openings across 16 companies**. The 24 India additions include an Apna Mart backend internship and a separate role for developers with 1–2 years of experience. The nine international relocation roles are in Lithuania (six), France (two) and the UK (one). The boards now have 346 active India jobs and 56 active relocation jobs. Twenty India listings aged out. [Refresh audit](data/job-runs/2026-12-12T08-50-08Z.json)

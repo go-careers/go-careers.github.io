@@ -5837,7 +5837,7 @@
       "company": "Parspec",
       "stage": "Series A",
       "eligible": true,
-      "checked_at": "2026-12-06",
+      "checked_at": "2026-12-13",
       "source_url": "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
       "homepage": "https://www.parspec.io",
       "category": "Construction procurement software",
@@ -5849,7 +5849,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-06",
+        "checked_at": "2026-12-13",
         "sources": [
           "https://www.linkedin.com/company/parspec",
           "https://www.parspec.io/resources/parspec-raises-20-million-series-a",
@@ -6061,12 +6061,12 @@
       "source_url": "https://www.linkedin.com/company/qualifycode",
       "homepage": "https://qualifycode.com",
       "category": "Hiring software",
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-13",
       "note": "The early-stage partnership operates the QualifyCode hiring platform and describes its product engineering as in-house.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-12",
+        "checked_at": "2026-12-13",
         "sources": [
           "https://www.linkedin.com/company/qualifycode",
           "https://wellfound.com/company/qualifycode",
@@ -6094,6 +6094,150 @@
           "https://themoondevs.com"
         ],
         "note": "The company identifies itself as a partnership. Its application portal names the founder backing its own technology studio and products."
+      }
+    },
+    {
+      "company": "The Data Family",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "homepage": "https://data.family",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/14455834",
+      "additional_sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/14455834/persons-with-significant-control",
+        "https://www.linkedin.com/company/datafamily"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The UK register identifies an active private limited company and its individual controlling shareholder. Its product team builds TrustLayer.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://find-and-update.company-information.service.gov.uk/company/14455834",
+          "https://find-and-update.company-information.service.gov.uk/company/14455834/persons-with-significant-control",
+          "https://www.linkedin.com/company/datafamily"
+        ],
+        "note": "The UK register identifies an active private limited company and its individual controlling shareholder. Its product team builds TrustLayer."
+      }
+    },
+    {
+      "company": "Emplay",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "homepage": "https://www.emplay.net/",
+      "source_url": "https://www.linkedin.com/company/emplay-inc-",
+      "additional_sources": [
+        "https://www.emplay.net/about-us",
+        "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The privately held company builds the Zinger AI products. Its own team and hiring pages identify the operating business.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://www.linkedin.com/company/emplay-inc-",
+          "https://www.emplay.net/about-us",
+          "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs"
+        ],
+        "note": "The privately held company builds the Zinger AI products. Its own team and hiring pages identify the operating business."
+      }
+    },
+    {
+      "company": "Oribah",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "homepage": "https://oribah.com",
+      "source_url": "https://www.linkedin.com/company/oribah-inc",
+      "additional_sources": [
+        "https://wellfound.com/company/oribah",
+        "https://oribah.com"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The employer identifies Oribah Inc. as its founder-led Delaware company. Its product site links to the same private company profile.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://www.linkedin.com/company/oribah-inc",
+          "https://wellfound.com/company/oribah",
+          "https://oribah.com"
+        ],
+        "note": "The employer identifies Oribah Inc. as its founder-led Delaware company. Its product site links to the same private company profile."
+      }
+    },
+    {
+      "company": "OpenAI",
+      "stage": "Undisclosed",
+      "eligible": true,
+      "homepage": "https://openai.com/business/",
+      "source_url": "https://openai.com/our-structure/",
+      "additional_sources": [
+        "https://openai.com/index/openai-submits-confidential-s-1/",
+        "https://openai.com/index/scaling-ai-for-everyone/"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The OpenAI Foundation controls the operating group. OpenAI describes its private fundraising and confidential draft registration for a potential offering. Its operating business is not controlled by an outside acquirer.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://openai.com/our-structure/",
+          "https://openai.com/index/openai-submits-confidential-s-1/",
+          "https://openai.com/index/scaling-ai-for-everyone/"
+        ],
+        "note": "The OpenAI Foundation controls the operating group. OpenAI describes its private fundraising and confidential draft registration for a potential offering. Its operating business is not controlled by an outside acquirer."
+      }
+    },
+    {
+      "company": "Mistral AI",
+      "stage": "Series D",
+      "eligible": true,
+      "homepage": "https://mistral.ai/",
+      "source_url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+      "additional_sources": [
+        "https://www.linkedin.com/company/mistralai",
+        "https://mistral.ai/careers/"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The privately held model developer announced its Series D led by Samsung. Its own products and hiring are operated by Mistral.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+          "https://www.linkedin.com/company/mistralai",
+          "https://mistral.ai/careers/"
+        ],
+        "note": "The privately held model developer announced its Series D led by Samsung. Its own products and hiring are operated by Mistral."
+      }
+    },
+    {
+      "company": "Lovable",
+      "stage": "Series C",
+      "eligible": true,
+      "homepage": "https://lovable.dev/careers",
+      "source_url": "https://lovable.dev/blog/series-c",
+      "additional_sources": [
+        "https://www.linkedin.com/company/lovable-dev",
+        "https://lovable.dev/careers"
+      ],
+      "checked_at": "2026-12-13",
+      "note": "The privately held AI software company announced its Series C and continues to operate its own development platform.",
+      "ownership": {
+        "status": "private",
+        "independent": true,
+        "checked_at": "2026-12-13",
+        "sources": [
+          "https://lovable.dev/blog/series-c",
+          "https://www.linkedin.com/company/lovable-dev",
+          "https://lovable.dev/careers"
+        ],
+        "note": "The privately held AI software company announced its Series C and continues to operate its own development platform."
       }
     }
   ]

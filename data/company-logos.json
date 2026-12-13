@@ -2538,6 +2538,46 @@
       "url": "https://photos.wellfound.com/startups/i/9540189-bc6f9c9407865701631890b7744c4e35-medium_jpg.jpg?buster=1684171393",
       "checked_at": "2026-12-12",
       "source_sha256": "1afa5c9c347141a3038da0c9f8ca97939f6cd0f8e93954351093bc28bb751a08"
+    },
+    {
+      "company": "The Data Family",
+      "file": "the-data-family.png",
+      "url": "https://photos.wellfound.com/startups/i/9857167-cc715c156a75fe871d6435a48e8a7b65-medium_jpg.jpg?buster=1718055371",
+      "page": "https://wellfound.com/jobs/5240770-full-stack-ai-engineer",
+      "checked_at": "2026-12-13",
+      "source_sha256": "74266b487b130196f3af6face476cfdc66288a3376658f27e4a70ddcf36972aa"
+    },
+    {
+      "company": "Emplay",
+      "file": "emplay.png",
+      "url": "https://photos.wellfound.com/startups/i/3321589-482419d7d14faa304395f043027e2bcc-medium_jpg.jpg?buster=1585647347",
+      "page": "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+      "checked_at": "2026-12-13",
+      "source_sha256": "143d83137aec806e6425679239b3dcdfe20fb6ccd57491b71b45d26e6a86519d"
+    },
+    {
+      "company": "Oribah",
+      "file": "oribah.png",
+      "url": "https://photos.wellfound.com/startups/i/11486971-1e014a36db7d9638d6c0834fd413029b-medium_jpg.jpg?buster=1795559202",
+      "page": "https://wellfound.com/jobs/5137475-founding-backend-engineer-node-js-typescript-aws-ai-platform",
+      "checked_at": "2026-12-13",
+      "source_sha256": "ac1b57413c36549a1cfe09f67d29c9460cb5afab42e5b357a23f1dd0622941c5"
+    },
+    {
+      "company": "Mistral AI",
+      "file": "mistral-ai.png",
+      "url": "https://mistral.ai/cms-media/api/documents/file/Mistral-Icon-Gradient-RGB.png",
+      "page": "https://mistral.ai/brand",
+      "checked_at": "2026-12-13",
+      "source_sha256": "e3426d84d7b2665ea6842aa39c62d25c11c046ce0a1ebd5faabf4683df5199ba"
+    },
+    {
+      "company": "Lovable",
+      "file": "lovable.png",
+      "url": "https://lovable.dev/favicon-192x192.png",
+      "page": "https://lovable.dev/careers",
+      "checked_at": "2026-12-13",
+      "source_sha256": "049d44bfe29c31ffa96fece452878b401e3e2281cf52c070fc909b85297fe985"
     }
   ]
 }
