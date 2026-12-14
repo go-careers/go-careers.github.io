@@ -2696,13 +2696,15 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-14",
         "sources": [
           "https://www.linkedin.com/company/planepowers",
           "https://plane.so/blog/plane-raises-4m-seed",
-          "https://plane.so/about"
+          "https://plane.so/about",
+          "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+          "https://github.com/makeplane/plane"
         ],
-        "note": "Private employer profile and funding evidence reviewed alongside subsequent ownership and listing searches."
+        "note": "Private employer profile and funding evidence reviewed alongside subsequent ownership and listing searches. The current employer description identifies investor backing and the Hyderabad engineering team. The official makeplane repository confirms the work management product. The December 10 private ownership and seed evidence remains consistent with these sources. YC’s payroll company named Plane is unrelated."
       }
     },
     {

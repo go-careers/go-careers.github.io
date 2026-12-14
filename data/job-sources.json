@@ -21004,6 +21004,38 @@
       "discovered_on": [
         "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true"
       ]
+    },
+    {
+      "company": "Plane",
+      "title": "Senior Software Engineer, Frontend (React)",
+      "source_title": "Senior Software Engineer, Frontend (React)",
+      "source_job_id": "4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+      "source_url": "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+      "application_url": "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/plane?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-14T12:50:49.877+00:00",
+      "posted_date": "2026-12-14",
+      "source_location": "Hyderabad, India",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime",
+      "checked_at": "2026-12-14T13:36:36.496970+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/plane?includeCompensation=true"
+      ],
+      "id": "plane-4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/planepowers",
+        "https://plane.so/blog/plane-raises-4m-seed",
+        "https://plane.so/about",
+        "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+        "https://github.com/makeplane/plane"
+      ],
+      "ownership_checked_at": "2026-12-14",
+      "verification_note": "The current employer description identifies investor backing and the Hyderabad engineering team. The official makeplane repository confirms the work management product. The December 10 private ownership and seed evidence remains consistent with these sources. YC’s payroll company named Plane is unrelated."
     }
   ],
   "checked_at": "2026-11-23",
