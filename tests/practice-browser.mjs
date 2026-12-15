@@ -56,7 +56,8 @@ try {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Page overflow at ${width}px`);
     if (width === 390) {
       const picker = nav.locator('summary');
-      assert.equal(await nav.getByRole('link', {name:'IBM'}).count(), 0);
+      // The media-query change handler closes the switcher after the viewport changes.
+      await nav.getByRole('link', {name:'IBM'}).waitFor({state:'detached',timeout:3000});
       await picker.click();
       await nav.getByRole('link', {name:'IBM'}).click();
       assert.match(await page.locator('h1').innerText(), /IBM/);
