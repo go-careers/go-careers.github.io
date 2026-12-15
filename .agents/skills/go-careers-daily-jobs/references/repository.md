@@ -50,7 +50,7 @@ If `salary_benchmark` is populated, supply `salary_basis` (`Total pay`, `Fixed p
 A run record should contain:
 
 - `started_at`, `finished_at`: actual ISO timestamps; `run_date` in Asia/Kolkata.
-- `status`: `in_progress`, `complete`, or `partial`. Keep `target` as the combined cap and `target_met` as whether that count was reached. A smaller curated batch can be complete.
+- `status`: `in_progress`, `complete`, or `partial`. For new refreshes use `target: 10`, `cap: 50`, and `target_met` equal to whether `combined_added_count >= 10`. Older audits used the cap as the target. Leave them unchanged.
 - Preserve the established India-only `added_ids` and `added_count` and the separate `relocation_additions` objects and `relocation_added_count`. Add `combined_added_count` for the number of distinct new requisitions surviving across both feeds. Record the first India ingestion time in `ingested_at`. Summarize the experience mix (identify unstated years separately) and relocation destinations.
 - `search_window`: initial start/end, expanded start if used, prior completed run reference.
 - `added_ids`, `updated_ids`, `new_companies`.
@@ -60,7 +60,9 @@ A run record should contain:
 - `excluded`: candidate URL, role/company and concrete reason (duplicate, closed, India ineligible, funding, nontechnical, unverifiable).
 - `flagged_existing_ids`: closures or eligibility changes requiring follow-up, with evidence.
 - `validation`: commands and actual results; count active and total listings after the run.
-- `shortfall_reason` when under target; `publication_status`.
+- `publication_status` and the outcome of each check.
+- Below 10 including zero, set `search_window.expanded_start` to the calendar cutoff. In `sources` mark actual follow-up attempts on at least two different hosts with `phase: "expansion"`, an HTTPS `url`, `checked_at` and a `status` or failure `note`. Include blocked attempts honestly.
+- Below 10, record `reviewed_count` and `excluded_counts` (an object of nonnegative counts by primary reason, such as duplicate, expired, missing date, ineligible employer, geography or insufficient moving support). Count each reviewed candidate once, including rejected candidates. Exclude raw page totals and retries. The reviewed count must equal combined additions plus summed exclusions. In `shortfall_reason` explain the specific causes, sources tried, access gaps and any shortage of new employers. Report this to the operator and keep Telegram focused on the verified openings.
 
 Keep existing run files immutable after completion; a later invocation gets a new timestamp. Resume an interrupted run against both feeds and the same run record. Its existing additions count against the same combined cap. Run counts must match actual added IDs, not total roles fetched from an API.
 

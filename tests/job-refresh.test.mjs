@@ -13,11 +13,21 @@ const overseas = {
   source_url: 'https://example.org/two', relocation_support: 'Moving expenses', visa_support: 'Sponsorship',
 };
 function fixture(india = [local], abroad = [overseas]) {
+  const count = india.length + abroad.length;
   return {
     india, abroad, today, before: [],
     sources: india.map(job => ({ id: job.id, application_url: job.apply_url, source_url: job.apply_url })),
     run: {
       status: 'complete', run_date: today, ingested_at,
+      target: 10, cap: 50, target_met: count >= 10,
+      ...(count < 10 && {
+        search_window: { expanded_start: '2026-11-13' },
+        sources: ['a.org', 'b.org'].map(host => ({
+          phase: 'expansion', url: 'https://' + host + '/jobs', status: 200, checked_at: ingested_at,
+        })),
+        reviewed_count: count + 12, excluded_counts: { duplicate: 10, closed: 2 },
+        shortfall_reason: 'Ten roles were already listed and two had closed.',
+      }),
       added_ids: india.map(j => j.id), added_count: india.length,
       relocation_additions: abroad.map(({ id, source_url }) => ({
         id, source_url, ownership_sources: ['https://example.org/ownership'], moving_evidence: [source_url],
@@ -76,8 +86,32 @@ test('stale or partial audits, missing proof, changed active jobs and masked rep
   }
 });
 
-test('the cap applies to the entire refresh', () => {
+test('short batches can publish after expanding and reconciling rejected candidates', () => {
+  for (const edit of [
+    f => { f.run.target_met = true; },
+    f => { f.run.shortfall_reason = ' '; },
+    f => { f.run.search_window.expanded_start = '2026-12-06'; },
+    f => { f.run.sources[0].url = 'https://www.b.org/other'; },
+    f => { f.run.sources[1].phase = 'initial'; },
+    f => { f.run.excluded_counts.duplicate = -1; },
+    f => { f.run.reviewed_count++; },
+  ]) {
+    const input = fixture([local], []);
+    edit(input);
+    assert.throws(() => checkBatch(input));
+  }
+  const blocked = fixture([local], []);
+  blocked.run.sources[0].status = 403;
+  assert.equal(checkBatch(blocked).jobs.length, 1);
+});
+
+test('the search target and cap apply across both feeds, including internships', () => {
   const many = Array.from({ length: 50 }, (_, i) => ({ ...local, id: 'i-' + i, apply_url: 'https://example.org/job/' + i }));
+  assert.equal(checkBatch(fixture(many.slice(0, 8))).jobs.length, 9);
+  assert.equal(checkBatch(fixture(many.slice(0, 9))).jobs.length, 10);
+  const wrong = fixture(many.slice(0, 9));
+  wrong.run.target_met = false;
+  assert.throws(() => checkBatch(wrong), /Target status/);
   assert.equal(checkBatch(fixture(many.slice(1))).jobs.length, 50);
   assert.throws(() => checkBatch(fixture(many)), /combined refresh limit/);
 });

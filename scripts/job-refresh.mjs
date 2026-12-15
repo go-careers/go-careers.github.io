@@ -4,7 +4,7 @@ import { appendFileSync, readFileSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { activeJobs, readJobs } from './jobs.mjs';
 import { relocationListings } from './relocation.mjs';
-import { indiaDate } from './job-window.mjs';
+import { indiaDate, windowStart } from './job-window.mjs';
 import { ingestionTime } from './ingestion.mjs';
 import { isInternship } from './browse.mjs';
 
@@ -42,6 +42,26 @@ const destination = job => job.apply_url || job.source_url;
 const https = url => typeof url === 'string' && url.startsWith('https://');
 const hasEvidence = urls => Array.isArray(urls) && urls.some(https);
 
+function checkSearch(run, count, today) {
+  assert.equal(run.target, 10, 'The combined search target starts at 10');
+  assert.equal(run.cap, 50, 'The combined refresh limit is 50');
+  assert.equal(run.target_met, count >= run.target, 'Target status must reflect verified additions');
+  if (run.target_met) return;
+
+  assert.equal(run.search_window?.expanded_start, windowStart(today), 'Expand to the full posting window below 10');
+  const hosts = new Set((run.sources || [])
+    .filter(s => s.phase === 'expansion' && https(s.url) && s.checked_at && (s.status || s.note))
+    .map(s => new URL(s.url).hostname.replace(/^www\./, '')));
+  assert.ok(hosts.size >= 2, 'Record expansion attempts on at least two different hosts below 10');
+  assert.ok(typeof run.shortfall_reason === 'string' && run.shortfall_reason.trim(), 'Explain the shortfall below 10');
+  const counts = run.excluded_counts;
+  assert.ok(counts && typeof counts === 'object' && !Array.isArray(counts)
+    && Object.entries(counts).every(([key, value]) => key.trim() && Number.isSafeInteger(value) && value >= 0),
+    'Report exclusions by reason below 10');
+  assert.equal(run.reviewed_count, count + Object.values(counts).reduce((sum, n) => sum + n, 0),
+    'Reviewed candidates must equal verified additions plus exclusions');
+}
+
 export function checkBatch({ run, before, india, abroad, sources, history = [], today = indiaDate() }) {
   assert.ok(run.status === 'complete' && run.run_date === today, 'Expected a completed run for today in India');
   assert.ok(ingestionTime(run.ingested_at) && indiaDate(new Date(run.ingested_at)) === today,
@@ -63,6 +83,7 @@ export function checkBatch({ run, before, india, abroad, sources, history = [], 
   assert.deepEqual(moved.map(j => j.id).sort(), run.relocation_additions.map(j => j.id).sort(), 'Relocation audit mismatch');
   assert.deepEqual([run.added_count, run.relocation_added_count, run.combined_added_count],
     [added.length, moved.length, jobs.length], 'Audit totals do not match the feeds');
+  checkSearch(run, jobs.length, today);
   assert.equal(activeJobs(added, today).length + relocationListings(moved, today).length,
     jobs.length, 'Inactive or future job in new batch');
 
