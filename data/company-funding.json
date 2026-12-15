@@ -936,9 +936,10 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-15",
         "sources": [
-          "https://www.linkedin.com/company/azodha"
+          "https://www.linkedin.com/company/azodha",
+          "https://azodha.com/"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -1665,9 +1666,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-15",
         "sources": [
-          "https://www.linkedin.com/company/righthandai"
+          "https://www.linkedin.com/company/righthandai",
+          "https://right-hand.ai/",
+          "https://right-hand.ai/careers/"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -1838,11 +1841,13 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/tekion",
           "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
-          "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group"
+          "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
+          "https://tekion.com/",
+          "https://www.tekion.com/careers"
         ],
         "note": "Company announced $200M growth equity in July 2024; no Series letter assigned to this unlabelled later financing."
       }
@@ -2373,7 +2378,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/6sense",
           "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
@@ -3844,11 +3849,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/ddn",
           "https://www.blackstone.com/news/press/blackstone-invests-300-million-at-a-5-billion-valuation-in-ddn-ai-and-data-intelligence-solutions-leader-to-fuel-further-rapid-growth/",
-          "https://www.ddn.com/about-us/"
+          "https://www.ddn.com/about-us/",
+          "https://www.ddn.com/"
         ],
         "note": "Blackstone made a minority investment in the privately held founder-led AI infrastructure company. The announced investment carries no series label."
       }
@@ -4261,11 +4267,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/highradius",
           "https://www.highradius.com/en-gb/about/news/highradius-raises-300m-series-c-at-over-3-billion-valuation/",
-          "https://www.highradius.com/about/company-overview/"
+          "https://www.highradius.com/about/company-overview/",
+          "https://www.highradius.com/"
         ],
         "note": "The founder-led finance software company announced a $300 million Series C. Current company and ownership records were checked for a subsequent listing or takeover."
       }
@@ -4445,11 +4452,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/truveta",
           "https://newsroom.regeneron.com/news-releases/news-release-details/regeneron-collaborates-truveta-and-leading-american-health/",
-          "https://www.truveta.com/leadership/"
+          "https://www.truveta.com/leadership/",
+          "https://www.truveta.com/"
         ],
         "note": "Truveta is jointly backed by a group of US health systems and minority strategic investors. Its research-platform financing did not carry a disclosed series designation."
       }
@@ -4762,7 +4770,7 @@
           "https://www.linkedin.com/company/backbase"
         ],
         "note": "Motive Partners describes a €120 million growth-equity investment and Backbase’s continued independence. It does not assign a series label.",
-        "checked_at": "2026-12-03"
+        "checked_at": "2026-12-15"
       },
       "checked_at": "2026-12-03"
     },
@@ -5159,10 +5167,11 @@
         "sources": [
           "https://www.you.co/sg/blog/youtrip-series-b-fundraise/",
           "https://www.linkedin.com/company/youtrip",
-          "https://www.linkedin.com/company/youtrip"
+          "https://www.linkedin.com/company/youtrip",
+          "https://www.you.co/sg/careers/"
         ],
         "note": "The independent payments company announced its US$50 million Lightspeed-led Series B.",
-        "checked_at": "2026-12-09"
+        "checked_at": "2026-12-15"
       },
       "checked_at": "2026-12-09"
     },
