@@ -68,7 +68,16 @@ try {
   await page.locator('#reset').click();
   await page.locator('#next').click();
   await settle(page);
-  assert.equal(events.length,2,'Search, filters, pagination and unsave produce no events or extra pageviews');
+  assert.equal(events.length,4,'Only the submitted search and its empty outcome add events');
+  assert.deepEqual(events.slice(2).map(({payload})=>payload.name).sort(), ['search_no_results','search_submitted']);
+  for (const {payload} of events.slice(2)) {
+    assert.deepEqual(payload.data,{board:'india',results:'0'});
+    assert.equal(payload.url,'/?utm_source=linkedin&utm_campaign=launch');
+  }
+  assert.ok(!JSON.stringify(events).includes('no-results-check'));
+  await page.locator('#search').fill('india');
+  await page.locator('#search-form').evaluate(form=>form.requestSubmit());
+  await settle(page);
   await page.locator('.job-card:visible h3 a').first().click();
   await settle(page);
   assert.equal(pageviews().length,2,'Job details use the pageview, not a separate job_view event');
@@ -85,7 +94,13 @@ try {
   await page.locator('[data-network="people"]').click();
   await (await networkPopup).close();
   await settle(page);
-  assert.equal(events.length,4);
+  assert.equal(events.length,8);
+  const searches = events.slice(4).filter(({payload})=>payload.name?.startsWith('search_'));
+  assert.deepEqual(searches.map(({payload})=>payload.name), ['search_submitted','search_result_open']);
+  for (const {payload} of searches) {
+    assert.deepEqual(payload.data,{board:'india',results:'21+'});
+    assert.equal(payload.url,'/?utm_source=linkedin&utm_campaign=launch');
+  }
   assert.ok(!JSON.stringify(events).includes('private@example.com'));
 
   const practiceStart = events.length;

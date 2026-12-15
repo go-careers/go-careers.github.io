@@ -39,5 +39,7 @@ export function locationOptions(jobs) {
 }
 
 export function locationSearchTerms(location, workMode) {
-  return jobLocations(location, workMode).flatMap(place => place.aliases).join(' ');
+  // City keywords are more precise than the metro filter.
+  const places = jobLocations(location, workMode);
+  return places.flatMap(place => place.id === 'delhi-ncr' ? ['NCR'] : place.aliases).join(' ');
 }

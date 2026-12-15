@@ -1,0 +1,82 @@
+{
+  "ai-accountant-d99083fd95": {
+    "source_url": "https://apply.workable.com/ai-accountant/j/D99083FD95/",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-14",
+    "employer_title": "Intern-Engineering (VA)",
+    "responsibilities": "Connect accounting tools, email, messaging and file storage into a workflow that finance staff can run daily. Prototype with AI coding tools, add logs and error handling, and tune costs as document volume grows. Explain failures to colleagues and report progress each day.",
+    "qualifications": "Bring a working example of an AI agent or automation you built. You’ll need Python, SQL, webhooks, model APIs and an agent framework. Final-year engineering or computer science students, recent graduates and self-taught developers with projects can apply. Experience with spreadsheets, n8n, cloud deployment or accounting helps. The team works from the Bengaluru office."
+  },
+  "proximity-works-e35656b32d": {
+    "source_url": "https://apply.workable.com/prox-works/j/E35656B32D/",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-14",
+    "employer_title": "Senior Data Engineer",
+    "responsibilities": "Build batch and streaming pipelines on AWS, store large datasets in S3 and schedule workflows in Airflow. Work with product and analytics teams to set data quality checks. Diagnose slow Spark jobs and balance performance against infrastructure cost.",
+    "qualifications": "The team requires five or more years in data engineering or a related field, hands-on Spark and Scala, SQL, Airflow and AWS experience. Be ready to explain how you debug distributed processing and operate ETL pipelines at scale. Databricks, Kafka and other AWS data services are useful additions."
+  },
+  "druva-7775798002": {
+    "source_url": "https://www.druva.com/why-druva/explore/careers/jobs/7775798002/?gh_jid=7775798002",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-10",
+    "employer_title": "Senior Staff Software Engineer (Distributed Filesystem)",
+    "responsibilities": "Plan changes to Druva’s cloud backup filesystem with product owners and engineering teams. Build tools to investigate production issues, evaluate storage tiers and reduce unnecessary reads and writes. Review designs, coach teammates and present technical decisions.",
+    "qualifications": "Bring six or more years of experience and a computer science engineering degree or equivalent. You should be comfortable with concurrent programming, synchronization, fault tolerance, algorithms and service backends on Unix or Linux. The team uses languages including Go, Python, C, C++ and Java. Product engineering, storage, AWS, containers and AI-assisted development are useful."
+  },
+  "cohere-health-8232388003": {
+    "source_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232388003",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-12",
+    "employer_title": "Sr. Applied Scientist",
+    "responsibilities": "Define clinical automation problems, design experiments and decide which statistical measures will show whether a model helps clinicians. Work with AI engineering on deployment, monitoring and follow-up experiments. Guide other scientists through model reviews.",
+    "qualifications": "Cohere Health asks for at least five years in machine learning, data science or applied AI. You should have shipped both language models and traditional machine learning systems. The role requires Python, a framework such as PyTorch or scikit-learn, cloud experience and expertise evaluating experiments. Healthcare operations and extracting information from clinical notes are useful. The employer prefers candidates able to commute to Hyderabad or move there before starting."
+  },
+  "youtrip-328291c966": {
+    "source_url": "https://apply.workable.com/youtrip/j/328291C966/apply/",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-07",
+    "employer_title": "SDET/Automation Engineer II",
+    "responsibilities": "Review feature designs, agree on acceptance criteria and maintain mobile and API test suites. Run functional, regression and performance tests, document failures and improve release procedures with the product and design teams.",
+    "qualifications": "Applicants need a bachelor’s degree in engineering, computer science or a related field and four years in quality assurance with a focus on automation. Show how you plan tests and write scripts using tools such as Appium, Selenium and Postman. Java, JavaScript and BrowserStack experience are relevant. A fintech background is a plus. Include your CV when applying."
+  },
+  "jove-ed0dbd4b6e": {
+    "source_url": "https://apply.workable.com/jove/j/ED0DBD4B6E/apply/",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-07",
+    "employer_title": "AI Engineer",
+    "responsibilities": "Prototype model features, prepare structured and unstructured data and integrate the results into JoVE products. Manage production rollouts and improve reliability and cost with caching, timeouts, retries and monitoring. This is a remote role based in India.",
+    "qualifications": "Bring at least three years building AI or machine learning systems, including models deployed to production. The role calls for Python and tools such as PyTorch or TensorFlow, feature engineering and experience in areas such as language, vision or generative models. You should have worked with a cloud ML platform, container deployment, continuous delivery and production troubleshooting."
+  },
+  "covergo-4c4cc06638": {
+    "source_url": "https://apply.workable.com/covergo/j/4C4CC06638/apply/",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-11",
+    "employer_title": "Senior Cloud Infrastructure Engineer - Night Shift (Fully Remote)",
+    "responsibilities": "Support European and American engineering teams from India. Keep services available, respond to incidents, improve security and maintain container infrastructure. This is a fully remote position with a fixed overnight schedule on weekdays.",
+    "qualifications": "The employer requires a bachelor’s or master’s in computer science or a related degree, hands-on Kubernetes skills and experience operating a major cloud platform. You should be able to automate tasks in Python or Bash and monitor services with tools such as Prometheus and Grafana. Database, GitOps and continuous delivery experience are useful. Immediate availability is a plus."
+  },
+  "sigmoid-8936067002": {
+    "source_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-08",
+    "employer_title": "DataOps Engineer I",
+    "responsibilities": "Work with customers to turn data requirements into pipeline designs. Support integration and release workflows on Linux, automate recurring maintenance and investigate production failures with the DevOps architect. Communicate technical trade-offs to clients.",
+    "qualifications": "Sigmoid asks for two to four years of relevant experience and a computer science or related technical background. You should be able to script in Python or a shell, manage Linux systems and use build tools such as Jenkins. Cloud infrastructure, large-scale data processing, Hadoop, Spark, Kafka and container orchestration experience are preferred."
+  },
+  "sahaj-software-5059932101": {
+    "source_url": "https://job-boards.eu.greenhouse.io/sahajsoftware/jobs/5059932101",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-07",
+    "employer_title": "Lead Data Scientist",
+    "responsibilities": "Define customer problems and collect, explore and validate the data before choosing a modelling approach. Develop machine learning and deep learning solutions, evaluate features and deploy models with customer teams. Projects can involve computer vision, recommendation, content moderation and sentiment analysis.",
+    "qualifications": "The employer asks for seven or more years in industry and a quantitative master’s degree, doctorate or equivalent experience. Candidates should have delivered predictive models and worked with large datasets, GPUs and a data science toolkit such as scikit-learn or R. Visualization and NoSQL skills are useful."
+  },
+  "cohere-health-8232385003": {
+    "source_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232385003",
+    "checked_at": "2026-12-15",
+    "posted_date": "2026-12-11",
+    "employer_title": "Applied Scientist",
+    "responsibilities": "Work on clinical automation and decision support. Plan experiments, collect data, interpret results and partner with AI engineers to deploy and monitor models. Projects use language models alongside established machine learning techniques to support clinicians.",
+    "qualifications": "The role requires at least two years of full-time machine learning experience and a master’s in a relevant subject such as computing, statistics, mathematics or computational linguistics. Candidates should know Python and frameworks such as PyTorch and have built language model applications. Experience with context design or small model fine-tuning and production model maintenance is relevant. The employer prefers candidates able to commute to Hyderabad or move there before starting."
+  }
+}

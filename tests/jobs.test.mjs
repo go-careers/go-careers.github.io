@@ -247,8 +247,12 @@ test("search destinations and breadcrumbs follow the live feed on project subpat
   assert.ok(home.includes(`href="${aiPath}"`));
   const sitemap = await readFile(join(output, "sitemap.xml"), "utf8");
   const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", practicePath(), ...practiceCompanies.map(practicePath), "jobs/ml/", "jobs/remote/"].map(path => base + path)));
+  assert.deepEqual(new Set(paths), new Set(["", aiPath, remotePath, "browse/platform-jobs-india/", "companies/", "companies/example/", "browse/startup-jobs-bengaluru/", "browse/startup-jobs-delhi-ncr/", "about/", practicePath(), ...practiceCompanies.map(practicePath), "jobs/ml/", "jobs/remote/"].map(path => base + path)));
   assert.equal(paths.length, new Set(paths).size);
+  const company = await page("companies/example/");
+  assert.match(company, /Engineering jobs at Example/);
+  assert.ok(company.includes('href="../../jobs/remote/"') && company.includes('href="../../jobs/ml/"'));
+  assert.match(await page("companies/"), /2 open roles/);
   const collection = await page(aiPath);
   assert.ok(collection.includes('href="../../jobs/ml/"'));
   assert.ok(!collection.includes('href="../../jobs/remote/"'));
@@ -271,6 +275,8 @@ test("search destinations and breadcrumbs follow the live feed on project subpat
   assert.match(missing, /noindex, follow/);
   assert.doesNotMatch(missing, /rel="canonical"/);
   await build({ output, csv: source, today: "2026-11-17", production: true, siteURL: base });
+  await assert.rejects(page("companies/example/"), { code: "ENOENT" });
+  await assert.rejects(page("companies/"), { code: "ENOENT" });
   await assert.rejects(page(aiPath), { code: "ENOENT" });
   await assert.rejects(page("jobs/ml/"), { code: "ENOENT" });
   assert.doesNotMatch(await readFile(join(output, "sitemap.xml"), "utf8"), /ai-ml-jobs|jobs\/ml\/|delhi-ncr|bengaluru/);

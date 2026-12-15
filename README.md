@@ -160,7 +160,11 @@ Maintain `data/relocation-jobs.json` from employer postings. Record advertised y
 
 The homepage links to static pages for role families, engineering internships, remote work and major Indian cities. The generator creates a collection only when it contains current openings. Every listing is readable without JavaScript and links to its original application page. The selection and salary methodology is published at `/about/`.
 
+`/companies/` lists employers with two or more current openings across both boards. Each active relocation destination has a country page linked from `/relocation/`, with moving and visa terms shown separately. The India-only internship collection and the worldwide internships board link to one another. Job details link to up to three similar openings on the same board. Recently viewed keeps up to six job IDs in the current browser. Visitors can clear that list independently of their saved jobs.
+
 Production pages have a clean canonical URL, a search description and social preview metadata. Job briefs use WebPage and breadcrumb structured data. The daily rebuild removes closed or aged-out URLs and empty collections from both the output and the sitemap. Missing URLs return the site's 404 page.
+
+The first ten reviewed India listings use [Google JobPosting markup](https://developers.google.com/search/docs/appearance/structured-data/job-posting) on their individual detail pages. To extend the pilot, verify the original job and add its ID to `data/job-posting-details.json`. Record the actual `checked_at` date, `source_url`, `posted_date` and `employer_title`. Summarize responsibilities and qualifications in your own words, including stated experience, education, skills and hours. Confirm the city or the employer's India-wide remote eligibility. The title, posting date and application URL must match the feed. Review any changed job before updating the record. The build uses the visible details in the markup, excludes pay estimates and only uses employer deadlines for `validThrough`. Aged-out records lose their page on rebuild. Check a live example with the [Rich Results Test](https://search.google.com/test/rich-results) and URL Inspection before expanding the pilot.
 
 The sitemap is [go-careers.github.io/sitemap.xml](https://go-careers.github.io/sitemap.xml). A verified owner can submit it once in [Google Search Console](https://search.google.com/search-console) and use the Performance report to measure search impressions and clicks.
 
@@ -177,7 +181,11 @@ The Hobby-plan configuration records the following activity.
 - **`dsa_leetcode_click`** records an outbound click on a problem title, including opening it in a new tab with the middle mouse button.
 - **`dsa_marked_solved`** records a reader checking the Solved box. Readers can mark a problem again after clearing it. Restoring progress from this browser is silent.
 
-Search, filtering, pagination, LinkedIn links and copying links generate no extra events. Automatic history-based pageviews, performance tracking and error tracking are not enabled. Each DSA event carries one property, `problem_id`, the LeetCode slug (for example, `two-sum`). The event URL identifies the combined list or the company. Umami counts pageviews, custom events and stored event properties toward usage. [Umami pricing](https://umami.is/pricing)
+- `search_submitted` records a nonempty search submission or a suggestion selection. `search_no_results` records the subset with zero matches. `search_result_open` records a listing opened with an active query, including live searches before an explicit submission. Each event carries only `board` (india, abroad, internships or saved) and `results` (0, 1–5, 6–20 or 21+).
+
+Compare zero-result events divided by submissions for the same board and period. Treat opens per submission as an activity ratio since a visitor can open multiple listings. Compare clicks and impressions on the new pages in Search Console over 28-day windows.
+
+Typing, filtering, pagination, LinkedIn links and copying links generate no extra events. Automatic history-based pageviews, performance tracking and error tracking are not enabled. Each DSA event carries one property, `problem_id`, the LeetCode slug (for example, `two-sum`). The event URL identifies the combined list or the company. Umami counts pageviews, custom events and stored event properties toward usage. [Umami pricing](https://umami.is/pricing)
 
 The sender removes search/filter/return parameters and URL fragments from analytics URLs, preserving only standard UTM campaign parameters. Referrer query strings are removed. Normal navigation remains unchanged. Tracking is asynchronous, queues at most 50 early actions in memory, and does not interrupt the site if blocked. There is no session replay, custom visitor identity or free-form search-text collection.
 
@@ -233,7 +241,7 @@ Upload `dist/` and configure the host to serve directory index pages and `404.ht
 - `dist/`: generated, ignored output; do not edit by hand.
 - The older React/Vite files in `src/`, `redux/`, `public/`, and the root Vite/TypeScript configuration remain as migration references. The new npm scripts do not use them. Git history and the original checkout also preserve the old app.
 
-Search matches words across titles, companies, locations, and skills. Filters combine, and experience matches overlapping ranges. Jobs without any numeric experience requirement appear with no experience filter selected, and are excluded when a numeric range is selected. Filter state is stored in the URL. Twenty results appear per page with JavaScript; all active jobs remain readable without it. This approach suits a modest feed (hundreds or a few thousand jobs); a very large catalogue would need a different search strategy.
+Search matches whole words across titles, companies, locations, work styles, job types and skills. India, internships and relocation share aliases such as Node.js/NodeJS, BLR/Bengaluru and Go/Golang. A Noida query stays specific while the Delhi NCR filter spans the metro area. Suggested completions and spelling corrections show counts within the selected filters. Choose one by touch or with the arrow keys and Enter. Escape dismisses suggestions. Filters combine, and experience matches overlapping ranges. Jobs without any numeric experience requirement appear with no experience filter selected, and are excluded when a numeric range is selected. Filter state is stored in the URL. Twenty results appear per page with JavaScript; all active jobs remain readable without it. This approach suits a modest feed (hundreds or a few thousand jobs); a very large catalogue would need a different search strategy.
 
 Under **Filters → Advanced filters**, narrow results by when Go Careers first added a listing, role family, salary source, or startup funding stage. **Today** and the last 3, 7 or 14 days use calendar days in India, including today. Listings with unknown import times still appear under **Any time**. Role families use the same title matches as the browse pages and can overlap. **With salary info** includes employer-published pay and market estimates. Advanced selections also filter the charts and saved jobs and can be shared in the board URL.
 
@@ -248,6 +256,8 @@ PLAYWRIGHT_MODULE=/absolute/path/to/playwright/index.mjs node tests/browser.mjs
 Set `CHROMIUM_EXECUTABLE` if the installed browser is outside Playwright's default cache. Optionally set `AXE_MODULE` to an installed `@axe-core/playwright/dist/index.js` for accessibility checks. Screenshots go into ignored `.artifacts/`.
 
 **Explore job charts** shows the five cities with the most matching jobs and the counts by work style. Selecting a bar applies the corresponding filter, and selecting it again clears that filter. Both charts use all matching listings across pages. Each chart respects the other filters and the saved-jobs view. Multi-city roles count once in each named city. On phones, switch between Top cities and Work style. The matching-jobs link closes the charts and jumps to the results.
+
+Run `node tests/search-browser.mjs` against the same preview to compare the IDs and order of search results with filters and check keyboard and touch suggestions, history, employer and country links.
 
 Run `node tests/charts-browser.mjs` against the preview with the same Playwright environment to check chart counts, filter interactions, and the light-only appearance. Set `BROWSER=firefox` or `BROWSER=webkit` for those engines.
 

@@ -1,3 +1,5 @@
+import { assistSearch, indexCard, matchesTerms, queryTerms } from './search.js';
+
 (() => {
   const byId = (id) => document.getElementById(id);
   const track = (name, data) => window.goCareersAnalytics?.track(name, data);
@@ -100,11 +102,34 @@
     }
     robots.content = 'noindex, follow';
   }
+  // Store IDs only. Titles, expiry and destinations always come from the current board.
+  const recentKey = 'go-careers:recent:v1';
+  function recentIds() {
+    try { return [...decodeSaved(localStorage.getItem(recentKey))].slice(0,6); }
+    catch { return []; }
+  }
+  if (detail?.dataset.record && activeOn(detail, today())) {
+    const ids = new Set([detail.dataset.record, ...recentIds()]);
+    try { localStorage.setItem(recentKey, JSON.stringify([...ids].slice(0,6))); }
+    catch { /* Browsing still works when storage is unavailable. */ }
+  }
   const checkDetail = () => {
+    if (detail) {
+      for (const link of detail.querySelectorAll('.job-trail a')) link.hidden = !activeOn(link,today());
+      const trail = detail.querySelector('.job-trail');
+      if (trail) trail.hidden = !trail.querySelector('a:not([hidden])');
+    }
     if (detail && !activeOn(detail, today())) {
       byId("closed-notice").hidden = false;
       byId("apply-link")?.remove();
       markClosedPage();
+      const script = document.querySelector('script[type="application/ld+json"]');
+      if (script) {
+        const schema = JSON.parse(script.textContent);
+        schema['@graph'] = schema['@graph'].filter(item => item['@type'] !== 'JobPosting');
+        delete schema['@graph'][0].mainEntity;
+        script.textContent = JSON.stringify(schema);
+      }
     }
   };
   checkDetail();
@@ -119,11 +144,13 @@
       const regions = byId('internship-regions');
       const empty = byId('internship-empty');
       const clear = empty.querySelector('button');
+      const suggest = assistSearch(query, empty, 'internships', track);
       function showInternships() {
         const params = new URLSearchParams(location.search);
         const value = params.get('q') || '';
         if (query.value !== value) query.value = value;
-        const words = value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+        const words = queryTerms(value);
+        const pool = [];
         const region = ['india', 'abroad'].includes(params.get('region')) ? params.get('region') : '';
         const date = today();
         let active = 0, visible = 0;
@@ -131,7 +158,9 @@
           const open = activeOn(card, date);
           if (open) active++;
           const place = card.hasAttribute('data-abroad') ? 'abroad' : 'india';
-          card.hidden = !open || (region && region !== place) || !words.every(word => card.dataset.search.includes(word));
+          const eligible = open && (!region || region === place);
+          if (eligible) pool.push(indexCard(card));
+          card.hidden = !eligible || !matchesTerms(indexCard(card), words);
           if (!card.hidden) {
             visible++;
             for (const link of card.querySelectorAll('a')) setReturnQuery(link, 'internships');
@@ -141,6 +170,7 @@
         byId('internship-count').textContent = visible + (visible === 1 ? ' opening' : ' openings') + ' · Newest added first';
         empty.hidden = visible > 0;
         empty.querySelector('p').textContent = active ? 'No internships match these filters.' : 'No open internships right now.';
+        suggest(pool, visible);
         clear.hidden = !active;
         if (!active) markClosedPage();
       }
@@ -156,7 +186,7 @@
         showInternships();
       }
       query.addEventListener('input', () => filterInternships());
-      internshipForm.addEventListener('submit', event => { event.preventDefault(); filterInternships(); });
+      internshipForm.addEventListener('submit', event => event.preventDefault());
       regions.addEventListener('click', event => {
         const button = event.target.closest('button');
         if (button) filterInternships(button.dataset.region);
@@ -187,12 +217,12 @@
       adaptPanel();
       narrow.addEventListener('change', adaptPanel);
 
-      const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+      const suggest = assistSearch(query, noMatches, 'abroad', track);
       const listings = [...document.querySelectorAll('.relocation-row')].map(row => {
         const terms = ['h3', '.relocation-company', '.relocation-place', '.relocation-description', '.moving-support dd', '.relocation-experience dd'];
         const text = terms.flatMap(selector => [...row.querySelectorAll(selector)].map(node => node.textContent));
         const code = row.dataset.country;
-        return {row, facets: JSON.parse(row.dataset.filters), search: normalize([...text, code, {GB:'UK', US:'USA'}[code] || ''].join(' '))};
+        return {row, facets: JSON.parse(row.dataset.filters), search: indexCard(row, [...text, code, row.dataset.region, {GB:'UK', US:'USA'}[code] || ''].join(' '))};
       });
       const days = [...byId('abroad-posted').options].map(option => option.value).filter(Boolean);
       let lastSort = '';
@@ -245,7 +275,7 @@
         const url = new URL(location.href);
         const text = url.searchParams.get('q') || '';
         if (query.value !== text) query.value = text;
-        const words = normalize(text).split(/\s+/).filter(Boolean);
+        const words = queryTerms(text);
         const current = listings.filter(({row}) => activeOn(row, date));
         const todayNumber = Date.parse(date);
         for (const {row, facets} of current) {
@@ -265,10 +295,11 @@
         }
         if (url.href !== location.href) history.replaceState(null, '', url);
 
-        const candidates = current.filter(job => words.every(word => job.search.includes(word)));
+        const candidates = current.filter(job => matchesTerms(job.search, words));
         const selections = Object.entries(active);
         const matches = (job, except) => selections.every(([key, value]) => key === except || job.facets[key].includes(value));
         const visible = new Set(candidates.filter(job => matches(job)));
+        suggest(current.filter(job => matches(job)).map(job => job.search), visible.size);
         for (const select of controls) {
           const key = select.dataset.abroadFilter;
           const counts = new Map();
@@ -363,6 +394,40 @@
   }
   const abroadCards = [...abroadBookmarks.children];
   const cards = [...list.querySelectorAll('.job-card'), ...abroadCards];
+  const recent = byId('recent-jobs');
+  const cardLookup = new Map(cards.map(card => [card.dataset.id,card]));
+  let recentSignature;
+  function updateRecent(date) {
+    const rows = recentIds().map(id => cardLookup.get(id)).filter(row => row && activeOn(row, date));
+    recent.hidden = savedOnly || !rows.length;
+    const signature = rows.map(row => row.dataset.id).join();
+    if (recentSignature === signature) return;
+    recentSignature = signature;
+    recent.querySelector('summary span').textContent = rows.length;
+    recent.querySelector('.job-trail').replaceChildren(...rows.map(row => {
+      const link = document.createElement('a');
+      const source = row.querySelector('h3 a');
+      const url = new URL(source.getAttribute('href'), location.href);
+      url.search = '';
+      link.href = url.href;
+      const meta = document.createElement('span');
+      const company = document.createElement('small');
+      company.textContent = row.dataset.company + ' · ' + row.dataset.location;
+      meta.append(source.textContent, company);
+      link.append(row.querySelector('.company-mark').cloneNode(true), meta);
+      return link;
+    }));
+  }
+  recent.querySelector('button').addEventListener('click',()=>{
+    try { localStorage.removeItem(recentKey); } catch { return; }
+    recent.open = false;
+    updateRecent(today());
+    controls.q.focus();
+  });
+  window.addEventListener('storage', event=>{
+    if (!event.key || event.key === recentKey) updateRecent(today());
+  });
+  window.addEventListener('pageshow', () => updateRecent(today()));
   const cardPlaces = new Map(cards.map(card => [card, JSON.parse(card.dataset.locations)]));
   const matchesLocation = (card, value) => !value || cardPlaces.get(card).includes(value) || card.dataset.location === value;
   const controls = {
@@ -378,6 +443,7 @@
     stage: byId("stage"),
     sort: byId("sort"),
   };
+  const suggest = assistSearch(controls.q, byId('empty-state'), 'india', track);
   const advanced = byId('advanced-filters');
   const pageSize = 20;
   let page = 1;
@@ -523,26 +589,22 @@
     const addedSince = controls.added.value
       ? new Date(Date.parse(date + 'T00:00:00+05:30') - (Number(controls.added.value) - 1) * 86400000).toISOString()
       : '';
+    updateRecent(date);
     const currentTime = now.toISOString();
     const active = card => activeOn(card, date);
     const focusedCardControl = list.contains(document.activeElement) ? document.activeElement : null;
     const focusedRow = focusedCardControl?.closest('.job-card');
     const oldIndex = focusedRow ? [...list.querySelectorAll('.job-card:not([hidden])')].indexOf(focusedRow) : -1;
-    const tokens = controls.q.value
-      .trim()
-      .toLowerCase()
-      .split(/\s+/)
-      .filter(Boolean);
+    const tokens = queryTerms(controls.q.value);
     const range = controls.experience.value
       ? controls.experience.value.split("-").map(Number)
       : null;
-    const matching = cards
+    const eligible = cards
       .filter((card) => {
         const d = card.dataset;
         return (
           active(card) &&
           (savedOnly ? saved.has(d.id) : !card.hasAttribute('data-abroad')) &&
-          tokens.every((token) => d.search.includes(token)) &&
           (!controls.company.value || controls.company.value === d.company) &&
           (!controls.type.value || controls.type.value === d.type) &&
           (!addedSince || (d.ingested >= addedSince && d.ingested <= currentTime)) &&
@@ -555,6 +617,7 @@
               (d.max === "" ? Infinity : Number(d.max)) >= range[0]))
         );
       });
+    const matching = eligible.filter(card => matchesTerms(indexCard(card), tokens));
     // Each chart honors the other filters so its bars remain useful for switching choices.
     const candidates = matching.filter(card => !controls.mode.value || card.dataset.mode === controls.mode.value);
     const cityCounts = [];
@@ -577,6 +640,9 @@
     drawBars(byId('mode-chart'), modeCounts, controls.mode.value, scale);
     // Filtering preserves the build's newest-added order and its tie-breakers.
     const filtered = candidates.filter(card => matchesLocation(card, controls.location.value));
+    const pool = eligible.filter(card => (!controls.mode.value || card.dataset.mode === controls.mode.value)
+      && matchesLocation(card, controls.location.value));
+    suggest(pool.map(card => indexCard(card)), filtered.length, savedOnly ? 'saved' : 'india');
     const chartResults = byId('chart-result-link');
     chartResults.href = filtered.length ? '#open-roles' : '#empty-state';
     chartResults.textContent = filtered.length

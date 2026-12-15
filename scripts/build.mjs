@@ -8,8 +8,9 @@ import { readIngestionTimes } from './ingestion.mjs';
 import { linkedinPeopleLinks } from './linkedin.mjs';
 import { jobLocations, locationOptions, locationSearchTerms } from './locations.mjs';
 import { browseCollections, isInternship, roleTopics } from './browse.mjs';
-import { discoveryHead, jobPreview } from './seo.mjs';
-import { relocationListings, relocationPage, relocationPlace, movingSupport } from './relocation.mjs';
+import { companyPages, countryPages, relatedJobs, distinctTitles, jobPath, jobPlace } from './discovery.mjs';
+import { discoveryHead, jobPreview, reviewedPosting } from './seo.mjs';
+import { relocationListings, relocationPage, relocationPlace, movingSupport, regionTerms } from './relocation.mjs';
 import { practiceCompanies, practiceLimit, practicePage, practicePath } from './dsa.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
@@ -40,6 +41,7 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
   }
   validateCompanyEligibility(allJobs, companyAudit ?? JSON.parse(await readFile(join(root, 'data/company-funding.json'), 'utf8')));
   const jobs = activeJobs(allJobs, today);
+  const reviewed = csv === undefined ? JSON.parse(await readFile(join(root, 'data/job-posting-details.json'), 'utf8')) : {};
   if (validateOnly) return { total: allJobs.length, active: jobs.length };
   const linkedinData = JSON.parse(await readFile(join(root, 'data/company-linkedin.json'), 'utf8'));
   const linkedinCompanies = new Map();
@@ -76,10 +78,22 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
   const relocationPath = 'relocation/';
   const internshipsPath = 'internships/';
   const internships = activeJobs([...jobs, ...overseas].filter(isInternship), today);
+  const allActive = activeJobs([...jobs, ...overseas], today);
+  const employers = companyPages(allActive);
+  const countries = countryPages(overseas);
+  const companyIndex = new Map(employers.map(page => [page.label, page]));
+  const byCountry = new Map(countries.map(page => [page.jobs[0].country, page]));
+  const recommendations = new Map([...relatedJobs(jobs), ...relatedJobs(overseas)]);
+  const previews = new Map(allActive.map(j => [j, j.country ? {
+    title: j.title + ' at ' + j.company + ' | ' + jobPlace(j) + ' | Go Careers', description: j.description,
+  } : jobPreview(j)]));
+  distinctTitles(previews);
+  const indiaInterns = collections.find(c => c.slug === 'engineering-internships-india');
+  const directory = 'companies/';
   const browseMenu = collections.length ? `<nav class="browse-menu container" aria-label="Browse startup jobs"><h2>Browse startup jobs</h2>${['Role', 'Location'].map(group => {
     const links = collections.filter(c => c.group === group).map(c => `<a href="${browsePath(c)}">${e(c.label)}</a>`).join('');
     return links ? `<div><strong>${group}</strong>${links}</div>` : '';
-  }).join('')}</nav>` : '';
+  }).join('')}${employers.length ? '<div><strong>Hiring</strong><a href="companies/">Browse companies</a></div>' : ''}</nav>` : '';
   const placeOption = place => `<option value="${e(place.id)}" data-label="${e(place.label)}" data-aliases="${e(JSON.stringify(place.aliases.map(alias => alias.toLowerCase())))}">${e(place.label)} (${place.count})</option>`;
   const otherPlaces = new Set(['remote', 'city-unspecified']);
   const locationChoices = `<option value="" data-label="All locations">All locations (${jobs.length})</option><optgroup label="Cities" data-cities>${places.filter(place => !otherPlaces.has(place.id)).map(placeOption).join('')}</optgroup><optgroup label="Other options">${places.filter(place => otherPlaces.has(place.id)).map(placeOption).join('')}</optgroup>`;
@@ -105,7 +119,7 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     ...(job.experience_min === null && job.experience_max === null ? [] : [experience(job)]),
   ].map(value => `<span>${e(value)}</span>`).join('');
   const saveButton = (job, compact = false) => `<button type="button" class="save-job ${compact ? 'save-compact' : ''}" data-save-id="${e(job.id)}" data-save-title="${e(job.title + ' at ' + job.company)}" aria-label="Save ${e(job.title)} at ${e(job.company)}" aria-pressed="false" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg><span class="save-label${compact ? ' sr-only' : ''}">Save job</span></button>`;
-  const card = (job, index, prefix = '') => {
+  const card = (job, index, prefix = '', includeSupport = false) => {
     const abroad = !!job.country;
     const recordId = abroad ? relocationPath + job.id : job.id;
     const href = prefix + (abroad ? recordId : 'jobs/' + job.id) + '/';
@@ -113,8 +127,10 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     const locations = abroad
       ? job.city.split(/\s+or\s+/i).map(city => relocationPlace({...job, city}))
       : jobLocations(location, job.work_mode).map(place => place.id);
-    const search = abroad ? [job.title, job.company, location, job.description, job.visa_support, job.relocation_support]
-      : [job.title, job.company, location, locationSearchTerms(location, job.work_mode), ...job.skills];
+    const search = abroad ? [job.title, job.company, location, job.description, job.visa_support, job.relocation_support,
+        regionTerms(job.country), job.country, job.country === 'GB' ? 'UK' : '', 'abroad']
+      : [job.title, job.company, location, locationSearchTerms(location, job.work_mode), 'India', job.work_mode, job.employment_type,
+        job.experience_min === 0 ? 'graduate' : '', ...job.skills];
     const salary = abroad ? '' : salarySummary(job);
     const qualifiers = abroad ? [location, job.experience].filter(Boolean).map(text => `<span>${e(text)}</span>`).join('') : cardTags(job);
     const minimumYears = abroad && !/preferred/i.test(job.experience || '') ? job.experience?.match(/^(\d+)\+ years?\b/i)?.[1] : job.experience_min;
@@ -124,7 +140,7 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     return `<article class="job-card"${attributes} data-id="${e(recordId)}" data-ingested="${e(job.ingested_at)}" data-posted="${e(job.posted_date)}" data-expiry="${e(job.expiry_date || '')}" data-window-end="${windowEnd(job.posted_date)}" data-company="${e(job.company)}" data-location="${e(location)}" data-locations="${e(JSON.stringify(locations))}" data-mode="${e(job.work_mode ?? 'Not specified')}" data-type="${e(job.employment_type ?? '')}" data-min="${minimumYears ?? ''}" data-max="${job.experience_max ?? ''}" data-search="${e(search.join(' ').toLowerCase())}">
     ${badge(job, prefix, index >= 4 || abroad)}<div class="job-heading"><h3><a href="${e(href)}">${e(job.title)}</a></h3><p class="company-name">${e(job.company)}${job.is_demo ? '<span class="sample-tag">Sample</span>' : ''}</p><div class="job-meta">${qualifiers}${job.ingested_at ? `<time class="added-date" datetime="${e(job.ingested_at)}">Added ${addedDate.format(new Date(job.ingested_at))}</time>` : ''}</div></div>
     <div class="job-summary">${salary ? `<div class="salary-block"><span class="salary-label">Expected salary</span><p class="salary">${e(salary)}</p></div>` : ''}<div class="row-actions">${saveButton({...job, id: recordId}, true)}<a class="row-link" href="${e(href)}" aria-label="View ${e(job.title)} at ${e(job.company)}">View job <span aria-hidden="true">→</span></a></div></div>
-  </article>`;
+  ${includeSupport ? movingSupport(job) : ''}</article>`;
   };
   const jobCharts = `<details id="job-charts" class="job-charts" data-view="city" hidden>
     <summary><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M4 5h16M4 12h11M4 19h6"/></svg>Explore job charts</summary>
@@ -135,7 +151,7 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     </div><div class="chart-footer"><span>Select a bar to filter jobs. Select it again to clear.</span><a id="chart-result-link" href="#open-roles">View results ↓</a></div></details>`;
   const navigation = (path, prefix) => {
     const links = [
-      {icon: 'search', label: 'Browse jobs', text: 'Browse<span class="nav-suffix"> jobs</span>', href: '', view: 'all', current: path === '' ? 'page' : /^(jobs|browse)\//.test(path) ? 'location' : ''},
+      {icon: 'search', label: 'Browse jobs', text: 'Browse<span class="nav-suffix"> jobs</span>', href: '', view: 'all', current: path === '' ? 'page' : /^(jobs|browse|companies)\//.test(path) ? 'location' : ''},
       {icon: 'globe', label: 'Jobs abroad with relocation', text: '<span class="nav-full">Jobs abroad</span><span class="nav-compact">Abroad</span>', href: relocationPath, current: path === relocationPath ? 'page' : path.startsWith(relocationPath) && 'location'},
       {icon: 'graduation', label: 'Internships', text: '<span class="nav-full">Internships</span><span class="nav-compact">Interns</span>', href: internshipsPath, current: path === internshipsPath && 'page'},
       {icon: 'bookmark', label: 'Saved jobs', text: 'Saved<span class="nav-suffix"> jobs</span>', href: '?saved=1', view: 'saved'},
@@ -145,8 +161,14 @@ export async function build({ output = join(root, 'dist'), csv, today = indiaDat
     return `<nav aria-label="Main navigation">${links.map(({icon, label, text, href, view, current}) => `<a href="${prefix}${href}" aria-label="${label}" class="nav-item${current ? ' nav-current' : ''}${view === 'saved' ? ' saved-nav' : ''}"${current ? ` aria-current="${current}"` : ''}${view ? ` data-nav-view="${view}"` : ''}${view === 'saved' ? ' hidden' : ''}>
       <svg class="ui-icon" aria-hidden="true" width="18" height="18"><use href="${prefix}assets/navigation.svg#${icon}"></use></svg><span>${text}</span></a>`).join('')}</nav>`;
   };
-  const shell = ({ title, description, body, prefix = './', path = '', noindex = false, type, crumbs, source }) => `<!doctype html>
-<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)}</title><meta name="description" content="${e(description)}"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#ffffff">${discoveryHead({ base: canonicalBase, path, title, description, type, crumbs, source, noindex: noindex || demo })}<link rel="icon" href="${prefix}assets/favicon.png" type="image/png"><link rel="stylesheet" href="${prefix}assets/styles.css?v=${styleVersion}">${analyticsEnabled ? `<script src="${prefix}assets/analytics.js?v=${analyticsVersion}" defer></script>` : ''}<script src="${prefix}assets/app.js?v=${scriptVersion}" defer></script>${path.startsWith(practicePath()) ? `<script src="${prefix}assets/practice.js?v=${practiceVersion}" defer></script>` : ''}${path === applicationsPath || (path.startsWith('jobs/') || (path.startsWith(relocationPath) && path !== relocationPath)) ? `<script src="${prefix}assets/applications.js?v=${trackerVersion}" defer></script>` : ''}${analyticsEnabled ? '<script id="umami-tracker" defer src="https://cloud.umami.is/script.js" data-website-id="e6cb80e5-9b47-4a06-823e-7d76c5c0e762" data-domains="go-careers.github.io" data-auto-pageview="false" data-before-send="goCareersBeforeSend"></script>' : ''}</head>
+  const titles = new Map();
+  function pageTitle(title, path) {
+    if (titles.has(title)) console.warn('Duplicate page title', title, titles.get(title), path);
+    titles.set(title, path);
+    return e(title);
+  }
+  const shell = ({ title, description, body, prefix = './', path = '', noindex = false, type, crumbs, source, posting }) => `<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${pageTitle(title, path)}</title><meta name="description" content="${e(description)}"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#ffffff">${discoveryHead({ base: canonicalBase, path, title, description, type, crumbs, source, posting, noindex: noindex || demo })}<link rel="icon" href="${prefix}assets/favicon.png" type="image/png"><link rel="stylesheet" href="${prefix}assets/styles.css?v=${styleVersion}">${analyticsEnabled ? `<script src="${prefix}assets/analytics.js?v=${analyticsVersion}" defer></script>` : ''}<script type="module" src="${prefix}assets/app.js?v=${scriptVersion}" defer></script>${path.startsWith(practicePath()) ? `<script src="${prefix}assets/practice.js?v=${practiceVersion}" defer></script>` : ''}${path === applicationsPath || (path.startsWith('jobs/') || (path.startsWith(relocationPath) && path !== relocationPath)) ? `<script src="${prefix}assets/applications.js?v=${trackerVersion}" defer></script>` : ''}${analyticsEnabled ? '<script id="umami-tracker" defer src="https://cloud.umami.is/script.js" data-website-id="e6cb80e5-9b47-4a06-823e-7d76c5c0e762" data-domains="go-careers.github.io" data-auto-pageview="false" data-before-send="goCareersBeforeSend"></script>' : ''}</head>
 <body><a class="skip-link" href="#main">Skip to content</a>${demo ? '<div class="demo-bar">Preview · All sample listings are fictional. Applications are disabled.</div>' : ''}<header id="top" tabindex="-1" class="site-header"><div class="container nav"><a class="brand" href="${prefix}" aria-label="Go Careers home"><img class="brand-logo" src="${prefix}assets/logo.jpg" alt="" width="46" height="46"><span class="brand-copy">Go Careers</span></a>${navigation(path, prefix)}</div></header>
 ${body}<p id="save-status" class="save-status" role="status" aria-live="polite"></p><footer class="site-footer" id="about-board"><div class="container footer-inner"><p><strong>Go Careers</strong></p><a href="${prefix}about/">How listings are selected</a><span>© ${today.slice(0, 4)}</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer></body></html>`;
   const index = shell({ title: 'Startup Jobs in India for Software, AI & ML Engineers | Go Careers', type: 'CollectionPage', description: 'Find software engineering, AI and machine learning jobs at private startups hiring in India. Filter by experience, city or remote work and apply on the original listing.', body: `
@@ -162,7 +184,7 @@ ${body}<p id="save-status" class="save-status" role="status" aria-live="polite">
 <a href="${relocationPath}" aria-label="Jobs abroad"><span class="nav-full">Jobs abroad</span><span class="nav-compact">Abroad</span></a>
 <a href="${internshipsPath}">Internships</a>
 <button id="saved-view" type="button" aria-pressed="false" hidden><span>Saved<span class="board-label-suffix"> jobs</span></span> <span id="saved-count">0</span></button></div><div class="filter-toggle-bar" id="filter-toggle-bar" hidden><button id="filter-toggle" class="button secondary" type="button" aria-controls="filters" aria-expanded="false"><span>Filters<span id="filter-count"></span></span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7h7m4 0h7M3 17h12m4 0h2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="17" r="2"/></svg></button></div><span class="saved-hint" id="saved-hint" hidden>Saved on this browser</span></div><aside class="filters" id="filters" hidden><div class="filter-heading"><h2>Filter jobs</h2><button class="text-button" type="button" id="reset">Clear all</button></div><div class="filter-field"><label for="experience">Your experience</label><select id="experience" name="experience">${option('', 'Any experience')}${option('0', 'Fresher · 0 years')}${option('0-2', '0–2 years')}${option('3-5', '3–5 years')}${option('6-10', '6–10 years')}${option('11-60', '11+ years')}</select></div><div class="filter-field"><label for="company">Company</label><select id="company" name="company">${option('', 'All startups')}${unique('company').map(v => option(v)).join('')}</select></div><div class="filter-field"><label for="location">Location</label><select id="location" name="location">${locationChoices}</select></div><div class="filter-field"><label for="mode">Work style</label><select id="mode" name="mode">${option('', 'Any work style')}${['Remote', 'Hybrid', 'On-site', 'Not specified'].map(v => option(v)).join('')}</select></div><div class="filter-field"><label for="type">Job type</label><select id="type" name="type">${option('', 'All job types')}${unique('employment_type').map(v => option(v)).join('')}</select></div>${advancedFilters}<button type="button" id="filters-done" class="button filters-done">Show results</button></aside>
-<div class="results">${jobCharts}<div id="active-filters" class="active-filters" role="group" aria-label="Applied filters" hidden></div><div class="results-toolbar"><div class="results-heading"><h2 id="open-roles" tabindex="-1">Open roles</h2><p id="result-count" role="status" aria-live="polite">${jobs.length} ${demo ? 'sample ' : ''}opportunities</p></div><div id="sort-control" hidden><label for="sort">Sort by</label><select id="sort" aria-label="Sort jobs by"><option value="newest">Recently added</option><option value="oldest">Earliest added</option></select></div></div><noscript><p class="notice">All current listings are shown below. Enable JavaScript to search and filter them.</p></noscript><div id="job-list">${jobs.map((job, index) => card(job, index)).join('')}</div><template id="relocation-bookmarks">${overseas.map((job, index) => card(job, index)).join('')}</template><div id="empty-state" class="empty-state" ${jobs.length ? 'hidden' : ''}><span aria-hidden="true">⌕</span><h3 id="empty-title" tabindex="-1">${jobs.length ? 'No matching opportunities' : 'Good things are on their way'}</h3><p id="empty-description">${jobs.length ? 'Try a broader search or clear your filters.' : 'There are no open roles listed right now. Check back soon.'}</p><button type="button" class="button secondary" id="empty-reset" hidden>Clear all filters</button><button type="button" class="button secondary" id="empty-browse" hidden>Browse all jobs</button></div><nav id="pagination" class="pagination" aria-label="Job result pages" hidden><button id="previous" type="button">← Previous</button><div class="page-picker"><label for="page-select" id="page-label">Page</label><select id="page-select" aria-label="Go to results page"></select></div><button id="next" type="button">Next →</button></nav></div></div></div></section>
+<div class="results">${jobCharts}<details id="recent-jobs" class="recent-jobs" hidden><summary>Recently viewed <span></span></summary><div class="job-trail"></div><button type="button" class="text-button">Clear viewing history</button></details><div id="active-filters" class="active-filters" role="group" aria-label="Applied filters" hidden></div><div class="results-toolbar"><div class="results-heading"><h2 id="open-roles" tabindex="-1">Open roles</h2><p id="result-count" role="status" aria-live="polite">${jobs.length} ${demo ? 'sample ' : ''}opportunities</p></div><div id="sort-control" hidden><label for="sort">Sort by</label><select id="sort" aria-label="Sort jobs by"><option value="newest">Recently added</option><option value="oldest">Earliest added</option></select></div></div><noscript><p class="notice">All current listings are shown below. Enable JavaScript to search and filter them.</p></noscript><div id="job-list">${jobs.map((job, index) => card(job, index)).join('')}</div><template id="relocation-bookmarks">${overseas.map((job, index) => card(job, index)).join('')}</template><div id="empty-state" class="empty-state" ${jobs.length ? 'hidden' : ''}><span aria-hidden="true">⌕</span><h3 id="empty-title" tabindex="-1">${jobs.length ? 'No matching opportunities' : 'Good things are on their way'}</h3><p id="empty-description">${jobs.length ? 'Try a broader search or clear your filters.' : 'There are no open roles listed right now. Check back soon.'}</p><button type="button" class="button secondary" id="empty-reset" hidden>Clear all filters</button><button type="button" class="button secondary" id="empty-browse" hidden>Browse all jobs</button></div><nav id="pagination" class="pagination" aria-label="Job result pages" hidden><button id="previous" type="button">← Previous</button><div class="page-picker"><label for="page-select" id="page-label">Page</label><select id="page-select" aria-label="Go to results page"></select></div><button id="next" type="button">Next →</button></nav></div></div></div></section>
 ${browseMenu}</main>` });
   // All input is validated before replacing the generated output.
   await rm(output, { recursive: true, force: true });
@@ -208,22 +230,25 @@ ${browseMenu}</main>` });
   await mkdir(join(output, applicationsPath), { recursive: true });
   await writeFile(join(output, applicationsPath, 'index.html'), tracker);
   const relocationTitle = 'Jobs abroad with relocation';
+  const destinations = countries.length ? `<nav class="country-pages" aria-label="Browse relocation jobs by country"><strong>Explore by country</strong><div>${countries.map(c =>
+    `<a href="../${c.path}">${e(c.label)} <span>${c.jobs.length}</span></a>`).join('')}</div></nav>` : '';
   const relocation = shell({
     path: relocationPath, prefix: '../', type: 'CollectionPage', title: relocationTitle + ' | Go Careers',
     description: 'Engineering jobs outside India with employer-provided relocation support. Compare destinations, moving benefits and visa terms.',
     noindex: !overseas.length, crumbs: [homeCrumb, { name: relocationTitle, path: relocationPath }],
-    body: relocationPage(overseas, (job, index) => badge(job, '../', index > 3), linkedinCompanies),
+    body: relocationPage(overseas, (job, index) => badge(job, '../', index > 3), linkedinCompanies, destinations),
   });
   await mkdir(join(output, relocationPath), { recursive: true });
   await writeFile(join(output, relocationPath, 'index.html'), relocation);
   const internshipPage = shell({
-    path: internshipsPath, prefix: '../', type: 'CollectionPage', title: 'Startup engineering internships | Go Careers',
+    path: internshipsPath, prefix: '../', type: 'CollectionPage', title: 'Engineering internships in India and abroad | Go Careers',
     description: 'Find startup engineering internships in India and overseas internships with relocation support. Browse by role, company or skill.',
     noindex: !internships.length, crumbs: [homeCrumb, {name: 'Internships', path: internshipsPath}],
     body: `<main id="main" data-internships>
       <section class="hero"><div class="container hero-inner"><div class="intro"><h1>Engineering <em>internships.</em></h1><p>Explore openings in India and overseas roles with relocation support.</p></div>
       <form id="internship-search" role="search" hidden><label class="search-label" for="internship-query">Role, company, location or skill</label><div class="search-bar"><input id="internship-query" type="search" name="q" placeholder="e.g. Backend or Bengaluru"><button class="button" type="submit">Search</button></div></form></div></section>
       <section class="container internship-results" aria-labelledby="internship-heading"><div class="internship-toolbar"><div><h2 id="internship-heading">Open internships</h2><p id="internship-count" role="status">${internships.length} ${internships.length === 1 ? 'opening' : 'openings'} · Newest added first</p></div>
+      ${indiaInterns ? `<a class="scope-link" href="../${browsePath(indiaInterns)}">View internships in India only →</a>` : ''}
       <div id="internship-regions" class="internship-regions" role="group" aria-label="Internship location" hidden><button type="button" data-region="" aria-pressed="true">All</button><button type="button" data-region="india" aria-pressed="false">India</button><button type="button" data-region="abroad" aria-pressed="false">Abroad</button></div></div>
       <div class="collection-jobs">${internships.map((job, index) => card(job, index, '../')).join('')}</div>
       <div id="internship-empty" class="empty-state" ${internships.length ? 'hidden' : ''}><p>No open internships right now.</p><button class="button secondary" type="button" hidden>Clear filters</button><a class="button secondary" href="../">Browse all jobs</a></div></section></main>`,
@@ -247,21 +272,68 @@ ${browseMenu}</main>` });
     const description = `${heading}. Recent openings at ${sample}. Check the job brief, required skills and original application link.`;
     const content = shell({ title: heading + ' | Go Careers', description, type: 'CollectionPage', path, prefix: '../../',
       crumbs: [homeCrumb, { name: heading, path }],
-      body: `<main id="main" class="container collection-page" data-collection><a class="back-link" href="../../#opportunities">← All startup jobs</a><h1>${e(heading)}</h1><p class="collection-summary" data-collection-summary>${e(summary)}</p><h2 class="sr-only">Open roles</h2><div class="collection-jobs">${matches.map((job, index) => card(job, index, '../../')).join('')}</div></main>`,
+      body: `<main id="main" class="container collection-page" data-collection><a class="back-link" href="../../#opportunities">← All startup jobs</a><h1>${e(heading)}</h1><p class="collection-summary" data-collection-summary>${e(summary)}</p>${collection === indiaInterns ? '<a class="scope-link" href="../../internships/">Search internships in India and abroad →</a>' : ''}<h2 class="sr-only">Open roles</h2><div class="collection-jobs">${matches.map((job, index) => card(job, index, '../../')).join('')}</div></main>`,
     });
     await mkdir(join(output, path), { recursive: true });
     await writeFile(join(output, path, 'index.html'), content);
   }
+  if (employers.length) {
+    await mkdir(join(output, directory), {recursive:true});
+    const heading = 'Startups hiring engineers';
+    const body = `<main id="main" class="container collection-page"><a class="back-link" href="../">← Browse jobs</a>
+      <h1>${heading}</h1><p class="collection-summary">${employers.length} companies with multiple openings in India or abroad.</p>
+      <div class="company-directory">${employers.map(({jobs:rows,path,label}, i) =>
+        `<a href="../${path}">${badge(rows[0], '../', i > 5)}<span>${e(label)}<small>${rows.length} open roles</small></span><span aria-hidden="true">→</span></a>`).join('')}</div></main>`;
+    await writeFile(join(output,directory,'index.html'), shell({
+      prefix:'../', path:directory, title:heading+' | Go Careers', body, type:'CollectionPage',
+      description:'Compare engineering openings at private startups hiring in India and abroad. Browse current roles by company.',
+      crumbs:[homeCrumb, {name:'Companies', path:directory}],
+    }));
+  }
+  for (const page of [...employers, ...countries]) {
+    const {heading, path, jobs:rows} = page;
+    const country = path.startsWith(relocationPath);
+    const parent = country ? {name:'Jobs abroad',path:relocationPath} : {name:'Companies',path:directory};
+    const names = [...new Set(rows.map(j => country ? j.company : jobPlace(j)))];
+    const examples = new Intl.ListFormat('en-IN').format(names.slice(0,3));
+    const summary = `${rows.length} ${rows.length === 1 ? 'opening' : 'openings'} ${country ? 'at' : 'in'} ${examples}${names.length > 3 ? ' and more' : ''}.`;
+    const description = heading + '. ' + summary + (country ? ' Compare moving assistance and visa terms.' : ' Check skills, experience and application links.');
+    const body = `<main id="main" class="container collection-page" data-collection>
+      <a class="back-link" href="../../${parent.path}">← ${parent.name}</a>
+      <div class="directory-heading">${country ? '' : badge(rows[0],'../../')}<h1>${e(heading)}</h1></div>
+      <p class="collection-summary" data-collection-summary>${e(summary)}</p>
+      <h2 class="sr-only">Open roles</h2><div class="collection-jobs">${rows.map((job,i) =>
+        card(job,i,'../../',country)).join('')}</div></main>`;
+    await mkdir(join(output,path), {recursive:true});
+    await writeFile(join(output,path,'index.html'), shell({
+      prefix:'../../', path, title:heading+' | Go Careers', body, description, type:'CollectionPage',
+      crumbs:[homeCrumb,parent,{name:heading,path}],
+    }));
+  }
+  const moreJobs = job => {
+    const company = companyIndex.get(job.company);
+    const country = byCountry.get(job.country);
+    const similar = recommendations.get(job);
+    const links = [
+      company && `<a href="../../${company.path}">All roles at ${e(job.company)}</a>`,
+      country && `<a href="../../${country.path}">${e(country.heading)}</a>`,
+    ].filter(Boolean);
+    return (links.length ? `<nav class="related-collections" aria-label="More openings">${links.join('')}</nav>` : '') +
+      (similar.length ? `<section class="job-trail"><h2>Similar jobs</h2>${similar.map((j,i) =>
+        `<a href="../../${jobPath(j)}" data-window-end="${windowEnd(j.posted_date)}" data-expiry="${e(j.expiry_date || '')}">
+          ${badge(j, '../../', true)}<span>${e(j.title)}<small>${e(j.company)} · ${e(jobPlace(j))}</small></span><span aria-hidden="true">→</span></a>`
+      ).join('')}</section>` : '');
+  };
   const detailBody = ({job, recordId = job.id, applyURL, breadcrumb, meta, brief, facts, relatedLinks = ''}) => {
     const apply = job.is_demo ? '<div class="notice">This is a fictional sample listing. Applications are disabled.</div>' : `<a id="apply-link" class="button apply-button" href="${e(applyURL)}" target="_blank" rel="noopener noreferrer">Apply for this role <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
     const markApplied = job.is_demo ? '' : `<button type="button" id="mark-applied" class="button secondary" data-id="${e(recordId)}" data-title="${e(job.title)}" data-company="${e(job.company)}" aria-pressed="false" hidden>Mark as applied</button><p id="tracker-feedback" class="tracker-feedback" role="status"></p>`;
-    return `<main id="main" class="container detail-page" data-expiry="${e(job.expiry_date || '')}" data-window-end="${windowEnd(job.posted_date)}">${breadcrumb}<div class="detail-layout"><article class="detail-content"><div class="detail-heading">${badge(job, '../../')}<p class="company-name">${e(job.company)}${job.is_demo ? '<span class="sample-tag">Sample</span>' : ''}</p><h1>${e(job.title)}</h1><div class="job-meta">${meta}</div></div><div id="closed-notice" class="notice" hidden>This listing is no longer in our latest-jobs feed.</div>${brief}${networking(job)}${relatedLinks}</article><aside class="detail-sidebar"><h2>At a glance</h2>${apply}${saveButton({...job, id: recordId})}${markApplied}<dl>${facts}</dl><button id="share" class="button secondary" type="button" hidden>Copy job link</button><p id="share-status" class="apply-note" role="status"></p></aside></div></main>`;
+    return `<main id="main" class="container detail-page" data-record="${e(recordId)}" data-expiry="${e(job.expiry_date || '')}" data-window-end="${windowEnd(job.posted_date)}">${breadcrumb}<div class="detail-layout"><article class="detail-content"><div class="detail-heading">${badge(job, '../../')}<p class="company-name">${e(job.company)}${job.is_demo ? '<span class="sample-tag">Sample</span>' : ''}</p><h1>${e(job.title)}</h1><div class="job-meta">${meta}</div></div><div id="closed-notice" class="notice" hidden>This listing is no longer in our latest-jobs feed.</div>${brief}${networking(job)}${relatedLinks}${moreJobs(job)}</article><aside class="detail-sidebar"><h2>At a glance</h2>${apply}${saveButton({...job, id: recordId})}${markApplied}<dl>${facts}</dl><button id="share" class="button secondary" type="button" hidden>Copy job link</button><p id="share-status" class="apply-note" role="status"></p></aside></div></main>`;
   };
   for (const job of overseas) {
     const recordId = relocationPath + job.id;
     const path = recordId + '/';
     const place = relocationPlace(job);
-    const title = `${job.title} at ${job.company} | ${place} | Go Careers`;
+    const { title } = previews.get(job);
     const breadcrumb = '<nav class="detail-trail" aria-label="Breadcrumb"><a class="back-link" href="../#abroad-results-title">← Back to jobs abroad</a></nav>';
     const body = detailBody({job, recordId, applyURL: job.source_url, breadcrumb, meta: `<span>${e(place)}</span>`,
       brief: `<section class="description"><h2>Job brief</h2><p>${e(job.description)}</p></section>
@@ -277,24 +349,26 @@ ${browseMenu}</main>` });
     await writeFile(join(output, path, 'index.html'), content);
   }
   for (const job of jobs) {
-    const { title, description } = jobPreview(job);
+    const { title, description } = previews.get(job);
     const path = `jobs/${job.id}/`;
     const related = collections.filter(c => c.jobs.includes(job));
     const [primary, ...otherCollections] = related;
     const breadcrumb = `<nav class="detail-trail" aria-label="Breadcrumb"><a class="back-link" href="../../#opportunities">← Back to jobs</a>${primary ? `<span aria-hidden="true">›</span><a href="../../${browsePath(primary)}">${e(primary.label)}</a>` : ''}</nav>`;
     const crumbs = [homeCrumb, ...(primary ? [{ name: primary.heading, path: browsePath(primary) }] : []), { name: job.title, path }];
-    const relatedLinks = otherCollections.length ? `<nav class="related-collections" aria-label="Related job lists"><h2>Browse similar jobs</h2>${otherCollections.map(c => `<a href="../../${browsePath(c)}">${e(c.heading)}</a>`).join('')}</nav>` : '';
+    const relatedLinks = otherCollections.length ? `<nav class="related-collections" aria-label="Related job lists"><h2>Explore by role or location</h2>${otherCollections.map(c => `<a href="../../${browsePath(c)}">${e(c.heading)}</a>`).join('')}</nav>` : '';
+    const brief = `<section class="description"><h2>Job brief</h2>${job.description.split(/\r?\n\s*\r?\n/).filter(p => !p.startsWith('Summary of the employer’s listing.')).map(p => `<p>${e(p).replace(/\r?\n/g, '<br>')}</p>`).join('')}</section>${job.skills.length ? `<section class="description"><h2>Key skills</h2><div class="skills required-skills">${job.skills.map(skill => `<span>${e(skill)}</span>`).join('')}</div></section>` : ''}`;
+    const review = reviewedPosting(job, reviewed[job.id], brief);
     const body = detailBody({job, applyURL: job.apply_url, breadcrumb, meta: tags(job), relatedLinks,
-      brief: `<section class="description"><h2>Job brief</h2>${job.description.split(/\r?\n\s*\r?\n/).filter(p => !p.startsWith('Summary of the employer’s listing.')).map(p => `<p>${e(p).replace(/\r?\n/g, '<br>')}</p>`).join('')}</section>${job.skills.length ? `<section class="description"><h2>Key skills</h2><div class="skills required-skills">${job.skills.map(skill => `<span>${e(skill)}</span>`).join('')}</div></section>` : ''}`,
+      brief: brief + (review?.extra || ''),
       facts: `<dt>Location</dt><dd>${e(job.location)}${job.work_mode !== 'Not specified' && job.location !== job.work_mode ? ` · ${e(job.work_mode)}` : ''}</dd><dt>Employment</dt><dd>${e(job.employment_type)}</dd><dt>Experience</dt><dd>${e(experience(job))}</dd>${compensation(job)}${job.ingested_at ? `<dt>Added to Go Careers</dt><dd><time datetime="${job.ingested_at}">${dateLabel(indiaDate(new Date(job.ingested_at)))}</time></dd>` : ''}${job.posted_date ? `<dt>Posted</dt><dd><time datetime="${job.posted_date}">${dateLabel(job.posted_date)}</time></dd>` : ''}${job.expiry_date ? `<dt>Apply by (IST)</dt><dd><time datetime="${job.expiry_date}">${dateLabel(job.expiry_date)}</time></dd>` : ''}`,
     });
-    const content = shell({title, description, prefix: '../../', path, crumbs, source: job.apply_url, body});
+    const content = shell({title, description, prefix: '../../', path, crumbs, source: job.apply_url, posting: review?.posting, body});
     await mkdir(join(output, 'jobs', job.id), { recursive: true });
     await writeFile(join(output, 'jobs', job.id, 'index.html'), content);
   }
   await writeFile(join(output, '404.html'), shell({ title: 'Page not found | Go Careers', description: 'This opportunity may have closed or moved.', path: '404.html', noindex: true, prefix: canonicalBase || '/', body: `<main id="main" class="container not-found"><h1>Page not found</h1><p>The job may have closed, or the link may be incorrect.</p><a class="button" href="${e(canonicalBase || '/')}">Explore current opportunities →</a></main>` }));
   if (canonicalBase && !demo) {
-    await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', aboutPath, ...practicePages.map(practicePath), ...(internships.length ? [internshipsPath] : []), ...(overseas.length ? [relocationPath, ...overseas.map(job => relocationPath + job.id + '/')] : []), ...collections.map(browsePath), ...jobs.map(job => `jobs/${job.id}/`)].map(path => `<url><loc>${e(canonicalBase + path)}</loc></url>`).join('')}</urlset>`);
+    await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', aboutPath, ...practicePages.map(practicePath), ...(internships.length ? [internshipsPath] : []), ...(overseas.length ? [relocationPath, ...overseas.map(job => relocationPath + job.id + '/')] : []), ...collections.map(browsePath), ...countries.map(c => c.path), ...(employers.length ? [directory, ...employers.map(c => c.path)] : []), ...jobs.map(job => `jobs/${job.id}/`)].map(path => `<url><loc>${e(canonicalBase + path)}</loc></url>`).join('')}</urlset>`);
     await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${canonicalBase}sitemap.xml\n`);
   } else await writeFile(join(output, 'robots.txt'), demo ? 'User-agent: *\nDisallow: /\n' : 'User-agent: *\nAllow: /\n');
   return { total: allJobs.length, active: jobs.length };

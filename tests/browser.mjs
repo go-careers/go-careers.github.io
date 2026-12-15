@@ -81,6 +81,7 @@ try {
     const resultId = await page.locator('.job-card:visible').first().getAttribute('data-id');
     await page.locator('.job-card:visible h3 a').first().click();
     await page.getByRole('link', { name: 'Back to your results' }).click();
+    await page.waitForFunction(() => document.querySelector('#page-select').value === '2');
     assert.equal(new URL(page.url()).searchParams.get('page'), '2');
     assert.equal(await page.locator('.job-card:visible').first().getAttribute('data-id'), resultId);
     await page.locator('#page-select').selectOption('1');
@@ -283,8 +284,8 @@ try {
     }
     assert.equal(await page.locator('#compensation').count(), 1);
     if (job.company_logo) {
-      await page.waitForFunction(() => [...document.querySelectorAll('.company-logo img')].every(img => img.complete && img.naturalWidth > 0));
-      assert.equal(await page.locator('.company-logo img').getAttribute('src'), `../../assets/companies/${job.company_logo}`);
+      await page.waitForFunction(() => [...document.querySelectorAll('.detail-heading .company-logo img')].every(img => img.complete && img.naturalWidth > 0));
+      assert.equal(await page.locator('.detail-heading .company-logo img').getAttribute('src'), `../../assets/companies/${job.company_logo}`);
     }
     assert.equal(await page.locator('.funding-tag, .funding-checked').count(), 0);
     assert.equal(await page.locator('.funding-source').count(), 0);
@@ -304,13 +305,14 @@ try {
   assert.equal(await internshipCards.count(), indiaInterns.length);
   if (indiaInterns.length) {
     const employer = indiaInterns[0].company;
-    await page.getByRole('searchbox').fill(employer);
+    await page.getByRole('combobox').fill(employer);
+    await page.waitForURL(url => url.searchParams.get('q') === employer);
     const resultsURL = page.url();
     await internshipCards.first().locator('h3 a').click();
     await page.getByRole('link', {name: '← Back to internships'}).click();
     assert.equal(page.url(), resultsURL);
-    assert.equal(await page.getByRole('searchbox').inputValue(), employer);
-    await page.getByRole('searchbox').fill('no-such-internship-0000');
+    assert.equal(await page.getByRole('combobox').inputValue(), employer);
+    await page.getByRole('combobox').fill('no-such-internship-0000');
     assert.equal(await internshipCards.count(), 0);
     await page.getByRole('button', {name: 'Clear filters'}).click();
     assert.ok(await internshipCards.count() >= indiaInterns.length);

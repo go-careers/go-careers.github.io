@@ -9,8 +9,9 @@ const visaLabels = new Map([
   ['sponsorship', 'Sponsorship offered'], ['conditional', 'Case by case'],
   ['assistance', 'Visa assistance'], ['confirm', 'Confirm with employer'],
 ]);
-const roles = [...roleTopics,
-  ['infrastructure', 'Cloud and infrastructure', /\b(cloud|infrastructure|data platform)\b/i],
+const roles = [...roleTopics.filter(([key]) => !['mobile','leadership','platform','data-engineering'].includes(key)),
+  ['data-engineering', 'Data engineering', /\b(?:data engineer\w*|analytics engineer\w*|dataops|etl)\b/i],
+  ['infrastructure', 'Cloud and infrastructure', /\b(cloud|infrastructure|platforms?)\b/i],
   ['management', 'Engineering leadership', /\b(manager|head of|director)\b/i],
   ['robotics', 'Robotics and embedded', /\b(robot(?:ic|ics)?|embedded|controls engineer)\b/i],
   ['research', 'Research', /\b(research|postdoc\w*)\b/i],
@@ -72,7 +73,15 @@ export const movingSupport = job => `<dl class="moving-support">
   <div><dt><span aria-hidden="true">📦</span> Moving assistance</dt><dd>${e(job.relocation_support)}</dd></div>
   <div><dt><span aria-hidden="true">🛂</span> Visa support</dt><dd>${e(job.visa_support)}</dd></div></dl>`;
 
-export function relocationPage(jobs, companyMark, linkedinCompanies = new Map()) {
+export function regionTerms(country) {
+  if ('AL AD AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH UA GB VA'.split(' ').includes(country)) return 'Europe European';
+  if (['CA','US','MX'].includes(country)) return 'North America';
+  if (['JP', 'SG'].includes(country)) return country === 'SG' ? 'Southeast Asia' : 'East Asia';
+  if (['NZ','AU'].includes(country)) return 'Oceania';
+  return '';
+}
+
+export function relocationPage(jobs, companyMark, linkedinCompanies = new Map(), destinations = '') {
   const facets = jobs.map(jobFilters);
   const fields = [
     ['country', 'Destination', 'All countries', code => countryNames.of(code)],
@@ -92,7 +101,7 @@ export function relocationPage(jobs, companyMark, linkedinCompanies = new Map())
     return select(key, label, any, options);
   }).join('') + select('posted', 'Date posted', 'Any date', [['1', 'Today'], ['7', 'Last 7 days'], ['14', 'Last 14 days']]);
   const cards = jobs.map((job, index) => {
-    return `<article class="relocation-row" data-id="relocation/${e(job.id)}" data-country="${job.country}" data-filters="${e(JSON.stringify(facets[index]))}" data-posted="${job.posted_date}" data-window-end="${windowEnd(job.posted_date)}" data-expiry="${job.expiry_date || ''}">
+    return `<article class="relocation-row" data-id="relocation/${e(job.id)}" data-country="${job.country}" data-region="${regionTerms(job.country)}" data-filters="${e(JSON.stringify(facets[index]))}" data-posted="${job.posted_date}" data-window-end="${windowEnd(job.posted_date)}" data-expiry="${job.expiry_date || ''}">
     <div class="relocation-role">
       <div class="relocation-card-top"><div class="relocation-identity">${companyMark(job, index)}<div><p class="relocation-company">${e(job.company)}</p>
         <p class="relocation-place"><span aria-hidden="true">${flag(job.country)}</span> ${e(relocationPlace(job))}</p></div></div>
@@ -117,7 +126,7 @@ export function relocationPage(jobs, companyMark, linkedinCompanies = new Map())
         <button class="button" type="submit">Search</button>
       </form>
     </div><div class="relocation-photo"><img src="../assets/relocation-flight.webp" alt="" width="1152" height="740" fetchpriority="high"></div></header>
-    <div class="relocation-directory">
+    ${destinations}<div class="relocation-directory">
       <aside class="destination-panel" id="destination-field" aria-label="Relocation job filters" hidden>
         <details id="abroad-filters" class="advanced-filters" open>
           <summary>Filters <span id="abroad-filter-count"></span></summary>

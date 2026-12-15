@@ -8,6 +8,13 @@ export const roleTopics = [
   ['frontend', 'Frontend engineering', /\bfront[ -]?end\b/i],
   ['full-stack', 'Full-stack engineering', /\bfull[ -]?stack\b/i],
   ['devops-sre', 'DevOps and SRE', /\b(devops|sre|site reliability)\b/i],
+  ['platform', 'Platform and cloud', /\b(platforms?|cloud|infrastructure|kubernetes|systems engineer|dataops)\b/i],
+  ['security', 'Security engineering', /\b(cybersecurity|security|infosec|appsec|devsecops)\b/i],
+  ['qa', 'QA and test automation', /\b(qa|sdet|quality (?:engineer\w*|assurance)|test(?:ing)?|automation engineer)\b/i],
+  ['mobile', 'Mobile engineering', /\b(mobile|android|ios|react native|flutter)\b/i],
+  ['data-engineering', 'Data engineering', /\b(data engineer\w*|analytics engineer\w*|data platform|dataops|etl)\b/i],
+  ['leadership', 'Engineering leadership', /\b(engineering manager|manager.{0,18}engineering|head of engineering|director|cto)\b/i],
+  ['software', 'Software engineering', /\b(software|swe|sde\d*|developer|member of technical staff)\b/i],
 ];
 const metros = new Set(['bengaluru', 'chennai', 'delhi-ncr', 'hyderabad', 'mumbai', 'pune']);
 

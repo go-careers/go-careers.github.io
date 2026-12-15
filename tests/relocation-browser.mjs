@@ -106,7 +106,7 @@ try {
     assert.equal(new URL(page.url()).search, '?posted=7');
     assert.deepEqual(await sources(), jobs.filter(j => j.posted_date >= week).map(j => j.source_url));
     await page.goto(listURL);
-    const query = page.getByRole('searchbox', {name:'Search roles, companies or cities'});
+    const query = page.getByRole('combobox', {name:'Search roles, companies or cities'});
     const text = job.company.toUpperCase();
     const heading = page.locator('#abroad-results-title');
     await query.fill(text);
