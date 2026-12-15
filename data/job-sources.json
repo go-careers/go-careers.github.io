@@ -21036,6 +21036,411 @@
       ],
       "ownership_checked_at": "2026-12-14",
       "verification_note": "The current employer description identifies investor backing and the Hyderabad engineering team. The official makeplane repository confirms the work management product. The December 10 private ownership and seed evidence remains consistent with these sources. YC’s payroll company named Plane is unrelated."
+    },
+    {
+      "id": "ai-accountant-d99083fd95",
+      "company": "AI Accountant",
+      "title": "Engineering Intern (VA)",
+      "source_title": "Intern-Engineering (VA)",
+      "source_job_id": "D99083FD95",
+      "source_url": "https://apply.workable.com/ai-accountant/j/D99083FD95/",
+      "application_url": "https://apply.workable.com/ai-accountant/j/D99083FD95/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/ai-accountant/jobs/D99083FD95",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-14T00:00:00.000Z",
+      "posted_date": "2026-12-14",
+      "checked_at": "2026-12-15T03:30:51.869838+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/ai-accountant"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/aiacc",
+        "https://www.aiaccountant.com/about-us",
+        "https://www.ycombinator.com/companies/karbon-card"
+      ],
+      "verification_note": "Published vacancy and employer application checked. No matching historical requisition found.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "on_site",
+      "source_commitment": null,
+      "application_form_url": "https://apply.workable.com/ai-accountant/j/D99083FD95/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "innovaccer-b13db092eb",
+      "company": "Innovaccer",
+      "title": "Software Development Engineer III, Backend (Data Platform)",
+      "source_title": "4859-Software Development Engineer-III Backend (Data Platform)",
+      "source_job_id": "B13DB092EB",
+      "source_url": "https://apply.workable.com/innovaccer-analytics/j/B13DB092EB/",
+      "application_url": "https://apply.workable.com/innovaccer-analytics/j/B13DB092EB/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/innovaccer-analytics/jobs/B13DB092EB",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-14T00:00:00.000Z",
+      "posted_date": "2026-12-14",
+      "checked_at": "2026-12-15T03:30:51.866736+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/innovaccer-analytics"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/innovaccer/",
+        "https://innovaccer.com/"
+      ],
+      "verification_note": "Employer requisition HIR-4859. Workable tenant Innovaccer Analytics matches Innovaccer engineering.",
+      "source_location": {
+        "city": "Noida",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Uttar Pradesh"
+      },
+      "source_workplace": "on_site",
+      "source_commitment": "full",
+      "application_form_url": "https://apply.workable.com/innovaccer-analytics/j/B13DB092EB/apply/",
+      "application_http_status": 200,
+      "employer_requisition": "HIR-4859"
+    },
+    {
+      "id": "proximity-works-e35656b32d",
+      "company": "Proximity Works",
+      "title": "Senior Data Engineer",
+      "source_title": "Senior Data Engineer",
+      "source_job_id": "E35656B32D",
+      "source_url": "https://apply.workable.com/prox-works/j/E35656B32D/",
+      "application_url": "https://apply.workable.com/prox-works/j/E35656B32D/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/prox-works/jobs/E35656B32D",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-14T00:00:00.000Z",
+      "posted_date": "2026-12-14",
+      "checked_at": "2026-12-15T03:30:52.371447+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/prox-works"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/proxwrks",
+        "https://proximity.tech/about",
+        "https://proximity.tech/"
+      ],
+      "verification_note": "Published vacancy and employer application checked. No matching historical requisition found.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "hybrid",
+      "source_commitment": "full",
+      "application_form_url": "https://apply.workable.com/prox-works/j/E35656B32D/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "apna-e35417f466",
+      "company": "Apna",
+      "title": "Senior ML Engineer, LLMs (Blue Machines)",
+      "source_title": "Senior ML Engineer (LLM)",
+      "source_job_id": "E35417F466",
+      "source_url": "https://careers.bluemachines.ai/_/j/E35417F466",
+      "application_url": "https://careers.bluemachines.ai/_/j/E35417F466",
+      "source_api": "https://apply.workable.com/api/v2/accounts/blue-machines-ai/jobs/E35417F466",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-09T00:00:00.000Z",
+      "posted_date": "2026-12-09",
+      "checked_at": "2026-12-15T03:30:52.328554+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/blue-machines-ai"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/apnahq",
+        "https://careers.bluemachines.ai/",
+        "https://bluemachines.ai/terms"
+      ],
+      "verification_note": "Blue Machines is part of Apna Group. Verified the canonical branded listing and application after the Workable redirect. Five days on site.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "on_site",
+      "source_commitment": null,
+      "application_form_url": "https://careers.bluemachines.ai/_/j/E35417F466/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "apna-999843c78d",
+      "company": "Apna",
+      "title": "QA Intern, Blue Machines",
+      "source_title": "QA Intern",
+      "source_job_id": "999843C78D",
+      "source_url": "https://careers.bluemachines.ai/_/j/999843C78D",
+      "application_url": "https://careers.bluemachines.ai/_/j/999843C78D",
+      "source_api": "https://apply.workable.com/api/v2/accounts/blue-machines-ai/jobs/999843C78D",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-04T00:00:00.000Z",
+      "posted_date": "2026-12-04",
+      "checked_at": "2026-12-15T03:30:52.849089+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/blue-machines-ai"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/apnahq",
+        "https://careers.bluemachines.ai/",
+        "https://bluemachines.ai/terms"
+      ],
+      "verification_note": "Apna Group hiring through Blue Machines. Canonical branded application open. Monthly stipend amount unspecified.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "on_site",
+      "source_commitment": null,
+      "application_form_url": "https://careers.bluemachines.ai/_/j/999843C78D/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "proximity-works-dda7253eaf",
+      "company": "Proximity Works",
+      "title": "Principal Engineer, Applied AI and Data",
+      "source_title": "Principal Engineer - Applied AI & Data",
+      "source_job_id": "DDA7253EAF",
+      "source_url": "https://apply.workable.com/prox-works/j/DDA7253EAF/",
+      "application_url": "https://apply.workable.com/prox-works/j/DDA7253EAF/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/prox-works/jobs/DDA7253EAF",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-03T00:00:00.000Z",
+      "posted_date": "2026-12-03",
+      "checked_at": "2026-12-15T03:30:52.954025+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/prox-works"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/proxwrks",
+        "https://proximity.tech/about",
+        "https://proximity.tech/"
+      ],
+      "verification_note": "Published vacancy and employer application checked. No matching historical requisition found.",
+      "source_location": {
+        "city": "",
+        "country": "India",
+        "countryCode": "IN",
+        "region": null
+      },
+      "source_workplace": "remote",
+      "source_commitment": "full",
+      "application_form_url": "https://apply.workable.com/prox-works/j/DDA7253EAF/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "proximity-works-a78ef89dff",
+      "company": "Proximity Works",
+      "title": "Senior Software Development Engineer, AI and Figma to Code",
+      "source_title": "Senior Software Development Engineer - AI & Figma-to-Code",
+      "source_job_id": "A78EF89DFF",
+      "source_url": "https://apply.workable.com/prox-works/j/A78EF89DFF/",
+      "application_url": "https://apply.workable.com/prox-works/j/A78EF89DFF/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/prox-works/jobs/A78EF89DFF",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-03T00:00:00.000Z",
+      "posted_date": "2026-12-03",
+      "checked_at": "2026-12-15T03:30:53.198131+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/prox-works"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/proxwrks",
+        "https://proximity.tech/about",
+        "https://proximity.tech/"
+      ],
+      "verification_note": "JD specifies 6+ years. Application asks about over six years and a six-month contract.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "hybrid",
+      "source_commitment": "contract",
+      "application_form_url": "https://apply.workable.com/prox-works/j/A78EF89DFF/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "proximity-works-409676c944",
+      "company": "Proximity Works",
+      "title": "Senior Software Development Engineer, AI Capability Building",
+      "source_title": "Senior Software Development Engineer - AI Capability Building",
+      "source_job_id": "409676C944",
+      "source_url": "https://apply.workable.com/prox-works/j/409676C944/",
+      "application_url": "https://apply.workable.com/prox-works/j/409676C944/",
+      "source_api": "https://apply.workable.com/api/v2/accounts/prox-works/jobs/409676C944",
+      "source_kind": "workable",
+      "source_publication_field": "published",
+      "source_published_at": "2026-12-03T00:00:00.000Z",
+      "posted_date": "2026-12-03",
+      "checked_at": "2026-12-15T03:30:53.320874+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://apply.workable.com/api/v1/widget/accounts/prox-works"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/proxwrks",
+        "https://proximity.tech/about",
+        "https://proximity.tech/"
+      ],
+      "verification_note": "Published vacancy and employer application checked. No matching historical requisition found.",
+      "source_location": {
+        "city": "Bengaluru",
+        "country": "India",
+        "countryCode": "IN",
+        "region": "Karnataka"
+      },
+      "source_workplace": "hybrid",
+      "source_commitment": "contract",
+      "application_form_url": "https://apply.workable.com/prox-works/j/409676C944/apply/",
+      "application_http_status": 200,
+      "employer_requisition": ""
+    },
+    {
+      "id": "simplismart-5243217",
+      "company": "Simplismart",
+      "title": "Full Stack Engineer, Data Platform",
+      "source_title": "Full Stack Engineer – Data Platform",
+      "source_job_id": "5243217",
+      "source_url": "https://wellfound.com/jobs/5243217-full-stack-engineer-data-platform",
+      "application_url": "https://wellfound.com/jobs/5243217-full-stack-engineer-data-platform",
+      "source_api": "https://wellfound.com/jobs/5243217-full-stack-engineer-data-platform",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-07T10:13:33Z",
+      "posted_date": "2026-12-07",
+      "checked_at": "2026-12-15T03:30:54.065185+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://wellfound.com/role/l/full-stack-engineer/india"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/simplismart",
+        "https://simplismart.ai/blog/nvidia-backs-our-14m-series-b",
+        "https://dealroom.co/news/178298-simplismart-raises-42m-series-c-led-by-peak-xv-at-243m-valuation/"
+      ],
+      "verification_note": "Employer specifies 3–5 years and office work with some work-from-home flexibility.",
+      "source_location": "Bengaluru",
+      "application_http_status": 200
+    },
+    {
+      "id": "neoware-technology-solutions-5156966",
+      "company": "Neoware Technology Solutions",
+      "title": "Azure Data Engineer",
+      "source_title": "Azure Data Engineer",
+      "source_job_id": "5156966",
+      "source_url": "https://wellfound.com/jobs/5156966-azure-data-engineer",
+      "application_url": "https://wellfound.com/jobs/5156966-azure-data-engineer",
+      "source_api": "https://wellfound.com/jobs/5156966-azure-data-engineer",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-02T05:50:11Z",
+      "posted_date": "2026-12-02",
+      "checked_at": "2026-12-15T03:30:54.271417+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://wellfound.com/role/l/data-engineer/india"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/neoware-technology-solutions",
+        "https://neoware.ai/"
+      ],
+      "verification_note": "Used the explicit 4+ years in the job description over the three-year board summary.",
+      "source_location": "Bangalore Urban / Chennai",
+      "application_http_status": 200
+    },
+    {
+      "id": "rocked-6b0d538ec8599b2f233a7494",
+      "company": "RockED",
+      "title": "Backend Developer",
+      "source_title": "Backend Developer",
+      "source_job_id": "6b0d538ec8599b2f233a7494",
+      "source_url": "https://cutshort.io/job/Backend-Developer-Bengaluru-Bangalore-RockED-3RLkRLKf",
+      "application_url": "https://cutshort.io/job/Backend-Developer-Bengaluru-Bangalore-RockED-3RLkRLKf",
+      "source_api": "https://cutshort.io/job/Backend-Developer-Bengaluru-Bangalore-RockED-3RLkRLKf",
+      "source_kind": "cutshort",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-30T10:44:30.265Z",
+      "posted_date": "2026-11-30",
+      "checked_at": "2026-12-15T03:30:56.590614+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://cutshort.io/jobs/backend-developer-jobs-in-bangalore-bengaluru"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/the-rocked-company-inc",
+        "https://www.rocked.us/news/fm-capital"
+      ],
+      "verification_note": "Used earlier structured publication date November 30 over December 3 display date.",
+      "source_location": "Bengaluru (Bangalore)",
+      "application_http_status": 200
+    },
+    {
+      "id": "lh2-ai-labs-6b1022925f84adc90f8c9106",
+      "company": "LH2 AI Labs",
+      "title": "Founding Member of Technical Staff, Machine Learning",
+      "source_title": "Founding Member of Technical Staff - Machine Learning",
+      "source_job_id": "6b1022925f84adc90f8c9106",
+      "source_url": "https://cutshort.io/job/Founding-Member-of-Technical-Staff-Machine-Learning-Bengaluru-Bangalore-LH2-AI-Labs-xR5R3cmh",
+      "application_url": "https://cutshort.io/job/Founding-Member-of-Technical-Staff-Machine-Learning-Bengaluru-Bangalore-LH2-AI-Labs-xR5R3cmh",
+      "source_api": "https://cutshort.io/job/Founding-Member-of-Technical-Staff-Machine-Learning-Bengaluru-Bangalore-LH2-AI-Labs-xR5R3cmh",
+      "source_kind": "cutshort",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-02T13:52:18.396Z",
+      "posted_date": "2026-12-02",
+      "checked_at": "2026-12-15T03:30:58.032277+00:00",
+      "http_status": 200,
+      "discovered_on": [
+        "https://cutshort.io/jobs/python-jobs-in-bangalore-bengaluru"
+      ],
+      "ownership_checked_at": "2026-12-15",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/lh2-ai-labs",
+        "https://www.lh2.ai/about"
+      ],
+      "verification_note": "Used earlier structured publication date December 2 over December 8 display date.",
+      "source_location": "Bengaluru (Bangalore)",
+      "application_http_status": 200,
+      "salary_evidence": "JobPosting.baseSalary in INR per year. ₹30–40 lakh per year (base)"
     }
   ],
   "checked_at": "2026-11-23",

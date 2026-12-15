@@ -727,11 +727,14 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-15",
         "sources": [
-          "https://in.linkedin.com/company/simplismart"
+          "https://in.linkedin.com/company/simplismart",
+          "https://www.linkedin.com/company/simplismart",
+          "https://simplismart.ai/blog/nvidia-backs-our-14m-series-b",
+          "https://dealroom.co/news/178298-simplismart-raises-42m-series-c-led-by-peak-xv-at-243m-valuation/"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
+        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. December 15 review: Dealroom reports a Series C in progress. Retained the last employer-confirmed Series B pending evidence of closing."
       }
     },
     {
@@ -1394,9 +1397,10 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-15",
         "sources": [
-          "https://www.linkedin.com/company/innovaccer/"
+          "https://www.linkedin.com/company/innovaccer/",
+          "https://innovaccer.com/"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -2095,9 +2099,10 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-15",
         "sources": [
-          "https://www.linkedin.com/company/neoware-technology-solutions"
+          "https://www.linkedin.com/company/neoware-technology-solutions",
+          "https://neoware.ai/"
         ],
         "note": "Employer identity, domain and private status reviewed against its public company profile and employer pages, with later acquisition/IPO searches. No corroborated public listing or controlling acquisition found in reviewed evidence; not a live ownership registry."
       }
@@ -2859,13 +2864,15 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/apnahq",
           "https://news.ventureintelligence.com/private-equity/bluecollar-workers-platform-apnaco-increases-series-c-round-size-to-100m",
-          "https://techcrunch.com/2021/09/15/tiger-global-led-100m-investment-makes-apna-indias-fastest-unicorn/"
+          "https://techcrunch.com/2021/09/15/tiger-global-led-100m-investment-makes-apna-indias-fastest-unicorn/",
+          "https://careers.bluemachines.ai/",
+          "https://bluemachines.ai/terms"
         ],
-        "note": "The hiring marketplace and its own Engineering department identify the employer. The last named financing found was its Series C."
+        "note": "The hiring marketplace and its own Engineering department identify the employer. The last named financing found was its Series C. Blue Machines identifies itself as an Apna Group platform and its terms name Apnatime Tech Private Limited."
       }
     },
     {
@@ -4711,7 +4718,7 @@
           "https://www.linkedin.com/company/aiacc"
         ],
         "note": "KoreFi Business Solutions operates AI Accountant. The company traces its history to Karbon Card, the YC-backed business that raised a $15 million Series A.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-15"
       },
       "checked_at": "2026-11-27"
     },
@@ -5041,10 +5048,11 @@
         "sources": [
           "https://proximity.tech/about",
           "https://wellfound.com/company/proxlabs/people",
-          "https://www.linkedin.com/company/proxwrks"
+          "https://www.linkedin.com/company/proxwrks",
+          "https://proximity.tech/"
         ],
         "note": "Private founder-led engineering studio building products and infrastructure for its clients. The founder and company pages do not establish a named financing round.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-15"
       },
       "checked_at": "2026-11-27"
     },
@@ -5066,7 +5074,7 @@
           "https://www.linkedin.com/company/the-rocked-company-inc"
         ],
         "note": "The automotive learning startup has disclosed investments from FM Capital and Automotive Ventures. Neither announcement names a series.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-15"
       },
       "checked_at": "2026-11-27"
     },
@@ -5723,7 +5731,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-06",
+        "checked_at": "2026-12-15",
         "sources": [
           "https://www.linkedin.com/company/lh2-ai-labs",
           "https://www.lh2.ai/about",
