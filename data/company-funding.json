@@ -203,9 +203,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-17",
         "sources": [
-          "https://www.caplight.com/company/smallestai"
+          "https://www.caplight.com/company/smallestai",
+          "https://inc42.com/company/smallest-ai/funding/",
+          "https://tracxn.com/d/companies/smallestai/__M_bkNG86V8a7CnAiGLw2oCkEQHuMuRhd0YAMsTbEeGU/funding-and-investors"
         ],
         "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
       }
@@ -300,9 +302,10 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-17",
         "sources": [
-          "https://www.nasdaqprivatemarket.com/company/skild-ai/"
+          "https://www.nasdaqprivatemarket.com/company/skild-ai/",
+          "https://skild.ai/blogs/series-c"
         ],
         "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
       }
@@ -1457,9 +1460,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-17",
         "sources": [
-          "https://www.linkedin.com/company/konghq"
+          "https://www.linkedin.com/company/konghq",
+          "https://konghq.com/company/press-room/press-release/kong-secures-175-million-new-financing",
+          "https://sacra.com/c/kong/"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -1841,13 +1846,14 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://www.linkedin.com/company/tekion",
           "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
           "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
           "https://tekion.com/",
-          "https://www.tekion.com/careers"
+          "https://www.tekion.com/careers",
+          "https://www.nasdaqprivatemarket.com/company/tekion/"
         ],
         "note": "Company announced $200M growth equity in July 2024; no Series letter assigned to this unlabelled later financing."
       }
@@ -2378,7 +2384,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://www.linkedin.com/company/6sense",
           "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
@@ -3181,11 +3187,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://www.linkedin.com/company/onetrust",
           "https://www.onetrust.com/news/onetrust-series-c/",
-          "https://www.onetrust.com/news/onetrust-secures-150m-investment-led-by-generation-investment-management/"
+          "https://www.onetrust.com/news/onetrust-secures-150m-investment-led-by-generation-investment-management/",
+          "https://forgeglobal.com/onetrust_ipo/"
         ],
         "note": "OneTrust later announced an unnumbered investment led by Generation Investment Management."
       }
@@ -3849,7 +3856,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://www.linkedin.com/company/ddn",
           "https://www.blackstone.com/news/press/blackstone-invests-300-million-at-a-5-billion-valuation-in-ddn-ai-and-data-intelligence-solutions-leader-to-fuel-further-rapid-growth/",
@@ -4383,7 +4390,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://www.linkedin.com/company/rearc",
           "https://rearc.io/about",
@@ -4567,11 +4574,10 @@
         "independent": true,
         "sources": [
           "https://www.linkedin.com/company/bjak",
-          "https://bjak.my/en/about-us",
-          "https://www.linkedin.com/company/bjak"
+          "https://bjak.my/en/about-us"
         ],
         "note": "The company describes its Malaysian founding and independent insurance platform. No named financing round was established.",
-        "checked_at": "2026-11-25"
+        "checked_at": "2026-12-17"
       },
       "checked_at": "2026-11-25"
     },
@@ -4770,7 +4776,7 @@
           "https://www.linkedin.com/company/backbase"
         ],
         "note": "Motive Partners describes a €120 million growth-equity investment and Backbase’s continued independence. It does not assign a series label.",
-        "checked_at": "2026-12-15"
+        "checked_at": "2026-12-17"
       },
       "checked_at": "2026-12-03"
     },
@@ -6226,7 +6232,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-13",
+        "checked_at": "2026-12-17",
         "sources": [
           "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
           "https://www.linkedin.com/company/mistralai",

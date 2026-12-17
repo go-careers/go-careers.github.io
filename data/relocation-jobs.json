@@ -1529,5 +1529,53 @@
     "source_url": "https://jobs.ashbyhq.com/mistral.ai/94fa2529-f84f-4261-a209-95d92e35cc79",
     "verified_date": "2026-12-15",
     "ingested_at": "2026-12-15T13:35:55.302910+00:00"
+  },
+  {
+    "id": "mistral-ai-9a1fded9",
+    "title": "Site Reliability Engineer, Fleet Health and Delivery",
+    "company": "Mistral AI",
+    "city": "Paris",
+    "country": "FR",
+    "experience": "Strong Linux administration at scale, Python or Go, and Slurm or Kubernetes.",
+    "description": "Keep large Linux fleets reliable for AI workloads. Automate operations and improve how cloud infrastructure schedules and runs GPU jobs.",
+    "relocation_support": "Mistral’s global benefits include moving expenses and settling-in assistance for employees and their families. Confirm the package for Paris.",
+    "visa_support": "Mistral lists visa sponsorship as a global benefit. Confirm eligibility for this vacancy.",
+    "visa_status": "conditional",
+    "posted_date": "2026-12-17",
+    "source_url": "https://jobs.ashbyhq.com/mistral.ai/9a1fded9-d9a0-46dc-962c-5296da5d82d7",
+    "verified_date": "2026-12-17",
+    "ingested_at": "2026-12-17T13:36:04.417384+00:00"
+  },
+  {
+    "id": "mistral-ai-cf419ddf",
+    "title": "Applied Scientist, Chip Design and Semiconductors",
+    "company": "Mistral AI",
+    "city": "Paris",
+    "country": "FR",
+    "experience": "Experience training language models and working in chip design or verification. A relevant master’s or PhD is a plus.",
+    "description": "Train language models to help engineers design and verify chips. Build datasets and evaluation tools, then investigate model failures with semiconductor customers.",
+    "relocation_support": "Mistral’s global benefits include moving expenses and settling-in assistance for employees and their families. Confirm the package for Paris.",
+    "visa_support": "Mistral lists visa sponsorship as a global benefit. Confirm eligibility for this vacancy.",
+    "visa_status": "conditional",
+    "posted_date": "2026-12-17",
+    "source_url": "https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0",
+    "verified_date": "2026-12-17",
+    "ingested_at": "2026-12-17T13:36:04.417384+00:00"
+  },
+  {
+    "id": "mistral-ai-992cfe47",
+    "title": "AI Scientist, Recursive Self-Improvement",
+    "company": "Mistral AI",
+    "city": "Paris",
+    "country": "FR",
+    "experience": "Open to PhD students through experienced researchers with relevant research contributions and hands-on model training experience.",
+    "description": "Study how models can generate training data and test research ideas for their successors. Run controlled experiments to measure whether new training methods improve results.",
+    "relocation_support": "Mistral’s global benefits include moving expenses and settling-in assistance for employees and their families. Confirm the package for Paris.",
+    "visa_support": "Mistral lists visa sponsorship as a global benefit. Confirm eligibility for this vacancy.",
+    "visa_status": "conditional",
+    "posted_date": "2026-12-17",
+    "source_url": "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d",
+    "verified_date": "2026-12-17",
+    "ingested_at": "2026-12-17T13:36:04.417384+00:00"
   }
 ]

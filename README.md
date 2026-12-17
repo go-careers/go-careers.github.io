@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **17 December 2026 evening refresh** added 10 India jobs and three roles in Paris with conditional relocation support. The boards have 319 active India jobs and 70 active relocation jobs. The refresh archived 28 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-17T13-29-22Z.json)
+
 The **15 December 2026 evening refresh** added 12 India jobs and one research role with relocation support at Mistral AI in Paris. The boards have 337 active India jobs and 68 active relocation jobs. No further India listings aged out. [Refresh audit](data/job-runs/2026-12-15T13-26-03Z.json)
 
 The **15 December 2026 morning refresh** added 12 India jobs, including internships at AI Accountant and Apna’s Blue Machines, and one robotics research job with relocation support at Mistral AI in Paris. Six India listings aged out. The boards have 325 active India jobs and 67 active relocation jobs. [Refresh audit](data/job-runs/2026-12-15T03-28-00Z.json)

@@ -21801,6 +21801,320 @@
         "https://wellfound.com/role/l/devops-engineer/india"
       ],
       "salary_evidence": "JobPosting.baseSalary USD 60,000 to 75,000 per year"
+    },
+    {
+      "id": "tekion-061fcb56-abb0-4d68-a760-69f3cecd9858",
+      "company": "Tekion",
+      "title": "Software Development Test Engineer II",
+      "source_title": "Software Development Test Engineer - II",
+      "source_job_id": "061fcb56-abb0-4d68-a760-69f3cecd9858",
+      "source_url": "https://jobs.ashbyhq.com/Tekion/061fcb56-abb0-4d68-a760-69f3cecd9858",
+      "application_url": "https://jobs.ashbyhq.com/Tekion/061fcb56-abb0-4d68-a760-69f3cecd9858",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/tekion?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-17T08:46:58.009+00:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Bangalore HQ",
+      "checked_at": "2026-12-17T13:31:32.092834+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/tekion",
+        "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
+        "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
+        "https://tekion.com/",
+        "https://www.tekion.com/careers",
+        "https://www.nasdaqprivatemarket.com/company/tekion/"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/tekion?includeCompensation=true"
+      ],
+      "verification_note": "Listed employer vacancy and application checked against board and archive history.",
+      "application_form_url": "https://jobs.ashbyhq.com/Tekion/061fcb56-abb0-4d68-a760-69f3cecd9858/application",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime"
+    },
+    {
+      "id": "smallest-ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "company": "Smallest.ai",
+      "title": "Backend Engineer, Payments",
+      "source_title": "Backend Engineer - Payments",
+      "source_job_id": "ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "source_url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "application_url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/smallest?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-17T08:53:26.064+00:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Bengaluru",
+      "checked_at": "2026-12-17T13:31:32.077848+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.caplight.com/company/smallestai",
+        "https://inc42.com/company/smallest-ai/funding/",
+        "https://tracxn.com/d/companies/smallestai/__M_bkNG86V8a7CnAiGLw2oCkEQHuMuRhd0YAMsTbEeGU/funding-and-investors"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/smallest?includeCompensation=true"
+      ],
+      "verification_note": "Listed employer vacancy and application checked against board and archive history.",
+      "application_form_url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c/application",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime"
+    },
+    {
+      "id": "ddn-568ee65c-3f50-4d75-994a-3392ca4d0996",
+      "company": "DDN",
+      "title": "QA Architect, Storage",
+      "source_title": "QA Architect - Storage",
+      "source_job_id": "568ee65c-3f50-4d75-994a-3392ca4d0996",
+      "source_url": "https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996",
+      "application_url": "https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/ddn?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-17T08:01:25.090+00:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Pune Office",
+      "checked_at": "2026-12-17T13:31:31.536055+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/ddn",
+        "https://www.blackstone.com/news/press/blackstone-invests-300-million-at-a-5-billion-valuation-in-ddn-ai-and-data-intelligence-solutions-leader-to-fuel-further-rapid-growth/",
+        "https://www.ddn.com/about-us/",
+        "https://www.ddn.com/"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/ddn?includeCompensation=true"
+      ],
+      "verification_note": "Listed employer vacancy and application checked against board and archive history.",
+      "application_form_url": "https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996/application",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime"
+    },
+    {
+      "id": "kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+      "company": "Kong",
+      "title": "Software Engineer 2, Managed Gateways",
+      "source_title": "Software Engineer 2, Managed Gateways",
+      "source_job_id": "1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+      "source_url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+      "application_url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/kong?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-17T07:05:17.125+00:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Bangalore, India",
+      "checked_at": "2026-12-17T13:31:31.743622+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/konghq",
+        "https://konghq.com/company/press-room/press-release/kong-secures-175-million-new-financing",
+        "https://sacra.com/c/kong/"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/kong?includeCompensation=true"
+      ],
+      "verification_note": "Title says Software Engineer 2 and the body refers to a senior engineer. Distinct from the API operations tooling role.",
+      "application_form_url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e/application",
+      "source_workplace": "OnSite",
+      "source_commitment": "FullTime"
+    },
+    {
+      "id": "6sense-8473291",
+      "company": "6sense",
+      "title": "Full-Stack Engineer III",
+      "source_title": "Full-Stack Engineer III",
+      "source_job_id": "8473291",
+      "source_url": "https://job-boards.greenhouse.io/6sense/jobs/8473291",
+      "application_url": "https://job-boards.greenhouse.io/6sense/jobs/8473291",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/6sense/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-17T05:54:39-05:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Bengaluru, Karnataka, India",
+      "checked_at": "2026-12-17T13:32:26.295234+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/6sense",
+        "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+        "https://www.nasdaqprivatemarket.com/company/6sense/"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/6sense/jobs?content=true"
+      ],
+      "verification_note": "Listed employer vacancy and application checked against board and archive history.",
+      "requisition_id": "JR-1001854"
+    },
+    {
+      "id": "bjak-80b042e4-0dca-4c7f-a177-3ef8ee9e22b2",
+      "company": "BJAK",
+      "title": "Mobile Engineer, AI Finance Agent",
+      "source_title": "Mobile Engineer - AI Finance Agent",
+      "source_job_id": "80b042e4-0dca-4c7f-a177-3ef8ee9e22b2",
+      "source_url": "https://jobs.ashbyhq.com/bjakcareer/80b042e4-0dca-4c7f-a177-3ef8ee9e22b2",
+      "application_url": "https://jobs.ashbyhq.com/bjakcareer/80b042e4-0dca-4c7f-a177-3ef8ee9e22b2",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-16T07:39:45.209+00:00",
+      "posted_date": "2026-12-16",
+      "source_location": "India",
+      "checked_at": "2026-12-17T13:31:31.365561+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/bjak",
+        "https://bjak.my/en/about-us"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/bjakcareer?includeCompensation=true"
+      ],
+      "verification_note": "Counted the overlapping India mobile advertisements once. Cross-platform scope distinct from the prior native Android and iOS jobs.",
+      "application_form_url": "https://jobs.ashbyhq.com/bjakcareer/80b042e4-0dca-4c7f-a177-3ef8ee9e22b2/application",
+      "source_workplace": "Remote",
+      "source_commitment": "FullTime"
+    },
+    {
+      "id": "backbase-8436716",
+      "company": "Backbase",
+      "title": "Senior AI Applied Software Engineer, Backend",
+      "source_title": "Senior AI Applied Software Engineer (BE)",
+      "source_job_id": "8436716",
+      "source_url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8436716",
+      "application_url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8436716",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/workatbackbase/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-16T03:47:26-05:00",
+      "posted_date": "2026-12-16",
+      "source_location": "Hyderabad",
+      "checked_at": "2026-12-17T13:31:32.641159+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://motivepartners.com/content/engagement-banking-leader-backbase-raises-120m-from-motive-partners",
+        "https://www.backbase.com/",
+        "https://www.linkedin.com/company/backbase"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/workatbackbase/jobs?content=true"
+      ],
+      "verification_note": "Backend requisition 6877 is distinct from the earlier frontend role.",
+      "requisition_id": "6877"
+    },
+    {
+      "id": "onetrust-8405024",
+      "company": "OneTrust",
+      "title": "Senior Staff Software Engineer, AI Governance",
+      "source_title": "Senior Staff Software Engineer ",
+      "source_job_id": "8405024",
+      "source_url": "https://job-boards.greenhouse.io/onetrust/jobs/8405024",
+      "application_url": "https://job-boards.greenhouse.io/onetrust/jobs/8405024",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/onetrust/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-16T00:38:07-05:00",
+      "posted_date": "2026-12-16",
+      "source_location": "Bengaluru, India",
+      "checked_at": "2026-12-17T13:31:32.528935+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/onetrust",
+        "https://www.onetrust.com/news/onetrust-series-c/",
+        "https://www.onetrust.com/news/onetrust-secures-150m-investment-led-by-generation-investment-management/",
+        "https://forgeglobal.com/onetrust_ipo/"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/onetrust/jobs?content=true"
+      ],
+      "verification_note": "AI Governance R7999 and general platform R7891 are separate live requisitions with distinct responsibilities.",
+      "requisition_id": "R7999"
+    },
+    {
+      "id": "skildai-5512245008",
+      "company": "Skild AI",
+      "title": "Security Engineer",
+      "source_title": "Security Engineer",
+      "source_job_id": "5512245008",
+      "source_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5512245008",
+      "application_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5512245008",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/skildai-careers/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-15T20:53:38-05:00",
+      "posted_date": "2026-12-15",
+      "source_location": "Bengaluru, India",
+      "checked_at": "2026-12-17T13:31:32.575325+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.nasdaqprivatemarket.com/company/skild-ai/",
+        "https://skild.ai/blogs/series-c"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/skildai-careers/jobs?content=true"
+      ],
+      "verification_note": "Five years preferred, not required.",
+      "requisition_id": "119"
+    },
+    {
+      "id": "rearc-ec811677-4b66-4059-9eaa-9c47a891bad6",
+      "company": "Rearc",
+      "title": "Lead Data Engineer",
+      "source_title": "Lead Data Engineer",
+      "source_job_id": "ec811677-4b66-4059-9eaa-9c47a891bad6",
+      "source_url": "https://jobs.ashbyhq.com/rearc/ec811677-4b66-4059-9eaa-9c47a891bad6",
+      "application_url": "https://jobs.ashbyhq.com/rearc/ec811677-4b66-4059-9eaa-9c47a891bad6",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/rearc?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-15T15:50:01.463+00:00",
+      "posted_date": "2026-12-15",
+      "source_location": "Pune",
+      "checked_at": "2026-12-17T13:31:32.190226+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-17",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/rearc",
+        "https://rearc.io/about",
+        "https://rearc.io/team"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/rearc?includeCompensation=true"
+      ],
+      "verification_note": "Listed employer vacancy and application checked against board and archive history.",
+      "application_form_url": "https://jobs.ashbyhq.com/rearc/ec811677-4b66-4059-9eaa-9c47a891bad6/application",
+      "source_workplace": "Hybrid",
+      "source_commitment": "FullTime",
+      "salary_evidence": [
+        {
+          "compensationType": "Salary",
+          "interval": "1 YEAR",
+          "currencyCode": "INR",
+          "minValue": 4000000,
+          "maxValue": 6500000
+        }
+      ]
     }
   ],
   "checked_at": "2026-11-23",
