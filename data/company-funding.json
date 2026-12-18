@@ -37,7 +37,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-06",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/jumpcloud",
           "https://jumpcloud.com/press/seriesfclose",
@@ -106,7 +106,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-12",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.nasdaqprivatemarket.com/company/hevo/",
           "https://hevodata.com/blog/series-b-funding/"
@@ -2430,7 +2430,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/addepar",
           "https://www.prnewswire.com/news-releases/addepar-raises-230-million-at-3-25-billion-valuation-in-series-g-investment-round-302453178.html",
@@ -2593,7 +2593,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/highlevel",
           "https://www.gohighlevel.com/post/general-atlantic-joins-highlevel",
@@ -2666,7 +2666,7 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-01",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/motive-inc",
           "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
@@ -4018,11 +4018,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-12",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/sahajsoftware",
           "https://sahaj.ai/people/founders/",
-          "https://www.linkedin.com/company/sahajsoftware"
+          "https://sahaj.ai/",
+          "https://pitchbook.com/profiles/company/266322-07"
         ],
         "note": "Independent privately held software engineering company established by its founding team. No published named funding round was established."
       }
@@ -4643,7 +4644,7 @@
           "https://temasektrust.org.sg/en/newsroom/newsroom-details/c3h-invests-in-dozee-to-drive-healthcare-innovation-and-expand-access-to-contactless-remote-patient-monitoring"
         ],
         "note": "The investor documents Series A. The follow-on A2 investment is grouped under Series A for this board.",
-        "checked_at": "2026-11-25"
+        "checked_at": "2026-12-18"
       },
       "checked_at": "2026-11-25"
     },

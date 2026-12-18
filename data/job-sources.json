@@ -22115,6 +22115,315 @@
           "maxValue": 6500000
         }
       ]
+    },
+    {
+      "id": "dozee-b4e657bf-3fea-44cf-b444-fa4bd4243ce8",
+      "company": "Dozee",
+      "title": "Senior Firmware Engineer",
+      "source_title": "Senior Firmware Engineer",
+      "source_job_id": "b4e657bf-3fea-44cf-b444-fa4bd4243ce8",
+      "source_url": "https://jobs.lever.co/dozee/b4e657bf-3fea-44cf-b444-fa4bd4243ce8",
+      "application_url": "https://jobs.lever.co/dozee/b4e657bf-3fea-44cf-b444-fa4bd4243ce8",
+      "application_form_url": "https://jobs.lever.co/dozee/b4e657bf-3fea-44cf-b444-fa4bd4243ce8/apply",
+      "source_api": "https://api.lever.co/v0/postings/dozee?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-17",
+      "posted_date": "2026-12-17",
+      "source_location": "Bangalore",
+      "checked_at": "2026-12-18T03:34:23.970029+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/dozeehealth",
+        "https://www.primevp.in/news-and-announcement/dozee-raises-inr-44-croreusd-6-million-series-set-transform-critical-care-infrastructure-across-india-through-contactless-remote-patient-monitoring-platform",
+        "https://temasektrust.org.sg/en/newsroom/newsroom-details/c3h-invests-in-dozee-to-drive-healthcare-innovation-and-expand-access-to-contactless-remote-patient-monitoring"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/dozee?mode=json"
+      ],
+      "verification_note": "Summary asks for 4+ years but qualifications say 3+. Both retained in copy.",
+      "source_workplace": "onsite",
+      "source_commitment": "Full Time"
+    },
+    {
+      "id": "highlevel-d7946dca-825f-4305-a232-7c80fc2d1344",
+      "company": "HighLevel",
+      "title": "Senior Software Development Engineer, Forward Deployment",
+      "source_title": "Sr. SDE (Forward Deployment Engineer)",
+      "source_job_id": "d7946dca-825f-4305-a232-7c80fc2d1344",
+      "source_url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+      "application_url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+      "application_form_url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344/apply",
+      "source_api": "https://api.lever.co/v0/postings/gohighlevel?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-17",
+      "posted_date": "2026-12-17",
+      "source_location": "India",
+      "checked_at": "2026-12-18T03:34:28.454999+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/highlevel",
+        "https://www.gohighlevel.com/post/general-atlantic-joins-highlevel",
+        "https://www.gohighlevel.com/about-us/"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/gohighlevel?mode=json"
+      ],
+      "verification_note": "Employer vacancy and application form checked. Distinct from published and archived jobs.",
+      "source_workplace": "remote",
+      "source_commitment": "Employee India"
+    },
+    {
+      "id": "hevodata-3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "company": "Hevo Data",
+      "title": "Platform Engineer III",
+      "source_title": "Platform Engineer III",
+      "source_job_id": "3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "source_url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "application_url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "application_form_url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45/apply",
+      "source_api": "https://api.lever.co/v0/postings/hevodata?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-17",
+      "posted_date": "2026-12-17",
+      "source_location": "Bangalore, India",
+      "checked_at": "2026-12-18T03:34:33.106859+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.nasdaqprivatemarket.com/company/hevo/",
+        "https://hevodata.com/blog/series-b-funding/"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/hevodata?mode=json"
+      ],
+      "verification_note": "Platform III requires 3–6 years. Separate from the level IV role.",
+      "source_workplace": "onsite",
+      "source_commitment": "Full time"
+    },
+    {
+      "id": "hevodata-77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "company": "Hevo Data",
+      "title": "Platform Engineer IV",
+      "source_title": "Platform Engineer IV",
+      "source_job_id": "77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "source_url": "https://jobs.lever.co/hevodata/77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "application_url": "https://jobs.lever.co/hevodata/77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "application_form_url": "https://jobs.lever.co/hevodata/77fcac7b-da15-44a5-809f-48e78100e3e6/apply",
+      "source_api": "https://api.lever.co/v0/postings/hevodata?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-17",
+      "posted_date": "2026-12-17",
+      "source_location": "Bangalore, India",
+      "checked_at": "2026-12-18T03:34:30.619239+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.nasdaqprivatemarket.com/company/hevo/",
+        "https://hevodata.com/blog/series-b-funding/"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/hevodata?mode=json"
+      ],
+      "verification_note": "Level IV requires 6+ years and leads improvements in incident detection and recovery.",
+      "source_workplace": "onsite",
+      "source_commitment": "Full time"
+    },
+    {
+      "id": "addepar-8972729002",
+      "company": "Addepar",
+      "title": "Software Engineer, Trading",
+      "source_title": "Software Engineer - Trading ",
+      "source_job_id": "8972729002",
+      "source_url": "https://job-boards.greenhouse.io/addepar1/jobs/8972729002",
+      "application_url": "https://job-boards.greenhouse.io/addepar1/jobs/8972729002",
+      "application_form_url": "https://job-boards.greenhouse.io/addepar1/jobs/8972729002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-14T02:16:43-05:00",
+      "posted_date": "2026-12-14",
+      "source_location": "Pune, India",
+      "checked_at": "2026-12-18T03:34:19.827069+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/addepar",
+        "https://www.prnewswire.com/news-releases/addepar-raises-230-million-at-3-25-billion-valuation-in-series-g-investment-round-302453178.html",
+        "https://addepar.com/newsroom/"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true"
+      ],
+      "verification_note": "Employer vacancy and application form checked. Distinct from published and archived jobs.",
+      "requisition_id": "R-102668",
+      "internal_job_id": 6596231002
+    },
+    {
+      "id": "motive-8981163002",
+      "company": "Motive",
+      "title": "Detection Engineer",
+      "source_title": "Detection Engineer",
+      "source_job_id": "8981163002",
+      "source_url": "https://job-boards.greenhouse.io/gomotive/jobs/8981163002",
+      "application_url": "https://job-boards.greenhouse.io/gomotive/jobs/8981163002",
+      "application_form_url": "https://job-boards.greenhouse.io/gomotive/jobs/8981163002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-14T01:14:55-05:00",
+      "posted_date": "2026-12-14",
+      "source_location": "Hybrid - Bangalore",
+      "checked_at": "2026-12-18T03:34:20.443123+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/motive-inc",
+        "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
+        "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true"
+      ],
+      "verification_note": "Employer vacancy and application form checked. Distinct from published and archived jobs.",
+      "requisition_id": "P-503609",
+      "internal_job_id": 6600314002
+    },
+    {
+      "id": "sahaj-software-5059929101",
+      "company": "Sahaj Software",
+      "title": "Lead Data Scientist",
+      "source_title": "Lead Data Scientist",
+      "source_job_id": "5059929101",
+      "source_url": "https://job-boards.eu.greenhouse.io/sahajsoftware/jobs/5059929101",
+      "application_url": "https://job-boards.eu.greenhouse.io/sahajsoftware/jobs/5059929101",
+      "application_form_url": "https://job-boards.eu.greenhouse.io/sahajsoftware/jobs/5059929101",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/sahajsoftware/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-07T07:01:04-05:00",
+      "posted_date": "2026-12-07",
+      "source_location": "Bengaluru, Karnataka, India",
+      "checked_at": "2026-12-18T03:34:21.318101+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/sahajsoftware",
+        "https://sahaj.ai/people/founders/",
+        "https://sahaj.ai/",
+        "https://pitchbook.com/profiles/company/266322-07"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/sahajsoftware/jobs?content=true"
+      ],
+      "verification_note": "Bengaluru requisition 45 has internal job ID 4661723101. Separate Pune requisition 46 has internal job ID 4661726101. Founding-team evidence from the earlier review supplemented with employer and financing searches.",
+      "requisition_id": "45",
+      "internal_job_id": 4661723101
+    },
+    {
+      "id": "jumpcloud-549138e6-6a6d-49f2-960c-2de7a9e0f4f6",
+      "company": "JumpCloud",
+      "title": "Senior Salesforce Quality Engineer",
+      "source_title": "Senior Salesforce Quality Engineer - India",
+      "source_job_id": "549138e6-6a6d-49f2-960c-2de7a9e0f4f6",
+      "source_url": "https://jobs.lever.co/jumpcloud/549138e6-6a6d-49f2-960c-2de7a9e0f4f6",
+      "application_url": "https://jobs.lever.co/jumpcloud/549138e6-6a6d-49f2-960c-2de7a9e0f4f6",
+      "application_form_url": "https://jobs.lever.co/jumpcloud/549138e6-6a6d-49f2-960c-2de7a9e0f4f6/apply",
+      "source_api": "https://api.lever.co/v0/postings/jumpcloud?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-07",
+      "posted_date": "2026-12-07",
+      "source_location": "Bangalore, India - Remote",
+      "checked_at": "2026-12-18T03:34:33.765751+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/jumpcloud",
+        "https://jumpcloud.com/press/seriesfclose",
+        "https://jumpcloud.com/company"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/jumpcloud?mode=json"
+      ],
+      "verification_note": "Testim automation ownership in revenue operations. Includes manual testing.",
+      "source_workplace": "remote",
+      "source_commitment": "Full Time"
+    },
+    {
+      "id": "jumpcloud-37d0a298-3983-4afa-9091-8de433022349",
+      "company": "JumpCloud",
+      "title": "Senior Salesforce Developer",
+      "source_title": "Senior Salesforce Developer - India",
+      "source_job_id": "37d0a298-3983-4afa-9091-8de433022349",
+      "source_url": "https://jobs.lever.co/jumpcloud/37d0a298-3983-4afa-9091-8de433022349",
+      "application_url": "https://jobs.lever.co/jumpcloud/37d0a298-3983-4afa-9091-8de433022349",
+      "application_form_url": "https://jobs.lever.co/jumpcloud/37d0a298-3983-4afa-9091-8de433022349/apply",
+      "source_api": "https://api.lever.co/v0/postings/jumpcloud?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-04",
+      "posted_date": "2026-12-04",
+      "source_location": "Bangalore, India - Remote",
+      "checked_at": "2026-12-18T03:34:33.483851+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/jumpcloud",
+        "https://jumpcloud.com/press/seriesfclose",
+        "https://jumpcloud.com/company"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/jumpcloud?mode=json"
+      ],
+      "verification_note": "Engineering role within revenue operations, developing Salesforce applications.",
+      "source_workplace": "remote",
+      "source_commitment": "Full Time"
+    },
+    {
+      "id": "highlevel-f48eefac-a6f1-4fdf-9480-96ce03aecd29",
+      "company": "HighLevel",
+      "title": "Lead Security Engineer, Penetration Testing and AI Security",
+      "source_title": "Lead Security Engineer - Penetration Testing & AI Security",
+      "source_job_id": "f48eefac-a6f1-4fdf-9480-96ce03aecd29",
+      "source_url": "https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29",
+      "application_url": "https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29",
+      "application_form_url": "https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29/apply",
+      "source_api": "https://api.lever.co/v0/postings/gohighlevel?mode=json",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-30",
+      "posted_date": "2026-11-30",
+      "source_location": "India",
+      "checked_at": "2026-12-18T03:34:26.304559+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/highlevel",
+        "https://www.gohighlevel.com/post/general-atlantic-joins-highlevel",
+        "https://www.gohighlevel.com/about-us/"
+      ],
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/gohighlevel?mode=json"
+      ],
+      "verification_note": "Employer vacancy and application form checked. Distinct from published and archived jobs.",
+      "source_workplace": "remote",
+      "source_commitment": "EE Full-Time"
     }
   ],
   "checked_at": "2026-11-23",
