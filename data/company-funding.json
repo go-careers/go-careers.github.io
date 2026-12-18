@@ -499,9 +499,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-18",
         "sources": [
-          "https://www.nasdaqprivatemarket.com/company/bureau/"
+          "https://www.nasdaqprivatemarket.com/company/bureau/",
+          "https://bureau.id/resources/blog/bureau-raises-30m-series-b-as-global-fraud-losses-hit-486b",
+          "https://wellfound.com/company/bureau-7"
         ],
         "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
       }
@@ -920,9 +922,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-18",
         "sources": [
-          "https://www.linkedin.com/company/auxoai"
+          "https://www.linkedin.com/company/auxoai",
+          "https://auxoai.com/newsroom/series-a-announcement",
+          "https://wellfound.com/company/auxoai-1"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -961,11 +965,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/bitwarden1",
           "https://bitwarden.com/en-gb/blog/accelerating-value-for-bitwarden-users-bitwarden-raises-usd100-million/",
-          "https://bitwarden.com/careers/"
+          "https://bitwarden.com/careers/",
+          "https://wellfound.com/company/bitwarden"
         ],
         "note": "Company announced a $100M minority growth investment in September 2022; no Series letter inferred."
       }
@@ -1142,9 +1147,11 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-18",
         "sources": [
-          "https://www.linkedin.com/company/decentro"
+          "https://www.linkedin.com/company/decentro",
+          "https://www.cbinsights.com/company/decentro/financials",
+          "https://wellfound.com/company/decentro"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -2091,9 +2098,10 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-18",
         "sources": [
-          "https://www.linkedin.com/company/naveera-technology-llc"
+          "https://www.linkedin.com/company/naveera-technology-llc",
+          "https://wellfound.com/company/naveera-technology-1"
         ],
         "note": "Employer identity, domain and private status reviewed against its public company profile and employer pages, with later acquisition/IPO searches. No corroborated public listing or controlling acquisition found in reviewed evidence; not a live ownership registry."
       }
@@ -2670,7 +2678,8 @@
         "sources": [
           "https://www.linkedin.com/company/motive-inc",
           "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
-          "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding"
+          "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding",
+          "https://wellfound.com/company/gomotive"
         ],
         "note": "Motive withdrew its S-1 following General Catalyst growth financing. The latest named equity round supported here is Series F."
       }
@@ -5197,10 +5206,11 @@
         "sources": [
           "https://www.ownpath.com/",
           "https://wellfound.com/company/ownpath/people",
-          "https://www.linkedin.com/company/ownpath"
+          "https://www.linkedin.com/company/ownpath",
+          "https://wellfound.com/company/ownpath"
         ],
         "note": "Privately held Bengaluru design and product company. The company and founder profiles identify the operating business. No named financing round was found.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-18"
       },
       "checked_at": "2026-11-27"
     },
@@ -6161,11 +6171,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-13",
+        "checked_at": "2026-12-18",
         "sources": [
           "https://www.linkedin.com/company/emplay-inc-",
           "https://www.emplay.net/about-us",
-          "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs"
+          "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+          "https://wellfound.com/company/emplay-analytics"
         ],
         "note": "The privately held company builds the Zinger AI products. Its own team and hiring pages identify the operating business."
       }

@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **18 December 2026 evening refresh** added 10 India jobs across eight employers. The boards have 316 active India jobs and 68 active relocation jobs. No further India listings aged out. [Refresh audit](data/job-runs/2026-12-18T13-33-50Z.json)
+
 The **18 December 2026 morning refresh** added 10 India jobs across seven employers. The boards have 306 active India jobs and 68 active relocation jobs. The refresh archived 23 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-18T03-32-06Z.json)
 
 The **17 December 2026 evening refresh** added 10 India jobs and three roles in Paris with conditional relocation support. The boards have 319 active India jobs and 70 active relocation jobs. The refresh archived 28 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-17T13-29-22Z.json)

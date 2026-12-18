@@ -22424,6 +22424,347 @@
       "verification_note": "Employer vacancy and application form checked. Distinct from published and archived jobs.",
       "source_workplace": "remote",
       "source_commitment": "EE Full-Time"
+    },
+    {
+      "id": "bitwarden-8237396003",
+      "company": "Bitwarden",
+      "title": "Senior Software Engineer, Autofill Coverage",
+      "source_title": "Senior Software Engineer (Autofill Coverage)",
+      "source_job_id": "8237396003",
+      "source_url": "https://wellfound.com/jobs/5375988-senior-software-engineer-autofill-coverage",
+      "application_url": "https://job-boards.greenhouse.io/embed/job_app?for=bitwarden&token=8237396003",
+      "application_form_url": "https://job-boards.greenhouse.io/embed/job_app?for=bitwarden&token=8237396003",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/bitwarden/jobs/8237396003?questions=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-18T03:24:49-05:00",
+      "posted_date": "2026-12-18",
+      "source_location": "Noida",
+      "checked_at": "2026-12-18T13:37:27.810196+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/bitwarden1",
+        "https://bitwarden.com/en-gb/blog/accelerating-value-for-bitwarden-users-bitwarden-raises-usd100-million/",
+        "https://bitwarden.com/careers/",
+        "https://wellfound.com/company/bitwarden"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/bitwarden/jobs?content=true"
+      ],
+      "verification_note": "Employer site unavailable directly. Verified the employer Greenhouse API, matching hosted application form and public Wellfound vacancy. Pay from Wellfound only.",
+      "requisition_id": "567",
+      "internal_job_id": 6068241003,
+      "salary_evidence": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 42000.0,
+          "maxValue": 42000.0
+        }
+      }
+    },
+    {
+      "id": "bureau-5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "company": "Bureau",
+      "title": "Security Research Engineer, iOS RASP",
+      "source_title": "Security Research Engineer - iOS RASP",
+      "source_job_id": "5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "source_url": "https://jobs.ashbyhq.com/bureau/5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "application_url": "https://jobs.ashbyhq.com/bureau/5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "application_form_url": "https://jobs.ashbyhq.com/bureau/5e7bc895-c7ff-420a-b8e3-fb128bca2a30/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/bureau?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-18T06:23:42.122+00:00",
+      "posted_date": "2026-12-18",
+      "source_location": "Bangalore",
+      "checked_at": "2026-12-18T13:36:41.506441+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.nasdaqprivatemarket.com/company/bureau/",
+        "https://bureau.id/resources/blog/bureau-raises-30m-series-b-as-global-fraud-losses-hit-486b",
+        "https://wellfound.com/company/bureau-7"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/bureau?includeCompensation=true"
+      ],
+      "verification_note": "Separate iOS runtime security requisition. Employer confirms more than $50M raised."
+    },
+    {
+      "id": "bureau-9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "company": "Bureau",
+      "title": "Security Research Engineer, Android RASP",
+      "source_title": "Security Research Engineer – Android RASP",
+      "source_job_id": "9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "source_url": "https://jobs.ashbyhq.com/bureau/9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "application_url": "https://jobs.ashbyhq.com/bureau/9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "application_form_url": "https://jobs.ashbyhq.com/bureau/9a42b5fc-04bf-40eb-8d45-d60baf4a228b/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/bureau?includeCompensation=true",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt and JobPosting.datePosted",
+      "source_published_at": "2026-12-18T06:13:56.674+00:00",
+      "posted_date": "2026-12-18",
+      "source_location": "Bangalore",
+      "checked_at": "2026-12-18T13:36:41.318114+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.nasdaqprivatemarket.com/company/bureau/",
+        "https://bureau.id/resources/blog/bureau-raises-30m-series-b-as-global-fraud-losses-hit-486b",
+        "https://wellfound.com/company/bureau-7"
+      ],
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/bureau?includeCompensation=true"
+      ],
+      "verification_note": "Android SDK engineering, distinct from the earlier Android app role and the iOS requisition. Employer confirms more than $50M raised."
+    },
+    {
+      "id": "motive-8973848002",
+      "company": "Motive",
+      "title": "Salesforce Developer",
+      "source_title": "Salesforce Developer",
+      "source_job_id": "8973848002",
+      "source_url": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
+      "application_url": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
+      "application_form_url": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-18T00:23:30-05:00",
+      "posted_date": "2026-12-18",
+      "source_location": "India - Remote",
+      "checked_at": "2026-12-18T13:36:42.387772+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/motive-inc",
+        "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
+        "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding",
+        "https://wellfound.com/company/gomotive"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true"
+      ],
+      "verification_note": "Remote India Salesforce development and deployment.",
+      "requisition_id": "P-503578",
+      "internal_job_id": 6596821002
+    },
+    {
+      "id": "motive-8975955002",
+      "company": "Motive",
+      "title": "Security Engineer, Product Security",
+      "source_title": "Security Engineer (Product Security)",
+      "source_job_id": "8975955002",
+      "source_url": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
+      "application_url": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
+      "application_form_url": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-17T23:10:33-05:00",
+      "posted_date": "2026-12-17",
+      "source_location": "India - Remote",
+      "checked_at": "2026-12-18T13:36:42.360140+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/motive-inc",
+        "https://gomotive.com/motive-secures-more-than-1-3-billion-in-growth-financing-from-general-catalyst/",
+        "https://www.cooley.com/news/coverage/2022/2022-06-01-motive-raises-%24150-million-in-series-f-funding",
+        "https://wellfound.com/company/gomotive"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/gomotive/jobs?content=true"
+      ],
+      "verification_note": "Remote India product engineering security, separate from detection work.",
+      "requisition_id": "P-503584",
+      "internal_job_id": 6597832002
+    },
+    {
+      "id": "decentro-5318418",
+      "company": "Decentro",
+      "title": "Senior Security Engineer",
+      "source_title": "Senior Security Engineer",
+      "source_job_id": "5318418",
+      "source_url": "https://wellfound.com/jobs/5318418-senior-security-engineer",
+      "application_url": "https://wellfound.com/jobs/5318418-senior-security-engineer",
+      "application_form_url": "https://wellfound.com/jobs/5318418-senior-security-engineer",
+      "source_api": "https://wellfound.com/jobs/5318418-senior-security-engineer",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-15T09:37:09Z",
+      "posted_date": "2026-12-15",
+      "source_location": "Bengaluru",
+      "checked_at": "2026-12-18T13:37:27.981001+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/decentro",
+        "https://www.cbinsights.com/company/decentro/financials",
+        "https://wellfound.com/company/decentro"
+      ],
+      "discovered_on": [
+        "https://wellfound.com/role/l/security-engineer/india"
+      ],
+      "verification_note": "Senior security role distinct from the earlier junior vacancy. Employer identifies YC backing.",
+      "salary_evidence": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 3600000.0,
+          "maxValue": 4800000.0
+        }
+      }
+    },
+    {
+      "id": "ownpath-5257656",
+      "company": "ownpath",
+      "title": "Senior Product Engineer, AI and Agentic Systems",
+      "source_title": "Senior Product Engineer - AI & Agentic Systems",
+      "source_job_id": "5257656",
+      "source_url": "https://wellfound.com/jobs/5257656-senior-product-engineer-ai-agentic-systems",
+      "application_url": "https://wellfound.com/jobs/5257656-senior-product-engineer-ai-agentic-systems",
+      "application_form_url": "https://wellfound.com/jobs/5257656-senior-product-engineer-ai-agentic-systems",
+      "source_api": "https://wellfound.com/jobs/5257656-senior-product-engineer-ai-agentic-systems",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-09T07:50:45Z",
+      "posted_date": "2026-12-09",
+      "source_location": "Bengaluru",
+      "checked_at": "2026-12-18T13:37:28.624392+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.ownpath.com/",
+        "https://wellfound.com/company/ownpath/people",
+        "https://www.linkedin.com/company/ownpath",
+        "https://wellfound.com/company/ownpath"
+      ],
+      "discovered_on": [
+        "https://wellfound.com/role/l/ai-engineer/india?page=5"
+      ],
+      "verification_note": "Three years in the listing summary. Employer prioritizes demonstrated work. Separate from the earlier full-stack job.",
+      "salary_evidence": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 1800000.0,
+          "maxValue": 3600000.0
+        }
+      }
+    },
+    {
+      "id": "auxoai-5137940",
+      "company": "AuxoAI",
+      "title": "Technical Lead, AWS Data Engineering",
+      "source_title": "Senior Tech Lead / Technical Lead - AWS Data Engineer",
+      "source_job_id": "5137940",
+      "source_url": "https://wellfound.com/jobs/5137940-senior-tech-lead-technical-lead-aws-data-engineer",
+      "application_url": "https://wellfound.com/jobs/5137940-senior-tech-lead-technical-lead-aws-data-engineer",
+      "application_form_url": "https://wellfound.com/jobs/5137940-senior-tech-lead-technical-lead-aws-data-engineer",
+      "source_api": "https://wellfound.com/jobs/5137940-senior-tech-lead-technical-lead-aws-data-engineer",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-26T05:55:16Z",
+      "posted_date": "2026-11-26",
+      "source_location": "Bangalore Urban",
+      "checked_at": "2026-12-18T13:37:11.993155+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/auxoai",
+        "https://auxoai.com/newsroom/series-a-announcement",
+        "https://wellfound.com/company/auxoai-1"
+      ],
+      "discovered_on": [
+        "https://wellfound.com/role/l/technical-lead/india"
+      ],
+      "verification_note": "Use the explicit 14+ years in the JD over the 10-year directory summary. AWS modernization role distinct from AI delivery.",
+      "salary_evidence": {
+        "@type": "MonetaryAmount",
+        "currency": "INR",
+        "value": {
+          "@type": "QuantitativeValue",
+          "unitText": "YEAR",
+          "minValue": 1500000.0,
+          "maxValue": 8000000.0
+        }
+      }
+    },
+    {
+      "id": "emplay-5137684",
+      "company": "Emplay",
+      "title": "L3 Support Engineer, Development and Support",
+      "source_title": "L3 Support Engineer (Development and Support) (Exp-3-5 yrs)",
+      "source_job_id": "5137684",
+      "source_url": "https://wellfound.com/jobs/5137684-l3-support-engineer-development-and-support-exp-3-5-yrs",
+      "application_url": "https://wellfound.com/jobs/5137684-l3-support-engineer-development-and-support-exp-3-5-yrs",
+      "application_form_url": "https://wellfound.com/jobs/5137684-l3-support-engineer-development-and-support-exp-3-5-yrs",
+      "source_api": "https://wellfound.com/jobs/5137684-l3-support-engineer-development-and-support-exp-3-5-yrs",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-25T12:58:19Z",
+      "posted_date": "2026-11-25",
+      "source_location": "Bengaluru",
+      "checked_at": "2026-12-18T13:37:28.624274+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/emplay-inc-",
+        "https://www.emplay.net/about-us",
+        "https://wellfound.com/jobs/5138044-agentic-ai-automation-engineer-exp-2-3-yrs",
+        "https://wellfound.com/company/emplay-analytics"
+      ],
+      "discovered_on": [
+        "https://wellfound.com/role/l/qa-engineer/india?page=5"
+      ],
+      "verification_note": "Included for backend code repair, production deployment and automation responsibility. Two openings counted as one requisition. JD says pay includes variable compensation.",
+      "salary_evidence": "₹9–12 lakh per year (including variable pay) (employer JD)"
+    },
+    {
+      "id": "naveera-technology-5106019",
+      "company": "Naveera Technology",
+      "title": "Lead GCP Data Engineer",
+      "source_title": "GCP Data Engineer/ Lead/ Architect/ Manager",
+      "source_job_id": "5106019",
+      "source_url": "https://wellfound.com/jobs/5106019-gcp-data-engineer-lead-architect-manager",
+      "application_url": "https://wellfound.com/jobs/5106019-gcp-data-engineer-lead-architect-manager",
+      "application_form_url": "https://wellfound.com/jobs/5106019-gcp-data-engineer-lead-architect-manager",
+      "source_api": "https://wellfound.com/jobs/5106019-gcp-data-engineer-lead-architect-manager",
+      "source_kind": "wellfound",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-11-19T17:18:21Z",
+      "posted_date": "2026-11-19",
+      "source_location": "Madurai",
+      "checked_at": "2026-12-18T13:37:28.379704+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-18",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/naveera-technology-llc",
+        "https://wellfound.com/company/naveera-technology-1"
+      ],
+      "discovered_on": [
+        "https://wellfound.com/role/l/data-engineer/india?page=2"
+      ],
+      "verification_note": "Permanent GCP engineering lead vacancy with an afternoon shift in Madurai."
     }
   ],
   "checked_at": "2026-11-23",
