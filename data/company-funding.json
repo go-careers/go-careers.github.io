@@ -1803,21 +1803,25 @@
     },
     {
       "company": "Swift",
-      "stage": "Undisclosed",
+      "stage": "Seed",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://www.linkedin.com/company/go-swift/",
-      "additional_sources": [],
-      "checked_at": "2026-11-19",
-      "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
+      "source_url": "https://wellfound.com/company/goswifthq",
+      "additional_sources": [
+        "https://www.linkedin.com/company/go-swift/"
+      ],
+      "checked_at": "2026-12-19",
+      "note": "Swift’s Wellfound profile identifies a private company with a July 2021 seed round. No later named round confirmed.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-19",
+        "checked_at": "2026-12-19",
         "sources": [
-          "https://www.linkedin.com/company/go-swift/"
+          "https://www.linkedin.com/company/go-swift/",
+          "https://wellfound.com/company/goswifthq",
+          "https://wellfound.com/jobs/5375915-backend-developer-java-mongodb-k8s-google-cloud-clone"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Current employer profile identifies the private Bengaluru shipping and checkout startup at goswift.in. Founder and product details match the earlier ownership review. No change of control identified."
       }
     },
     {

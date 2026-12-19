@@ -22796,6 +22796,53 @@
       "source_workplace": "Hybrid",
       "verification_note": "The JD specifies staff level, typically 8+ years, three office days and local commuting distance. The Mumbai page has the same requisition 1261 and internal job 5215088004, with conflicting commuting instructions. Used the consistent Gurugram page.",
       "alternate_location_url": "https://job-boards.greenhouse.io/turing/jobs/6301666004"
+    },
+    {
+      "id": "swift-5375915",
+      "company": "Swift",
+      "title": "Backend Developer Intern",
+      "source_url": "https://wellfound.com/jobs/5375915-backend-developer-java-mongodb-k8s-google-cloud-clone",
+      "application_url": "https://wellfound.com/jobs/5375915-backend-developer-java-mongodb-k8s-google-cloud-clone",
+      "source_kind": "wellfound",
+      "source_job_id": "5375915",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-18T10:17:23Z",
+      "posted_date": "2026-12-18",
+      "checked_at": "2026-12-19T13:42:12.843575+00:00",
+      "http_status": 200,
+      "source_location": "Bengaluru",
+      "source_workplace": "On-site",
+      "source_commitment": "Internship",
+      "discovered_on": [
+        "https://wellfound.com/company/goswifthq/jobs"
+      ],
+      "source_title": "Intern: Backend Developer (Java/MongoDB/K8s/Google Cloud)",
+      "verification": "Live Apply Now. Separate internship with a lower pay band than the full-time repost. Employer jobs index distinguishes one internship. JD specifies 6 months to 1 year despite no-experience header.",
+      "salary_evidence": "JobPosting INR 300000–480000 YEAR. No equity."
+    },
+    {
+      "id": "shyftlabs-5e7a3412-15f8-48e6-8ecc-8dcd0e64595a",
+      "company": "ShyftLabs",
+      "title": "Azure DevOps Engineer",
+      "source_url": "https://jobs.lever.co/shyftlabs/5e7a3412-15f8-48e6-8ecc-8dcd0e64595a",
+      "application_url": "https://jobs.lever.co/shyftlabs/5e7a3412-15f8-48e6-8ecc-8dcd0e64595a",
+      "source_kind": "lever",
+      "source_job_id": "5e7a3412-15f8-48e6-8ecc-8dcd0e64595a",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-15",
+      "posted_date": "2026-12-15",
+      "checked_at": "2026-12-19T13:39:00.963820+00:00",
+      "http_status": 200,
+      "source_location": "Coimbatore",
+      "source_workplace": "Hybrid",
+      "source_commitment": "Full-time",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/shyftlabs?mode=json"
+      ],
+      "source_title": "Azure Devops Engineer",
+      "source_api": "https://api.lever.co/v0/postings/shyftlabs?mode=json",
+      "source_application_form": "https://jobs.lever.co/shyftlabs/5e7a3412-15f8-48e6-8ecc-8dcd0e64595a/apply",
+      "verification": "Live Lever application form. Distinct Coimbatore requisition for Databricks workspace automation and Unity Catalog, unlike the archived Noida AKS role. Prior private ownership evidence retained at original date. Founder, product and employer identity corroborated on https://wellfound.com/company/shyftlabs and current Lever board. Direct corporate site blocked."
     }
   ],
   "checked_at": "2026-11-23",
