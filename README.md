@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **19 December 2026 morning refresh** added a staff forward deployed engineer role at Turing in Gurugram. The boards have 297 active India jobs and 66 active relocation jobs. The refresh archived 20 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-19T03-33-01Z.json)
+
 The **18 December 2026 evening refresh** added 10 India jobs across eight employers. The boards have 316 active India jobs and 68 active relocation jobs. No further India listings aged out. [Refresh audit](data/job-runs/2026-12-18T13-33-50Z.json)
 
 The **18 December 2026 morning refresh** added 10 India jobs across seven employers. The boards have 306 active India jobs and 68 active relocation jobs. The refresh archived 23 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-18T03-32-06Z.json)

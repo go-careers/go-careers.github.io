@@ -22765,6 +22765,37 @@
         "https://wellfound.com/role/l/data-engineer/india?page=2"
       ],
       "verification_note": "Permanent GCP engineering lead vacancy with an afternoon shift in Madurai."
+    },
+    {
+      "id": "turing-6301629004",
+      "company": "Turing",
+      "title": "Staff Forward Deployed Engineer",
+      "source_title": "Forward Deployed Engineer",
+      "source_job_id": "6301629004",
+      "requisition_id": "1261",
+      "internal_job_id": 5215088004,
+      "source_url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
+      "application_url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/turing/jobs?content=true",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-18T15:43:22-05:00",
+      "posted_date": "2026-12-18",
+      "source_location": "Gurugram, Haryana, India",
+      "checked_at": "2026-12-19T03:34:52.624200+00:00",
+      "http_status": 200,
+      "application_http_status": 200,
+      "ownership_checked_at": "2026-12-19",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/turingcom",
+        "https://www.turing.com/press/turing-111-million-series-e"
+      ],
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/turing/jobs?content=true"
+      ],
+      "source_workplace": "Hybrid",
+      "verification_note": "The JD specifies staff level, typically 8+ years, three office days and local commuting distance. The Mumbai page has the same requisition 1261 and internal job 5215088004, with conflicting commuting instructions. Used the consistent Gurugram page.",
+      "alternate_location_url": "https://job-boards.greenhouse.io/turing/jobs/6301666004"
     }
   ],
   "checked_at": "2026-11-23",

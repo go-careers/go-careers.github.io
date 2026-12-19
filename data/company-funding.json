@@ -1877,11 +1877,12 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-19",
         "sources": [
-          "https://www.linkedin.com/company/turingcom"
+          "https://www.linkedin.com/company/turingcom",
+          "https://www.turing.com/press/turing-111-million-series-e"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Turing announced its $111 million Series E. The matching turing.com company profile identifies the business as private. No change of control or listing identified in available evidence."
       }
     },
     {
