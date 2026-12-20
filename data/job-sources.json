@@ -22843,6 +22843,28 @@
       "source_api": "https://api.lever.co/v0/postings/shyftlabs?mode=json",
       "source_application_form": "https://jobs.lever.co/shyftlabs/5e7a3412-15f8-48e6-8ecc-8dcd0e64595a/apply",
       "verification": "Live Lever application form. Distinct Coimbatore requisition for Databricks workspace automation and Unity Catalog, unlike the archived Noida AKS role. Prior private ownership evidence retained at original date. Founder, product and employer identity corroborated on https://wellfound.com/company/shyftlabs and current Lever board. Direct corporate site blocked."
+    },
+    {
+      "id": "alphasense-8970264002",
+      "company": "AlphaSense",
+      "title": "Workday Integration Developer, People Systems",
+      "source_title": "Workday Integration Developer, People Systems",
+      "source_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002",
+      "application_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002",
+      "source_kind": "greenhouse",
+      "source_job_id": "8970264002",
+      "requisition_id": "Req-104382",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/alphasenseindia/jobs/8970264002?questions=true",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-11T14:04:30-05:00",
+      "posted_date": "2026-12-11",
+      "checked_at": "2026-12-20T03:41:02.937299+00:00",
+      "http_status": 200,
+      "source_location": "Remote - India",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/alphasenseindia/jobs?content=true"
+      ],
+      "verification": "Live job page now contains full integration development responsibilities, experience and an application form. Full-time inferred from the standard ongoing role with no temporary or part-time terms. Existing private ownership evidence retained at its original date. Founder, product and financing corroborated at https://wellfound.com/company/alphasense on December 20. December debt financing is not a new equity series."
     }
   ],
   "checked_at": "2026-11-23",
