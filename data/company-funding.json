@@ -453,20 +453,26 @@
       "company": "Sprinto",
       "stage": "Series B",
       "eligible": true,
-      "source_url": "https://sprinto.com/blog/sprinto-series-b/",
+      "source_url": "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
       "homepage": "https://sprinto.com",
       "category": "AI-enabled compliance automation",
-      "checked_at": "2026-11-16",
-      "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
+      "checked_at": "2026-12-20",
+      "note": "Sprinto’s current hiring page explicitly names Series B and $32 million in total funding. Its Wellfound profile only lists an earlier Series A.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-20",
         "sources": [
-          "https://www.linkedin.com/company/sprinto-com"
+          "https://www.linkedin.com/company/sprinto-com",
+          "https://wellfound.com/company/sprinto",
+          "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
-      }
+        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. December 20 review matched current employer and founder information to the prior private company record. No change of control evident in the available sources. Direct LinkedIn check unavailable."
+      },
+      "additional_sources": [
+        "https://sprinto.com/blog/sprinto-series-b/",
+        "https://wellfound.com/company/sprinto"
+      ]
     },
     {
       "company": "CloudSEK",
@@ -943,12 +949,14 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-20",
         "sources": [
           "https://www.linkedin.com/company/azodha",
-          "https://azodha.com/"
+          "https://azodha.com/",
+          "https://wellfound.com/company/azodha-2",
+          "https://wellfound.com/jobs/5145421-qa-lead-manual-automation-healthcare-tech"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence. December 20 review matched current employer and founder information to the prior private company record. No change of control evident in the available sources. Direct LinkedIn check unavailable."
       }
     },
     {
@@ -3086,13 +3094,14 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-20",
         "sources": [
           "https://www.linkedin.com/company/isomorph-ai",
           "https://isomorph.ai/careers/",
-          "https://wellfound.com/company/isomorph-ai"
+          "https://wellfound.com/company/isomorph-ai",
+          "https://wellfound.com/jobs/5137295-founding-engineer-builder-experience-clone"
         ],
-        "note": "The company recruits its own founding team to build an enterprise agent platform. No named round was established."
+        "note": "The company recruits its own founding team to build an enterprise agent platform. No named round was established. December 20 review matched current employer and founder information to the prior private company record. No change of control evident in the available sources. Direct LinkedIn check unavailable."
       }
     },
     {
