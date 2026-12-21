@@ -22930,6 +22930,120 @@
         "https://wellfound.com/company/isomorph-ai/jobs"
       ],
       "verification": "Employer lists the internship separately. This full-time role owns production deployments at customer sites. Verified role title and description on the live page despite the older URL slug."
+    },
+    {
+      "id": "refold-ai-42e7631a-31f4-4812-8c6e-2483c7b71008",
+      "company": "Refold AI",
+      "title": "Senior Backend Engineer",
+      "source_title": "Senior Backend Engineer",
+      "source_url": "https://jobs.ashbyhq.com/refoldai/42e7631a-31f4-4812-8c6e-2483c7b71008",
+      "application_url": "https://jobs.ashbyhq.com/refoldai/42e7631a-31f4-4812-8c6e-2483c7b71008",
+      "source_job_id": "42e7631a-31f4-4812-8c6e-2483c7b71008",
+      "source_kind": "ashby",
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-21T08:19:19.645+00:00",
+      "posted_date": "2026-12-21",
+      "checked_at": "2026-12-21T13:27:58.997837+00:00",
+      "http_status": 200,
+      "source_location": "Bengaluru",
+      "source_workplace": "Hybrid",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/refoldai?includeCompensation=true",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/refoldai?includeCompensation=true"
+      ],
+      "verification": "Checked job description, India location, original date and application form. Ashby workplace field says Hybrid.",
+      "source_application_form": "https://jobs.ashbyhq.com/refoldai/42e7631a-31f4-4812-8c6e-2483c7b71008/application"
+    },
+    {
+      "id": "cloudsek-6251277004",
+      "company": "CloudSEK",
+      "title": "Security Researcher Intern",
+      "source_title": "Security Researcher - Intern",
+      "source_url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
+      "application_url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
+      "source_job_id": "6251277004",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-21T03:17:41-05:00",
+      "posted_date": "2026-12-21",
+      "checked_at": "2026-12-21T13:27:59.229595+00:00",
+      "http_status": 200,
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_workplace": "Hybrid",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/cloudsek/jobs?content=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/cloudsek/jobs?content=true"
+      ],
+      "verification": "Checked job description, India location, original date and application form. Requisition 441, internship with two office days per week."
+    },
+    {
+      "id": "sprinto-83ef80b1-c6ef-40fa-960c-0939fbab72de",
+      "company": "Sprinto",
+      "title": "Forward Deployment Engineer",
+      "source_title": "Forward Deployment Engineer",
+      "source_url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+      "application_url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+      "source_job_id": "83ef80b1-c6ef-40fa-960c-0939fbab72de",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-21",
+      "posted_date": "2026-12-21",
+      "checked_at": "2026-12-21T13:27:59.649491+00:00",
+      "http_status": 200,
+      "source_location": "Bengaluru",
+      "source_workplace": "Remote",
+      "source_api": "https://api.lever.co/v0/postings/Sprinto?mode=json",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/Sprinto?mode=json"
+      ],
+      "verification": "Checked job description, India location, original date and application form. Lever labels commitment Remote. Full-time inferred from ongoing employment and annual benefits. No numeric experience stated.",
+      "source_application_form": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de/apply"
+    },
+    {
+      "id": "outreach-09ae1407-d2b8-4633-9e20-380b8b595bcb",
+      "company": "Outreach",
+      "title": "Staff Software Engineer, Full Stack",
+      "source_title": "Staff Software Engineer (Fullstack)",
+      "source_url": "https://jobs.lever.co/outreach/09ae1407-d2b8-4633-9e20-380b8b595bcb",
+      "application_url": "https://jobs.lever.co/outreach/09ae1407-d2b8-4633-9e20-380b8b595bcb",
+      "source_job_id": "09ae1407-d2b8-4633-9e20-380b8b595bcb",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-21",
+      "posted_date": "2026-12-21",
+      "checked_at": "2026-12-21T13:27:59.095577+00:00",
+      "http_status": 200,
+      "source_location": "Hyderabad",
+      "source_workplace": "Hybrid",
+      "source_api": "https://api.lever.co/v0/postings/outreach?mode=json",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/outreach?mode=json"
+      ],
+      "verification": "Checked job description, India location, original date and application form. Voice Service and Experience team, distinct from Forecasting and backend positions.",
+      "source_application_form": "https://jobs.lever.co/outreach/09ae1407-d2b8-4633-9e20-380b8b595bcb/apply"
+    },
+    {
+      "id": "outreach-f0ebb3b4-fddb-40f5-931c-a1d90044c929",
+      "company": "Outreach",
+      "title": "Staff Software Engineer, Frontend",
+      "source_title": "Staff Software Engineer (Frontend)",
+      "source_url": "https://jobs.lever.co/outreach/f0ebb3b4-fddb-40f5-931c-a1d90044c929",
+      "application_url": "https://jobs.lever.co/outreach/f0ebb3b4-fddb-40f5-931c-a1d90044c929",
+      "source_job_id": "f0ebb3b4-fddb-40f5-931c-a1d90044c929",
+      "source_kind": "lever",
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-09",
+      "posted_date": "2026-12-09",
+      "checked_at": "2026-12-21T13:27:59.820385+00:00",
+      "http_status": 200,
+      "source_location": "Hyderabad",
+      "source_workplace": "Hybrid",
+      "source_api": "https://api.lever.co/v0/postings/outreach?mode=json",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/outreach?mode=json"
+      ],
+      "verification": "Checked job description, India location, original date and application form. Forecasting and Opportunities team, distinct from Voice and backend positions.",
+      "source_application_form": "https://jobs.lever.co/outreach/f0ebb3b4-fddb-40f5-931c-a1d90044c929/apply"
     }
   ],
   "checked_at": "2026-11-23",

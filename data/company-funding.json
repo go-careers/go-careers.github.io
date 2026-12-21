@@ -453,45 +453,55 @@
       "company": "Sprinto",
       "stage": "Series B",
       "eligible": true,
-      "source_url": "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
+      "source_url": "https://sprinto.com/blog/sprinto-series-b/",
       "homepage": "https://sprinto.com",
       "category": "AI-enabled compliance automation",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-21",
       "note": "Sprinto’s current hiring page explicitly names Series B and $32 million in total funding. Its Wellfound profile only lists an earlier Series A.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-20",
+        "checked_at": "2026-12-21",
         "sources": [
           "https://www.linkedin.com/company/sprinto-com",
           "https://wellfound.com/company/sprinto",
-          "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63"
+          "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
+          "https://ph.linkedin.com/company/sprinto-com/",
+          "https://sprinto.com/blog/sprinto-series-b/",
+          "https://www.accel.com/news/our-investment-in-sprinto-turning-compliance-into-a-driver-of-growth-for-businesses"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. December 20 review matched current employer and founder information to the prior private company record. No change of control evident in the available sources. Direct LinkedIn check unavailable."
+        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. December 20 review matched current employer and founder information to the prior private company record. No change of control evident in the available sources. Direct LinkedIn check unavailable. December 21 review matched the private employer profile with current product and funding evidence. No subsequent public listing or controlling acquisition identified."
       },
       "additional_sources": [
         "https://sprinto.com/blog/sprinto-series-b/",
-        "https://wellfound.com/company/sprinto"
+        "https://wellfound.com/company/sprinto",
+        "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
+        "https://www.accel.com/news/our-investment-in-sprinto-turning-compliance-into-a-driver-of-growth-for-businesses"
       ]
     },
     {
       "company": "CloudSEK",
       "stage": "Series B",
       "eligible": true,
-      "source_url": "https://www.cloudsek.com/about-us",
+      "source_url": "https://www.cloudsek.com/ancmt/cloudsek-becomes-first-indian-origin-cybersecurity-company-to-receive-investment-from-a-u-s-state-fund",
       "homepage": "https://www.cloudsek.com",
       "category": "AI cyber threat intelligence",
-      "checked_at": "2026-11-27",
-      "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
+      "checked_at": "2026-12-21",
+      "note": "The company describes Series B financing, including the follow-on round.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-21",
         "sources": [
-          "https://www.linkedin.com/company/cloudsek"
+          "https://www.linkedin.com/company/cloudsek",
+          "https://sg.linkedin.com/company/cloudsek",
+          "https://www.cloudsek.com/ancmt/cloudsek-becomes-first-indian-origin-cybersecurity-company-to-receive-investment-from-a-u-s-state-fund"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
-      }
+        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. December 21 review matched the private employer profile with current product and funding evidence. No subsequent public listing or controlling acquisition identified."
+      },
+      "additional_sources": [
+        "https://www.cloudsek.com/about-us"
+      ]
     },
     {
       "company": "Bureau",
@@ -2711,13 +2721,15 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-09",
+        "checked_at": "2026-12-21",
         "sources": [
           "https://www.linkedin.com/company/outreach-saas",
           "https://www.fenwick.com/insights/experience/fenwick-represents-outreach-in-200-million-series-g-financing",
-          "https://www.prnewswire.com/news-releases/outreach-closes-200-million-round-4-4-billion-valuation-for-sales-engagement-category-leader-301304239.html"
+          "https://www.prnewswire.com/news-releases/outreach-closes-200-million-round-4-4-billion-valuation-for-sales-engagement-category-leader-301304239.html",
+          "https://forgeglobal.com/outreach_stock/",
+          "https://www.outreach.ai/"
         ],
-        "note": "Private employer profile and funding evidence reviewed alongside subsequent ownership and listing searches."
+        "note": "Private employer profile and funding evidence reviewed alongside subsequent ownership and listing searches. December 21 review matched the private employer profile with current product and funding evidence. No subsequent public listing or controlling acquisition identified."
       }
     },
     {
@@ -4437,13 +4449,13 @@
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-21",
         "sources": [
           "https://www.linkedin.com/company/refoldai",
           "https://refold.ai/blog/350b-year-goes-into-duct-taping-apis-we-raised-6-5m-to-build-agents-instead/",
-          "https://www.linkedin.com/company/refoldai"
+          "https://www.refold.ai/"
         ],
-        "note": "Refold announced $6.5 million in seed funding for its AI integration platform. Its company recruiting account confirms the Bengaluru operation."
+        "note": "Refold announced $6.5 million in seed funding for its AI integration platform. Its company recruiting account confirms the Bengaluru operation. December 21 review matched the private employer profile with current product and funding evidence. No subsequent public listing or controlling acquisition identified."
       }
     },
     {
