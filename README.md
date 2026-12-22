@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **22 December 2026 evening refresh** added six India roles at TrueFoundry, Turing and Trackmind. The boards have 264 active India jobs and 55 active relocation jobs. Six India jobs aged out of the one-month window. [Refresh audit](data/job-runs/2026-12-22T13-27-26Z.json)
+
 The **21 December 2026 evening refresh** added five India jobs across four employers, including one internship. The boards have 264 active India jobs and 56 active relocation jobs. The refresh archived 17 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-21T13-26-00Z.json)
 
 The **20 December 2026 evening refresh** added three India roles at Sprinto, Azodha and Isomorph AI. The boards have 276 active India jobs and 61 active relocation jobs. No listings were archived. [Refresh audit](data/job-runs/2026-12-20T13-33-35Z.json)

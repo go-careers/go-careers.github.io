@@ -317,16 +317,18 @@
       "source_url": "https://www.truefoundry.com/blog/announcing-our-19m-series-a-scaling-ai-deployment-with-autonomous-agents-on-autopilot",
       "homepage": "https://www.truefoundry.com",
       "category": "AI deployment infrastructure",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-16",
+        "checked_at": "2026-12-22",
         "sources": [
-          "https://pitchbook.com/profiles/company/491274-10"
+          "https://pitchbook.com/profiles/company/491274-10",
+          "https://www.truefoundry.com/blog/announcing-our-19m-series-a-scaling-ai-deployment-with-autonomous-agents-on-autopilot",
+          "https://www.linkedin.com/company/truefoundry"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry."
+        "note": "Employer profile lists private ownership. Reviewed company and financing results for a subsequent acquisition or public listing and found no evidence of either. Company announcement confirms the Intel Capital-led Series A."
       }
     },
     {
@@ -1894,17 +1896,17 @@
       "round_date": "",
       "source_url": "https://www.turing.com/press/turing-111-million-series-e",
       "additional_sources": [],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-22",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-22",
         "sources": [
           "https://www.linkedin.com/company/turingcom",
           "https://www.turing.com/press/turing-111-million-series-e"
         ],
-        "note": "Turing announced its $111 million Series E. The matching turing.com company profile identifies the business as private. No change of control or listing identified in available evidence."
+        "note": "Employer profile lists private ownership. Reviewed company and financing results for a subsequent acquisition or public listing and found no evidence of either. Company announcement confirms the $111 million Series E."
       }
     },
     {
@@ -3840,18 +3842,17 @@
       "additional_sources": [
         "https://www.trackmind.com/careers/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-22",
       "note": "The privately held digital product engineering company identifies its US and India teams. The Hyderabad requisition is on the same Trackmind employer board.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-23",
+        "checked_at": "2026-12-22",
         "sources": [
-          "https://www.linkedin.com/company/trackmind",
           "https://www.linkedin.com/company/trackmind",
           "https://www.trackmind.com/careers/"
         ],
-        "note": "The privately held digital product engineering company identifies its US and India teams. The Hyderabad requisition is on the same Trackmind employer board."
+        "note": "Employer profile lists private ownership. Reviewed company and financing results for a subsequent acquisition or public listing and found no evidence of either. Trackmind identifies itself as a private engineering firm. No named round verified."
       }
     },
     {
