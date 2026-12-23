@@ -357,17 +357,18 @@
       "source_url": "https://www.neuron7.ai/about-us",
       "homepage": "https://www.neuron7.ai",
       "category": "AI agents for enterprise service",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-23",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-27",
+        "checked_at": "2026-12-23",
         "sources": [
           "https://www.nasdaqprivatemarket.com/company/neuron7/",
-          "https://www.neuron7.ai/about-us"
+          "https://www.neuron7.ai/about-us",
+          "https://www.linkedin.com/company/neuron7-ai"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. GetLatka describes an acquisition without identifying a buyer or deal date; this was not corroborated by the current company/investor material and private-market profiles. Retained based on those stronger sources; revisit if a named transaction is reported.",
+        "note": "Private company profile and employer Series B description match.",
         "conflicting_source": "https://getlatka.com/companies/neuron7.ai"
       }
     },
@@ -571,16 +572,17 @@
       "source_url": "https://inc42.com/buzz/prosus-joins-mukesh-bansal-led-nurix-ais-cap-table-with-fresh-capital-infusion/",
       "homepage": "https://www.nurix.ai",
       "category": "Enterprise voice and workflow AI",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-23",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-09",
+        "checked_at": "2026-12-23",
         "sources": [
-          "https://www.linkedin.com/company/nuplayai"
+          "https://www.linkedin.com/company/nuplayai",
+          "https://india.entrepreneur.com/business-news/indigo-ventures-invests-in-enterprise-ai-firm-nuplay-ai"
         ],
-        "note": "Private status supported by current company/investor or company-profile evidence, alongside existing funding research. No corroborated public listing or controlling acquisition found in the reviewed evidence. This is a manual research determination, not a live ownership registry. Now branded NuPlay AI; its purchase of Verloop.io does not mean NuPlay itself was acquired."
+        "note": "NuPlay is the renamed Nurix business. December coverage identifies IndiGo Ventures as an investor and NuPlay as the buyer of Verloop. No new named round verified."
       }
     },
     {
@@ -1503,16 +1505,17 @@
       "round_date": "",
       "source_url": "https://in.linkedin.com/company/careerninja",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-23",
       "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-23",
         "sources": [
-          "https://in.linkedin.com/company/careerninja"
+          "https://in.linkedin.com/company/careerninja",
+          "https://wellfound.com/company/learntube-ai"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "CareerNinja profile identifies the private learning platform. Active Wellfound employer page matches."
       }
     },
     {
@@ -2862,18 +2865,18 @@
       "additional_sources": [
         "https://wellfound.com/company/8th-element-digital"
       ],
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-23",
       "note": "The employer profile and founders’ account identify the same independent AI engineering business in Hyderabad. No named round was established.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-19",
+        "checked_at": "2026-12-23",
         "sources": [
           "https://www.linkedin.com/company/8thelement-ai",
           "https://8thelement.ai/about",
           "https://wellfound.com/company/8th-element-digital"
         ],
-        "note": "The employer profile and founders’ account identify the same independent AI engineering business in Hyderabad. No named round was established."
+        "note": "Current employer profile lists the early-stage Hyderabad business, team and both openings. Consistent with earlier independent ownership evidence. No named round found."
       }
     },
     {
@@ -4491,19 +4494,19 @@
       "additional_sources": [
         "https://www.truveta.com/leadership/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-23",
       "note": "Truveta is jointly backed by a group of US health systems and minority strategic investors. Its research-platform financing did not carry a disclosed series designation.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-23",
         "sources": [
           "https://www.linkedin.com/company/truveta",
           "https://newsroom.regeneron.com/news-releases/news-release-details/regeneron-collaborates-truveta-and-leading-american-health/",
           "https://www.truveta.com/leadership/",
           "https://www.truveta.com/"
         ],
-        "note": "Truveta is jointly backed by a group of US health systems and minority strategic investors. Its research-platform financing did not carry a disclosed series designation."
+        "note": "Company profile lists private status. Health system and strategic backing, no controlling acquisition found."
       }
     },
     {
@@ -5210,13 +5213,12 @@
         "sources": [
           "https://www.you.co/sg/blog/youtrip-series-b-fundraise/",
           "https://www.linkedin.com/company/youtrip",
-          "https://www.linkedin.com/company/youtrip",
           "https://www.you.co/sg/careers/"
         ],
-        "note": "The independent payments company announced its US$50 million Lightspeed-led Series B.",
-        "checked_at": "2026-12-15"
+        "note": "Private company profile matches Singapore payments business and its Series B coverage.",
+        "checked_at": "2026-12-23"
       },
-      "checked_at": "2026-12-09"
+      "checked_at": "2026-12-23"
     },
     {
       "company": "ownpath",
