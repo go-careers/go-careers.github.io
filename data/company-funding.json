@@ -937,18 +937,18 @@
       "round_date": "2026-10-20",
       "source_url": "https://auxoai.com/newsroom/series-a-announcement",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-24",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-24",
         "sources": [
           "https://www.linkedin.com/company/auxoai",
           "https://auxoai.com/newsroom/series-a-announcement",
           "https://wellfound.com/company/auxoai-1"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Current company profile identifies AuxoAI as private. Active growth-stage employer profile lists the senior engineer and technical lead separately. No change to previously documented Series A or evidence of a takeover found in accessible sources."
       }
     },
     {

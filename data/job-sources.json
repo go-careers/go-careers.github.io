@@ -23478,6 +23478,35 @@
         "https://wellfound.com/company/8th-element-digital"
       ],
       "verification": "Live India opening and application destination checked. Detailed JD requires 7–9 years. Summary badge says 6."
+    },
+    {
+      "id": "auxoai-5389604",
+      "title": "Senior AWS Data Engineer",
+      "source_title": "Senior - AWS Data Engineer",
+      "company": "AuxoAI",
+      "source_job_id": "5389604",
+      "source_url": "https://wellfound.com/jobs/5389604-senior-aws-data-engineer",
+      "application_url": "https://wellfound.com/jobs/5389604-senior-aws-data-engineer",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-24T13:35:49.903983+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-24T10:09:27Z",
+      "posted_date": "2026-12-24",
+      "source_location": "Bangalore Rural and Bangalore Urban",
+      "source_workplace": "Hybrid",
+      "discovered_on": [
+        "https://wellfound.com/company/auxoai-1",
+        "https://wellfound.com/role/l/data-engineer/india"
+      ],
+      "salary_evidence": "JobPosting INR 1500000 to 8000000 per year, matching visible range. Pay components unspecified.",
+      "ownership_checked_at": "2026-12-24",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/auxoai",
+        "https://auxoai.com/newsroom/series-a-announcement",
+        "https://wellfound.com/company/auxoai-1"
+      ],
+      "verification": "Active employer-authored Wellfound listing with Apply Now. The employer lists both this individual contributor opening and the earlier 14+ year technical lead position."
     }
   ],
   "checked_at": "2026-11-23",
