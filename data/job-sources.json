@@ -23507,6 +23507,158 @@
         "https://wellfound.com/company/auxoai-1"
       ],
       "verification": "Active employer-authored Wellfound listing with Apply Now. The employer lists both this individual contributor opening and the earlier 14+ year technical lead position."
+    },
+    {
+      "id": "databricks-8741936002",
+      "company": "Databricks",
+      "title": "Senior Manager, Forward Deployed Engineering",
+      "source_title": "Sr Manager - FDE (Forward Deployed Engineering)",
+      "source_url": "https://www.databricks.com/company/careers/professional-services-operations/sr-manager---fde-forward-deployed-engineering-8741936002?gh_jid=8741936002",
+      "application_url": "https://www.databricks.com/company/careers/professional-services-operations/sr-manager---fde-forward-deployed-engineering-8741936002?gh_jid=8741936002",
+      "source_job_id": "8741936002",
+      "internal_job_id": 6495817002,
+      "employer_requisition": "CSQ427R331",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-14T06:01:16-05:00",
+      "posted_date": "2026-12-14",
+      "checked_at": "2026-12-25T03:39:10Z",
+      "http_status": 200,
+      "source_location": "Remote - India",
+      "source_workplace": "Remote",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs/8741936002?questions=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
+      ],
+      "ownership_checked_at": "2026-12-25",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/databricks",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+      ],
+      "verification": "Employer page retrieved via Firecrawl with matching title and Apply for this job. Verified live Greenhouse application fields and original date. Full-time inferred from standard ongoing staff role, no contract duration stated."
+    },
+    {
+      "id": "databricks-8998855002",
+      "company": "Databricks",
+      "title": "Workday Integration Developer",
+      "source_title": "Workday Integration Developer",
+      "source_url": "https://www.databricks.com/company/careers/integration-data-engineering-and-applications/workday-integration-developer-8998855002?gh_jid=8998855002",
+      "application_url": "https://www.databricks.com/company/careers/integration-data-engineering-and-applications/workday-integration-developer-8998855002?gh_jid=8998855002",
+      "source_job_id": "8998855002",
+      "internal_job_id": 6607530002,
+      "employer_requisition": "P-1643",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-24T05:39:35-05:00",
+      "posted_date": "2026-12-24",
+      "checked_at": "2026-12-25T03:39:08Z",
+      "http_status": 200,
+      "source_location": "Bengaluru, India",
+      "source_workplace": "Not specified",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs/8998855002?questions=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+      ],
+      "ownership_checked_at": "2026-12-25",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/databricks",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+      ],
+      "verification": "Employer page retrieved via Firecrawl with matching title and Apply for this job. Verified live Greenhouse application fields and original date. Full-time inferred from standard ongoing staff role, no contract duration stated."
+    },
+    {
+      "id": "harness-5324142007",
+      "company": "Harness",
+      "title": "Senior Security Engineer, Cloud and Infrastructure Security",
+      "source_title": "Senior Security Engineer - Cloud & Infrastructure Security",
+      "source_url": "https://www.harness.io/company/jobs/apply?gh_jid=5324142007",
+      "application_url": "https://www.harness.io/company/jobs/apply?gh_jid=5324142007",
+      "source_job_id": "5324142007",
+      "internal_job_id": 4721618007,
+      "employer_requisition": "1575",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-13T22:43:00-05:00",
+      "posted_date": "2026-12-13",
+      "checked_at": "2026-12-25T03:39:10Z",
+      "http_status": 200,
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_workplace": "Not specified",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/harnessinc/jobs/5324142007?questions=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/harnessinc/jobs?content=true",
+        "https://www.harness.io/company/jobs/apply?gh_jid=5324142007&gh_jid=5324142007"
+      ],
+      "ownership_checked_at": "2026-12-25",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/harnessinc",
+        "https://www.harness.io/press-and-news/harness-announces-240m-financing-round-led-by-goldman-sachs"
+      ],
+      "verification": "Employer page retrieved via Firecrawl with matching title and Apply for this job. Verified live Greenhouse application fields and original date. Full-time inferred from standard ongoing staff role, no contract duration stated."
+    },
+    {
+      "id": "netradyne-4762001005",
+      "company": "Netradyne",
+      "title": "Senior Security Analyst",
+      "source_title": "Senior Security Analyst",
+      "source_url": "https://www.netradyne.com/company/careers?gh_jid=4762001005",
+      "application_url": "https://www.netradyne.com/company/careers?gh_jid=4762001005",
+      "source_job_id": "4762001005",
+      "internal_job_id": 4466752005,
+      "employer_requisition": "P001668-01-Dec-2026",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-09T01:29:58-05:00",
+      "posted_date": "2026-12-09",
+      "checked_at": "2026-12-25T03:37:21Z",
+      "http_status": 200,
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_workplace": "Not specified",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs/4762001005?questions=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs?content=true",
+        "https://www.netradyne.com/company/careers?gh_jid=4762001005"
+      ],
+      "ownership_checked_at": "2026-12-25",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/netradyne",
+        "https://www.netradyne.com/cz/news/netradyne-r-raises-90-million-in-series-d-funding-led-by-point72-private-investments"
+      ],
+      "verification": "Employer page retrieved via Firecrawl with matching title and Apply for this job. Verified live Greenhouse application fields and original date. Full-time inferred from standard ongoing staff role, no contract duration stated."
+    },
+    {
+      "id": "netradyne-4745421005",
+      "company": "Netradyne",
+      "title": "Staff Engineer, Business Systems (Salesforce)",
+      "source_title": "Staff Engineer - Business Systems - Salesforce",
+      "source_url": "https://www.netradyne.com/company/careers?gh_jid=4745421005",
+      "application_url": "https://www.netradyne.com/company/careers?gh_jid=4745421005",
+      "source_job_id": "4745421005",
+      "internal_job_id": 4459966005,
+      "employer_requisition": "PI0256-20-Oct-2026",
+      "source_kind": "greenhouse",
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-16T01:41:55-05:00",
+      "posted_date": "2026-12-16",
+      "checked_at": "2026-12-25T03:37:21Z",
+      "http_status": 200,
+      "source_location": "Bengaluru, Karnataka, India",
+      "source_workplace": "Not specified",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs/4745421005?questions=true",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/netradyne/jobs?content=true",
+        "https://www.netradyne.com/company/careers?gh_jid=4745421005"
+      ],
+      "ownership_checked_at": "2026-12-25",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/netradyne",
+        "https://www.netradyne.com/cz/news/netradyne-r-raises-90-million-in-series-d-funding-led-by-point72-private-investments"
+      ],
+      "verification": "Employer page retrieved via Firecrawl with matching title and Apply for this job. Verified live Greenhouse application fields and original date. Full-time inferred from standard ongoing staff role, no contract duration stated. Distinct staff requisition with six years minimum versus archived senior Salesforce position with three."
     }
   ],
   "checked_at": "2026-11-23",

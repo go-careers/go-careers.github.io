@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **25 December 2026 morning refresh** added five India roles at Databricks, Harness and Netradyne. The boards have 230 active India jobs and 52 active relocation jobs. The refresh archived 26 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-25T03-34-08Z.json)
+
 The **24 December 2026 evening refresh** added one India job and four relocation jobs in London, Paris and Singapore. The boards have 251 active India jobs and 57 active relocation jobs. The refresh archived 22 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-24T13-33-14Z.json)
 
 The **23 December 2026 evening refresh** added ten India roles, including one internship, and one relocation role in London. The boards have 272 active India jobs and 56 active relocation jobs. Two India jobs aged out of the one-month window. [Refresh audit](data/job-runs/2026-12-23T13-28-07Z.json)

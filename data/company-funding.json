@@ -1142,19 +1142,21 @@
       "round_date": "",
       "source_url": "https://www.linkedin.com/company/databricks",
       "additional_sources": [
-        "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation"
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
       ],
-      "checked_at": "2026-11-17",
-      "note": "A later strategic financing was announced in 2026; no maximum funding round applies. The latest financing is not represented as an invented Series letter.",
+      "checked_at": "2026-12-25",
+      "note": "December 16 announcement describes strategic funding without a new named series.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-25",
         "sources": [
           "https://www.linkedin.com/company/databricks",
-          "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation"
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation",
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
         ],
-        "note": "A later strategic financing was announced in 2026; no maximum funding round applies. The latest financing is not represented as an invented Series letter."
+        "note": "Private employer profile matched to the hiring company. Checked financing, acquisition and IPO results. No controlling acquisition or completed public listing found. December strategic investment announced by the company."
       }
     },
     {
@@ -1406,16 +1408,17 @@
       "round_date": "2025-12-11",
       "source_url": "https://www.harness.io/press-and-news/harness-announces-240m-financing-round-led-by-goldman-sachs",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-25",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-25",
         "sources": [
-          "https://www.linkedin.com/company/harnessinc"
+          "https://www.linkedin.com/company/harnessinc",
+          "https://www.harness.io/press-and-news/harness-announces-240m-financing-round-led-by-goldman-sachs"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Private employer profile matched to the hiring company. Checked financing, acquisition and IPO results. No controlling acquisition or completed public listing found. Financing announcement and private-market profile match the software delivery platform."
       }
     },
     {
@@ -1639,16 +1642,17 @@
       "round_date": "2025-01-16",
       "source_url": "https://www.netradyne.com/cz/news/netradyne-r-raises-90-million-in-series-d-funding-led-by-point72-private-investments",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-25",
       "note": "Latest supported named round in this research pass; no funding-stage cap applies.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-25",
         "sources": [
-          "https://www.linkedin.com/company/netradyne"
+          "https://www.linkedin.com/company/netradyne",
+          "https://www.netradyne.com/cz/news/netradyne-r-raises-90-million-in-series-d-funding-led-by-point72-private-investments"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Private employer profile matched to the hiring company. Checked financing, acquisition and IPO results. No controlling acquisition or completed public listing found. Private profile, investor and funding coverage match the fleet safety business."
       }
     },
     {
