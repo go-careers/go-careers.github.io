@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **26 December 2026 morning refresh** found no new verified openings. The boards have 210 active India jobs and 46 active relocation jobs. The refresh archived 22 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-26T03-31-34Z.json)
+
 The **25 December 2026 evening refresh** added two Python roles at Tech Prescient in Mumbai and Pune. The boards have 232 active India jobs and 52 active relocation jobs. No listings were archived. [Refresh audit](data/job-runs/2026-12-25T13-33-04Z.json)
 
 The **25 December 2026 morning refresh** added five India roles at Databricks, Harness and Netradyne. The boards have 230 active India jobs and 52 active relocation jobs. The refresh archived 26 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-25T03-34-08Z.json)
