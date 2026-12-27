@@ -1503,22 +1503,26 @@
     },
     {
       "company": "LearnTube.ai",
-      "stage": "Undisclosed",
+      "stage": "Seed",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://in.linkedin.com/company/careerninja",
-      "additional_sources": [],
-      "checked_at": "2026-12-23",
-      "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
+      "source_url": "https://b2b.economictimes.indiatimes.com/news/entrepreneur/learntube-ai-bags-seed-round-led-by-ian-angel-fund/126502119",
+      "additional_sources": [
+        "https://in.linkedin.com/company/careerninja"
+      ],
+      "checked_at": "2026-12-27",
+      "note": "Economic Times reported an IAN Angel Fund-led seed round in January 2026.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-23",
+        "checked_at": "2026-12-27",
         "sources": [
+          "https://learntube.ai/about-us",
+          "https://wellfound.com/company/learntube-ai",
           "https://in.linkedin.com/company/careerninja",
           "https://wellfound.com/company/learntube-ai"
         ],
-        "note": "CareerNinja profile identifies the private learning platform. Active Wellfound employer page matches."
+        "note": "Rechecked employer identity and startup operations against the company site and hiring profile. No later controlling acquisition or listing found in funding and ownership searches."
       }
     },
     {
@@ -1676,21 +1680,25 @@
     },
     {
       "company": "RentOk",
-      "stage": "Undisclosed",
+      "stage": "Seed",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://www.linkedin.com/company/rentokofficial",
-      "additional_sources": [],
-      "checked_at": "2026-11-17",
-      "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
+      "source_url": "https://tracxn.com/d/companies/rentok/__0XPSlcDjRPkueN-1yzXcT-unPgk6MAAbiC6VBBZrNZc",
+      "additional_sources": [
+        "https://www.linkedin.com/company/rentokofficial"
+      ],
+      "checked_at": "2026-12-27",
+      "note": "Tracxn identifies the Gurugram property software company and its January 2020 seed round.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-27",
         "sources": [
+          "https://rentok.com/",
+          "https://wellfound.com/company/rentok",
           "https://www.linkedin.com/company/rentokofficial"
         ],
-        "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
+        "note": "Rechecked employer identity and startup operations against the company site and hiring profile. No later controlling acquisition or listing found in funding and ownership searches."
       }
     },
     {

@@ -23738,6 +23738,191 @@
         "https://www.linkedin.com/company/techprescient"
       ],
       "verification": "Live employer listing and Apply to this job checked. Used earlier structured datePosted rather than visible label 2026-12-24. Remote work excluded by source. Office frequency unspecified."
+    },
+    {
+      "id": "learntube-ai-5377284",
+      "title": "Node.js AI Engineer",
+      "source_title": "Node.js AI Engineer",
+      "company": "LearnTube.ai",
+      "source_job_id": "5377284",
+      "source_url": "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone",
+      "application_url": "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone",
+      "source_application_form": "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone",
+      "source_api": "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:35:09.946769+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-22T09:56:14Z",
+      "posted_date": "2026-12-22",
+      "source_location": "Mumbai",
+      "source_workplace": "Remote",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone"
+      ],
+      "salary_evidence": "₹20–50 lakh per year",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://learntube.ai/about-us",
+        "https://wellfound.com/company/learntube-ai",
+        "https://in.linkedin.com/company/careerninja",
+        "https://wellfound.com/company/learntube-ai"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Distinct hiring track confirmed at https://workat.learntube.ai/tech/javascript"
+    },
+    {
+      "id": "learntube-ai-5377282",
+      "title": "Java AI Engineer",
+      "source_title": "Java AI Engineer",
+      "company": "LearnTube.ai",
+      "source_job_id": "5377282",
+      "source_url": "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone",
+      "application_url": "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone",
+      "source_application_form": "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone",
+      "source_api": "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:35:09.944163+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-22T09:55:41Z",
+      "posted_date": "2026-12-22",
+      "source_location": "Mumbai",
+      "source_workplace": "Remote",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone"
+      ],
+      "salary_evidence": "₹20–50 lakh per year",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://learntube.ai/about-us",
+        "https://wellfound.com/company/learntube-ai",
+        "https://in.linkedin.com/company/careerninja",
+        "https://wellfound.com/company/learntube-ai"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Distinct hiring track confirmed at https://workat.learntube.ai/tech/java"
+    },
+    {
+      "id": "learntube-ai-5377277",
+      "title": "AI-Native Mobile Engineer",
+      "source_title": "AI-Native Mobile Engineer",
+      "company": "LearnTube.ai",
+      "source_job_id": "5377277",
+      "source_url": "https://wellfound.com/jobs/5377277-full-stack-genai-engineer-clone",
+      "application_url": "https://wellfound.com/jobs/5377277-full-stack-genai-engineer-clone",
+      "source_application_form": "https://wellfound.com/jobs/5377277-full-stack-genai-engineer-clone",
+      "source_api": "https://wellfound.com/jobs/5377277-full-stack-genai-engineer-clone",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:35:10.082105+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-22T09:54:55Z",
+      "posted_date": "2026-12-22",
+      "source_location": "Mumbai",
+      "source_workplace": "Remote",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5377277-full-stack-genai-engineer-clone"
+      ],
+      "salary_evidence": "₹20–50 lakh per year",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://learntube.ai/about-us",
+        "https://wellfound.com/company/learntube-ai",
+        "https://in.linkedin.com/company/careerninja",
+        "https://wellfound.com/company/learntube-ai"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Distinct hiring track confirmed at https://workat.learntube.ai/tech/mobile-engineer"
+    },
+    {
+      "id": "rentok-5376813",
+      "title": "Flutter Developer Intern",
+      "source_title": "Flutter Developer Intern",
+      "company": "RentOk",
+      "source_job_id": "5376813",
+      "source_url": "https://wellfound.com/jobs/5376813-flutter-developer-intern",
+      "application_url": "https://wellfound.com/jobs/5376813-flutter-developer-intern",
+      "source_application_form": "https://wellfound.com/jobs/5376813-flutter-developer-intern",
+      "source_api": "https://wellfound.com/jobs/5376813-flutter-developer-intern",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:36:02.981666+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-19T08:37:05Z",
+      "posted_date": "2026-12-19",
+      "source_location": "Gurugram",
+      "source_workplace": "On-site",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5376813-flutter-developer-intern"
+      ],
+      "salary_evidence": "",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://rentok.com/",
+        "https://wellfound.com/company/rentok",
+        "https://www.linkedin.com/company/rentokofficial"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. On-site six-month internship."
+    },
+    {
+      "id": "learntube-ai-5318001",
+      "title": "Senior C / C++ / C# (.NET) Developer - Remote",
+      "source_title": "Senior C / C++ / C# (.NET) Developer - Remote",
+      "company": "LearnTube.ai",
+      "source_job_id": "5318001",
+      "source_url": "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote",
+      "application_url": "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote",
+      "source_application_form": "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote",
+      "source_api": "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:35:10.369873+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-15T07:20:51Z",
+      "posted_date": "2026-12-15",
+      "source_location": "Mumbai",
+      "source_workplace": "Remote",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5318001-senior-c-c-c-net-developer-remote"
+      ],
+      "salary_evidence": "₹25–40 lakh per year",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://learntube.ai/about-us",
+        "https://wellfound.com/company/learntube-ai",
+        "https://in.linkedin.com/company/careerninja",
+        "https://wellfound.com/company/learntube-ai"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Distinct hiring track confirmed at https://workat.learntube.ai/tech/cpp-dotnet-engineer"
+    },
+    {
+      "id": "learntube-ai-5158458",
+      "title": "QA Automation Engineer (SDET)",
+      "source_title": "QA Automation Engineer (SDET)",
+      "company": "LearnTube.ai",
+      "source_job_id": "5158458",
+      "source_url": "https://wellfound.com/jobs/5158458-qa-automation-engineer-sdet",
+      "application_url": "https://wellfound.com/jobs/5158458-qa-automation-engineer-sdet",
+      "source_application_form": "https://wellfound.com/jobs/5158458-qa-automation-engineer-sdet",
+      "source_api": "https://wellfound.com/jobs/5158458-qa-automation-engineer-sdet",
+      "source_kind": "wellfound",
+      "checked_at": "2026-12-27T03:35:10.600156+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-02T10:05:29Z",
+      "posted_date": "2026-12-02",
+      "source_location": "Mumbai",
+      "source_workplace": "Hybrid",
+      "discovered_on": [
+        "https://wellfound.com/jobs/5158458-qa-automation-engineer-sdet"
+      ],
+      "salary_evidence": "₹8–16 lakh per year",
+      "ownership_checked_at": "2026-12-27",
+      "ownership_sources": [
+        "https://learntube.ai/about-us",
+        "https://wellfound.com/company/learntube-ai",
+        "https://in.linkedin.com/company/careerninja",
+        "https://wellfound.com/company/learntube-ai"
+      ],
+      "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Mumbai office with WFH flexibility and 2–5 years in the detailed requirements take precedence over remote and 3-year summary."
     }
   ],
   "checked_at": "2026-11-23",
