@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **28 December 2026 morning refresh** found no new verified openings. The boards have 183 active India jobs and 42 active relocation jobs. The refresh archived nine India jobs older than one month. [Refresh audit](data/job-runs/2026-12-28T03-36-15Z.json)
+
 The **27 December 2026 morning refresh** added five LearnTube.ai engineering jobs and a Flutter internship at RentOk. The boards have 192 active India jobs and 45 active relocation jobs. The refresh archived 24 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-27T03-30-10Z.json)
 
 The **26 December 2026 morning refresh** found no new verified openings. The boards have 210 active India jobs and 46 active relocation jobs. The refresh archived 22 India jobs older than one month. [Refresh audit](data/job-runs/2026-12-26T03-31-34Z.json)
