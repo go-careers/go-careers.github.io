@@ -121,12 +121,12 @@
       "source_url": "https://www.sarvam.ai/announcing-series-b",
       "homepage": "https://www.sarvam.ai",
       "category": "Foundation models and enterprise AI",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-29",
       "note": "Latest publicly named funding stage found after checking company news and later financing/acquisition searches.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-09",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://www.barandbench.com/dealstreet/trilegal-tta-cyril-amarchand-mangaldas-act-on-sarvam-ai-300-million-series-b-fundraise",
           "https://www.sarvam.ai/announcing-series-b"
@@ -1002,16 +1002,16 @@
       "stage": "Undisclosed",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://www.linkedin.com/company/blitzyai",
+      "source_url": "https://blitzy.com/blog/taking-the-long-and-less-traveled-road-is-the-only-path-to-autonomy",
       "additional_sources": [
         "https://blitzy.com/blog/taking-the-long-and-less-traveled-road-is-the-only-path-to-autonomy"
       ],
-      "checked_at": "2026-11-25",
-      "note": "Company announced a $200M growth round in May 2026; no Series letter inferred. Identity is blitzy.com / blitzyai, not the Australian consultancy.",
+      "checked_at": "2026-12-29",
+      "note": "The company announced growth capital without naming a series for the latest investment.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-25",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://www.linkedin.com/company/blitzyai",
           "https://blitzy.com/blog/taking-the-long-and-less-traveled-road-is-the-only-path-to-autonomy"
@@ -1182,19 +1182,22 @@
     },
     {
       "company": "Druva",
-      "stage": "Undisclosed",
+      "stage": "Series H",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://www.linkedin.com/company/druva",
-      "additional_sources": [],
-      "checked_at": "2026-12-10",
-      "note": "No named round established in the reviewed evidence; Undisclosed is not a claim that the company has never raised capital.",
+      "source_url": "https://www.druva.com/why-druva/about/press-releases/druva-secures-147-million-investment-to-extend-market-leadership",
+      "additional_sources": [
+        "https://tracxn.com/d/companies/druva/__AJfABjHW0h9ZB_TZLXvdirNPQApkXQ1vrMeIOu2-dVk/funding-and-investors"
+      ],
+      "checked_at": "2026-12-29",
+      "note": "Druva announced a $147 million investment in April 2021. Tracxn identifies it as Series H.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-10",
+        "checked_at": "2026-12-29",
         "sources": [
-          "https://www.linkedin.com/company/druva"
+          "https://www.linkedin.com/company/druva",
+          "https://www.druva.com/why-druva/about/press-releases/druva-secures-147-million-investment-to-extend-market-leadership"
         ],
         "note": "Company identity and private status checked against the public company profile, employer website and later acquisition/IPO searches. No corroborated controlling acquisition or public listing found in reviewed evidence."
       }
@@ -1883,16 +1886,16 @@
       "stage": "Undisclosed",
       "eligible": true,
       "round_date": "",
-      "source_url": "https://www.linkedin.com/company/tekion",
+      "source_url": "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
       "additional_sources": [
         "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group"
       ],
-      "checked_at": "2026-12-05",
-      "note": "Company announced $200M growth equity in July 2024; no Series letter assigned to this unlabelled later financing.",
+      "checked_at": "2026-12-29",
+      "note": "The company announced growth capital without naming a series for the latest investment.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-17",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://www.linkedin.com/company/tekion",
           "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
@@ -2636,16 +2639,17 @@
       "additional_sources": [
         "https://www.gohighlevel.com/about-us/"
       ],
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-29",
       "note": "General Atlantic joined as a growth investor. The announcement does not assign a Series letter.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://www.linkedin.com/company/highlevel",
           "https://www.gohighlevel.com/post/general-atlantic-joins-highlevel",
-          "https://www.gohighlevel.com/about-us/"
+          "https://www.gohighlevel.com/about-us/",
+          "https://www.generalatlantic.com/media-article/highlevel-announces-minority-growth-investment-from-general-atlantic/"
         ],
         "note": "General Atlantic joined as a growth investor. The announcement does not assign a Series letter."
       }
@@ -3304,16 +3308,17 @@
       "additional_sources": [
         "https://www.sigmoid.com/"
       ],
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-29",
       "note": "Sequoia Capital India funded the independent data engineering and analytics business.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-12",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://www.linkedin.com/company/sigmoid-analytics",
           "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/?rand=23331",
-          "https://www.sigmoid.com/"
+          "https://www.sigmoid.com/",
+          "https://www.sigmoid.com/press-release/fundraise-from-sequoia-capital-india/"
         ],
         "note": "Sequoia Capital India funded the independent data engineering and analytics business."
       }
@@ -5296,9 +5301,9 @@
           "https://www.linkedin.com/company/aviatrix-systems"
         ],
         "note": "TCV led the cloud networking company’s $200 million Series E and continues to list it in its portfolio.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-29"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-29"
     },
     {
       "company": "BestEx Research",
@@ -6280,12 +6285,12 @@
         "https://www.linkedin.com/company/mistralai",
         "https://mistral.ai/careers/"
       ],
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-29",
       "note": "The privately held model developer announced its Series D led by Samsung. Its own products and hiring are operated by Mistral.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-17",
+        "checked_at": "2026-12-29",
         "sources": [
           "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
           "https://www.linkedin.com/company/mistralai",

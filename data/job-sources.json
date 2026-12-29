@@ -23923,6 +23923,240 @@
         "https://wellfound.com/company/learntube-ai"
       ],
       "verification": "Employer-authored listing with active Apply Now. Used live title and structured date, ignoring stale URL slug. Mumbai office with WFH flexibility and 2–5 years in the detailed requirements take precedence over remote and 3-year summary."
+    },
+    {
+      "id": "sarvam-ai-c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+      "title": "Senior iOS Engineer, Kivi",
+      "source_title": "Senior iOS Engineer, Kivi",
+      "company": "Sarvam AI",
+      "source_job_id": "c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+      "source_url": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+      "application_url": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+      "source_application_form": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-29T03:42:42.086705+00:00",
+      "http_status": 200,
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-28T11:18:54.515+00:00",
+      "posted_date": "2026-12-28",
+      "source_location": "Bengaluru",
+      "source_workplace": "On-site",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.barandbench.com/dealstreet/trilegal-tta-cyril-amarchand-mangaldas-act-on-sarvam-ai-300-million-series-b-fundraise",
+        "https://www.sarvam.ai/announcing-series-b"
+      ],
+      "verification": "Live employer listing and application checked."
+    },
+    {
+      "id": "sarvam-ai-ea60e03a-dc05-4fe3-818e-f94f98404e19",
+      "title": "Full Stack Engineer, Kivi",
+      "source_title": "Full Stack Engineer, Kivi",
+      "company": "Sarvam AI",
+      "source_job_id": "ea60e03a-dc05-4fe3-818e-f94f98404e19",
+      "source_url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+      "application_url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+      "source_application_form": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-29T03:42:42.115281+00:00",
+      "http_status": 200,
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-28T11:25:11.824+00:00",
+      "posted_date": "2026-12-28",
+      "source_location": "Bengaluru",
+      "source_workplace": "On-site",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/sarvam?includeCompensation=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.barandbench.com/dealstreet/trilegal-tta-cyril-amarchand-mangaldas-act-on-sarvam-ai-300-million-series-b-fundraise",
+        "https://www.sarvam.ai/announcing-series-b"
+      ],
+      "verification": "Live employer listing and application checked."
+    },
+    {
+      "id": "highlevel-423a5f0e-04ae-413f-b9bd-ccd78636723a",
+      "title": "Lead Backend Engineer - Platform Data",
+      "source_title": "Lead Backend Engineer - Platform Data",
+      "company": "HighLevel",
+      "source_job_id": "423a5f0e-04ae-413f-b9bd-ccd78636723a",
+      "source_url": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a",
+      "application_url": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a",
+      "source_application_form": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a/apply",
+      "source_api": "https://api.lever.co/v0/postings/gohighlevel?mode=json",
+      "source_kind": "lever",
+      "checked_at": "2026-12-29T03:42:44.530753+00:00",
+      "http_status": 200,
+      "source_publication_field": "JobPosting.datePosted",
+      "source_published_at": "2026-12-28",
+      "posted_date": "2026-12-28",
+      "source_location": "India",
+      "source_workplace": "Remote",
+      "discovered_on": [
+        "https://api.lever.co/v0/postings/gohighlevel?mode=json"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/highlevel",
+        "https://www.gohighlevel.com/post/general-atlantic-joins-highlevel",
+        "https://www.gohighlevel.com/about-us/",
+        "https://www.generalatlantic.com/media-article/highlevel-announces-minority-growth-investment-from-general-atlantic/"
+      ],
+      "verification": "Live employer listing and application checked."
+    },
+    {
+      "id": "druva-8958152002",
+      "title": "Director, Information Security",
+      "source_title": "Director, Information Security",
+      "company": "Druva",
+      "source_job_id": "8958152002",
+      "source_url": "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002",
+      "application_url": "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002",
+      "source_application_form": "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/druva/jobs?content=true",
+      "source_kind": "greenhouse",
+      "checked_at": "2026-12-29T03:43:32.076Z",
+      "http_status": 200,
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-28T06:14:53-05:00",
+      "posted_date": "2026-12-28",
+      "source_location": "Pune",
+      "source_workplace": "Not specified",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/druva/jobs?content=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/druva",
+        "https://www.druva.com/why-druva/about/press-releases/druva-secures-147-million-investment-to-extend-market-leadership"
+      ],
+      "verification": "Employer page and application verified via Firecrawl after direct request failed."
+    },
+    {
+      "id": "sigmoid-8995057002",
+      "title": "Lead – MLOps & LLMOps",
+      "source_title": "Lead – MLOps & LLMOps",
+      "company": "Sigmoid",
+      "source_job_id": "8995057002",
+      "source_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8995057002",
+      "application_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8995057002",
+      "source_application_form": "https://job-boards.greenhouse.io/sigmoid/jobs/8995057002",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs?content=true",
+      "source_kind": "greenhouse",
+      "checked_at": "2026-12-29T03:44:58.835010+00:00",
+      "http_status": 200,
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-21T06:22:28-05:00",
+      "posted_date": "2026-12-21",
+      "source_location": "Bengaluru",
+      "source_workplace": "Not specified",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/sigmoid/jobs?content=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/sigmoid-analytics",
+        "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/?rand=23331",
+        "https://www.sigmoid.com/",
+        "https://www.sigmoid.com/press-release/fundraise-from-sequoia-capital-india/"
+      ],
+      "verification": "Live employer listing and application checked."
+    },
+    {
+      "id": "tekion-996523f1-71af-45c9-b1d8-527d52b061a8",
+      "title": "Manager, DevSecOps",
+      "source_title": "Manager, DevSecOps",
+      "company": "Tekion",
+      "source_job_id": "996523f1-71af-45c9-b1d8-527d52b061a8",
+      "source_url": "https://jobs.ashbyhq.com/Tekion/996523f1-71af-45c9-b1d8-527d52b061a8",
+      "application_url": "https://jobs.ashbyhq.com/Tekion/996523f1-71af-45c9-b1d8-527d52b061a8",
+      "source_application_form": "https://jobs.ashbyhq.com/Tekion/996523f1-71af-45c9-b1d8-527d52b061a8/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/tekion?includeCompensation=true",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-29T03:44:57.037673+00:00",
+      "http_status": 200,
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-17T05:09:40.934+00:00",
+      "posted_date": "2026-12-17",
+      "source_location": "Bengaluru",
+      "source_workplace": "On-site",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/tekion?includeCompensation=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/tekion",
+        "https://www.tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
+        "https://tekion.com/blog/tekion-secures--200-million-in-growth-capital-from-dragoneer-investment-group",
+        "https://tekion.com/",
+        "https://www.tekion.com/careers",
+        "https://www.nasdaqprivatemarket.com/company/tekion/"
+      ],
+      "verification": "Live employer listing and application checked."
+    },
+    {
+      "id": "aviatrix-4759953005",
+      "title": "MTS-Cloud Test",
+      "source_title": "MTS-Cloud Test",
+      "company": "Aviatrix",
+      "source_job_id": "4759953005",
+      "source_url": "https://aviatrix.com/careers/?gh_jid=4759953005",
+      "application_url": "https://aviatrix.com/careers/?gh_jid=4759953005",
+      "source_application_form": "https://aviatrix.com/careers/?gh_jid=4759953005",
+      "source_api": "https://boards-api.greenhouse.io/v1/boards/aviatrix/jobs?content=true",
+      "source_kind": "greenhouse",
+      "checked_at": "2026-12-29T03:45:33.291Z",
+      "http_status": 200,
+      "source_publication_field": "first_published",
+      "source_published_at": "2026-12-08T00:18:39-05:00",
+      "posted_date": "2026-12-08",
+      "source_location": "Bengaluru",
+      "source_workplace": "Not specified",
+      "discovered_on": [
+        "https://boards-api.greenhouse.io/v1/boards/aviatrix/jobs?content=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://aviatrix.ai/newsroom/press-release/aviatrix-raises-200-million-in-funding-led-by-tcv-elevating-the-cloud-networking-leaders-valuation-to-2-billion/",
+        "https://www.tcv.com/partnerships/aviatrix",
+        "https://aviatrix.ai/",
+        "https://www.linkedin.com/company/aviatrix-systems"
+      ],
+      "verification": "Employer page and application verified via Firecrawl after direct request failed."
+    },
+    {
+      "id": "blitzy-19754f13-3968-469e-99f5-d2343d77dfc6",
+      "title": "Senior Member of Technical Staff",
+      "source_title": "Senior Member of Technical Staff",
+      "company": "Blitzy",
+      "source_job_id": "19754f13-3968-469e-99f5-d2343d77dfc6",
+      "source_url": "https://jobs.ashbyhq.com/blitzy/19754f13-3968-469e-99f5-d2343d77dfc6",
+      "application_url": "https://jobs.ashbyhq.com/blitzy/19754f13-3968-469e-99f5-d2343d77dfc6",
+      "source_application_form": "https://jobs.ashbyhq.com/blitzy/19754f13-3968-469e-99f5-d2343d77dfc6/application",
+      "source_api": "https://api.ashbyhq.com/posting-api/job-board/blitzy?includeCompensation=true",
+      "source_kind": "ashby",
+      "checked_at": "2026-12-29T03:44:57.169786+00:00",
+      "http_status": 200,
+      "source_publication_field": "publishedAt",
+      "source_published_at": "2026-12-02T22:11:20.547+00:00",
+      "posted_date": "2026-12-02",
+      "source_location": "India",
+      "source_workplace": "On-site",
+      "discovered_on": [
+        "https://api.ashbyhq.com/posting-api/job-board/blitzy?includeCompensation=true"
+      ],
+      "ownership_checked_at": "2026-12-29",
+      "ownership_sources": [
+        "https://www.linkedin.com/company/blitzyai",
+        "https://blitzy.com/blog/taking-the-long-and-less-traveled-road-is-the-only-path-to-autonomy"
+      ],
+      "verification": "Live employer listing and application checked."
     }
   ],
   "checked_at": "2026-11-23",
