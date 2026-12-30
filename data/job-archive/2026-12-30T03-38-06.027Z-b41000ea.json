@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-30T03:38:06.027Z",
+  "run_date": "2026-12-30",
+  "cutoff": "2026-11-30",
+  "policy": "one-calendar-month",
+  "records": [
+    {
+      "reason": "older-than-one-month",
+      "job": {
+        "id": "discovered-materials-125909",
+        "title": "Founding Research Engineer, Evals",
+        "company": "Discovered Materials",
+        "location": "Bengaluru",
+        "work_mode": "Not specified",
+        "employment_type": "Full-time",
+        "experience_min": "",
+        "experience_max": "",
+        "skills": "AI evaluation|Benchmark design|Materials science",
+        "salary": "₹30–75 LPA",
+        "apply_url": "https://www.ycombinator.com/companies/discovered-materials/jobs/NmvMEyg-founding-research-engineer-evals",
+        "posted_date": "2026-11-29",
+        "expiry_date": "",
+        "description": "Design benchmarks that test whether AI models can make progress on materials research. Turn open research questions into verifiable tasks and design experimental evaluations. The employer welcomes new graduates with relevant evaluation experience.",
+        "is_demo": "false",
+        "salary_benchmark": "",
+        "salary_basis": "",
+        "salary_source_url": "",
+        "salary_source_name": "",
+        "salary_note": "",
+        "salary_checked_at": "",
+        "funding_stage": "Seed",
+        "funding_source_url": "https://lsip.com/company/discovered-materials/",
+        "funding_checked_at": "2026-12-10",
+        "company_logo": "discovered-materials.png",
+        "verified_date": "2026-12-10"
+      }
+    }
+  ]
+}

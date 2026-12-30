@@ -2363,14 +2363,15 @@
       "round_date": "2021-10-28",
       "source_url": "https://www.yugabyte.com/blog/yugabyte-raises-188-million-series-c-to-make-distributed-sql-ubiquitous/",
       "additional_sources": [],
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-30",
       "note": "Latest supported named round in reviewed company/funding evidence and subsequent-change searches. Undisclosed means no current named round was established, not that the company has never raised capital.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-11-17",
+        "checked_at": "2026-12-30",
         "sources": [
-          "https://www.linkedin.com/company/yugabyte"
+          "https://www.linkedin.com/company/yugabyte",
+          "https://yugabyte.com/blog/yugabyte-raises-188-million-series-c-to-make-distributed-sql-ubiquitous"
         ],
         "note": "Employer identity, domain and private status reviewed against its public company profile and employer pages, with later acquisition/IPO searches. No corroborated public listing or controlling acquisition found in reviewed evidence; not a live ownership registry."
       }
@@ -3308,17 +3309,18 @@
       "additional_sources": [
         "https://www.sigmoid.com/"
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "note": "Sequoia Capital India funded the independent data engineering and analytics business.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-29",
+        "checked_at": "2026-12-30",
         "sources": [
           "https://www.linkedin.com/company/sigmoid-analytics",
           "https://techcrunch.com/2022/09/14/sigmoid-sequoia-capital-india-series-b-funding/?rand=23331",
           "https://www.sigmoid.com/",
-          "https://www.sigmoid.com/press-release/fundraise-from-sequoia-capital-india/"
+          "https://www.sigmoid.com/press-release/fundraise-from-sequoia-capital-india/",
+          "https://sigmoid.com/press-release/fundraise-from-sequoia-capital-india"
         ],
         "note": "Sequoia Capital India funded the independent data engineering and analytics business."
       }
@@ -4465,16 +4467,17 @@
       "additional_sources": [
         "https://www.linkedin.com/company/refoldai"
       ],
-      "checked_at": "2026-11-25",
+      "checked_at": "2026-12-30",
       "note": "Refold announced $6.5 million in seed funding for its AI integration platform. Its company recruiting account confirms the Bengaluru operation.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-21",
+        "checked_at": "2026-12-30",
         "sources": [
           "https://www.linkedin.com/company/refoldai",
           "https://refold.ai/blog/350b-year-goes-into-duct-taping-apis-we-raised-6-5m-to-build-agents-instead/",
-          "https://www.refold.ai/"
+          "https://www.refold.ai/",
+          "https://refold.ai/blog/350b-year-goes-into-duct-taping-apis-we-raised-6-5m-to-build-agents-instead"
         ],
         "note": "Refold announced $6.5 million in seed funding for its AI integration platform. Its company recruiting account confirms the Bengaluru operation. December 21 review matched the private employer profile with current product and funding evidence. No subsequent public listing or controlling acquisition identified."
       }
@@ -4943,12 +4946,13 @@
         "sources": [
           "https://www.hiresense.ai/",
           "https://inc42.com/company/hiresense-ai/",
-          "https://www.linkedin.com/company/hiresense-ai"
+          "https://www.linkedin.com/company/hiresense-ai",
+          "https://wellfound.com/company/hiresense-ai"
         ],
         "note": "Bengaluru startup building agentic recruiting software. Its employer and business profiles identify an independent private company. No named financing round was found.",
-        "checked_at": "2026-11-27"
+        "checked_at": "2026-12-30"
       },
-      "checked_at": "2026-11-27"
+      "checked_at": "2026-12-30"
     },
     {
       "company": "Jash Data Sciences",
@@ -6285,12 +6289,12 @@
         "https://www.linkedin.com/company/mistralai",
         "https://mistral.ai/careers/"
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "note": "The privately held model developer announced its Series D led by Samsung. Its own products and hiring are operated by Mistral.",
       "ownership": {
         "status": "private",
         "independent": true,
-        "checked_at": "2026-12-29",
+        "checked_at": "2026-12-30",
         "sources": [
           "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
           "https://www.linkedin.com/company/mistralai",
