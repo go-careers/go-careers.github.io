@@ -1,5 +1,21 @@
 [
   {
+    "id": "picnic-8501021",
+    "title": "Python Backend Engineer",
+    "company": "Picnic",
+    "city": "Amsterdam",
+    "country": "NL",
+    "experience": "At least three years of professional Python experience and a degree in computer science, software engineering or a related quantitative field.",
+    "description": "Move supplier catalogues and product data from a third-party service to Picnic’s in-house Python platform. Build microservices that validate and enrich information used by shoppers and warehouse teams.",
+    "relocation_support": "Picnic covers travel to Amsterdam and provides one month of accommodation for international hires where regulations allow.",
+    "visa_support": "Picnic offers visa sponsorship to hires joining from abroad, subject to applicable regulations.",
+    "visa_status": "sponsorship",
+    "posted_date": "2026-12-18",
+    "source_url": "https://jobs.picnic.app/nl/vacancies?gh_jid=8501021",
+    "verified_date": "2026-12-30",
+    "ingested_at": "2026-12-30T13:34:28.367447Z"
+  },
+  {
     "id": "mistral-ai-9582b3c4",
     "title": "Applied Scientist - Formal Methods",
     "company": "Mistral AI",
