@@ -27,6 +27,8 @@ Ownership is a separate build requirement. Every real employer must have an elig
 
 This board is focused on software development, machine learning, AI, and related engineering roles (platform/SRE, data engineering, and security automation). Keep sales, marketing, design, product management, customer support, and general IT operations out of the feed.
 
+The **31 December 2026 morning refresh** added a cybersecurity role at Mistral AI in Paris with conditional visa and moving support. The boards have 191 active India jobs and 50 active relocation jobs. No listings were archived. [Refresh audit](data/job-runs/2026-12-31T03-28-13Z.json)
+
 The **30 December 2026 evening refresh** added roles at Sarvam AI in Bengaluru, Navtech in Hyderabad and Picnic in Amsterdam. The boards have 191 active India jobs and 49 active relocation jobs. No listings were archived. [Refresh audit](data/job-runs/2026-12-30T13-28-50Z.json)
 
 The **30 December 2026 morning refresh** added four India jobs and six Paris research roles with conditional relocation support. The boards have 189 active India jobs and 48 active relocation jobs. The refresh archived one India listing older than one month. [Refresh audit](data/job-runs/2026-12-30T03-37-05Z.json)

@@ -1,5 +1,21 @@
 [
   {
+    "id": "mistral-ai-2904cab0",
+    "title": "Cybersecurity Engineer, SOC Analyst",
+    "company": "Mistral AI",
+    "city": "Paris",
+    "country": "FR",
+    "experience": "3+ years in a security operations center, incident response or threat hunting.",
+    "description": "Build detection rules for cloud and AI infrastructure, investigate security alerts and automate incident response with Python or Go.",
+    "relocation_support": "Mistral offers financial help with moving expenses and settling-in services for employees and families. Confirm the Paris package before relocating.",
+    "visa_support": "Mistral lists visa sponsorship as a benefit. Applicants moving from India should confirm eligibility with the recruiter.",
+    "visa_status": "conditional",
+    "posted_date": "2026-12-30",
+    "source_url": "https://jobs.ashbyhq.com/mistral.ai/2904cab0-06a3-4b6a-a30f-5737aac1dc92",
+    "verified_date": "2026-12-31",
+    "ingested_at": "2026-12-31T03:34:03.258898Z"
+  },
+  {
     "id": "picnic-8501021",
     "title": "Python Backend Engineer",
     "company": "Picnic",
